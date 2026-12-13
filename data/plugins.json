@@ -1,0 +1,232 @@
+{
+  "brand": "Arpe by MetaGLSL",
+  "author": "Patrick JAILLET - MetaGLSL",
+  "contact": "metaglsl@proton.me",
+  "site": "https://metaglsl3.github.io/Arpe/",
+  "plugins": [
+    {
+      "slug": "arpevst-pro",
+      "name": "ArpeVST Pro",
+      "type": "instrument",
+      "version": "2.2.0",
+      "color": "#FF5C8A",
+      "tagline": "Give it a chord progression. It plays everything else — voices, arpeggio, solo, bass, comping and drums.",
+      "highlights": [
+        "MIDI generator",
+        "6 parts",
+        "12 solo styles"
+      ],
+      "page": "plugins/arpevst-pro.html",
+      "icon": "assets/img/plugins/arpevst-pro/icon.png",
+      "poster": "assets/img/plugins/arpevst-pro/poster.jpg",
+      "video": [
+        "assets/video/arpevst-pro.webm",
+        "assets/video/arpevst-pro.mp4"
+      ],
+      "download": {
+        "file": "ArpeVSTPro-2.2.0-Setup.exe",
+        "url": "https://github.com/MetaGLSL3/Arpe/releases/download/arpevst-v2.2.0/ArpeVSTPro-2.2.0-Setup.exe",
+        "size_bytes": 11097066,
+        "size_mb": "10.6",
+        "sha256": "c2a95c8bf25049b830c0bb209284bcf9b389788c882a14184f24ebfceb80ddd3",
+        "platform": "Windows 64-bit",
+        "formats": [
+          "VST3",
+          "Standalone"
+        ]
+      }
+    },
+    {
+      "slug": "arpesynth-pro",
+      "name": "ArpeSynth",
+      "type": "instrument",
+      "version": "1.0.1",
+      "color": "#2ED3C6",
+      "tagline": "A wavetable synth with an arpeggiator and 5,000 factory sounds, ready to play.",
+      "highlights": [
+        "Wavetable",
+        "5,000 presets",
+        "Arpeggiator"
+      ],
+      "page": "plugins/arpesynth-pro.html",
+      "icon": "assets/img/plugins/arpesynth-pro/icon.png",
+      "poster": "assets/img/plugins/arpesynth-pro/poster.jpg",
+      "video": [
+        "assets/video/arpesynth-pro.webm",
+        "assets/video/arpesynth-pro.mp4"
+      ],
+      "download": {
+        "file": "ArpeSynthVSTPro-1.0.1-Setup.exe",
+        "url": "https://github.com/MetaGLSL3/Arpe/releases/download/arpesynth-v1.0.1/ArpeSynthVSTPro-1.0.1-Setup.exe",
+        "size_bytes": 11064523,
+        "size_mb": "10.6",
+        "sha256": "6398b060485d44b247e938498c0103369f518ace1d4531f8c0b83edf5de5d45a",
+        "platform": "Windows 64-bit",
+        "formats": [
+          "VST3",
+          "Standalone"
+        ]
+      }
+    },
+    {
+      "slug": "arpeprothet-pro",
+      "name": "ArpeProthet",
+      "type": "instrument",
+      "version": "1.0.1",
+      "color": "#FFB020",
+      "tagline": "An 8-voice vector synthesizer with a joystick that can move on its own.",
+      "highlights": [
+        "Vector synth",
+        "8 voices",
+        "Arpeggiator"
+      ],
+      "page": "plugins/arpeprothet-pro.html",
+      "icon": "assets/img/plugins/arpeprothet-pro/icon.png",
+      "poster": "assets/img/plugins/arpeprothet-pro/poster.jpg",
+      "video": [
+        "assets/video/arpeprothet-pro.webm",
+        "assets/video/arpeprothet-pro.mp4"
+      ],
+      "download": {
+        "file": "ArpeProthetVSTPro-1.0.1-Setup.exe",
+        "url": "https://github.com/MetaGLSL3/Arpe/releases/download/arpeprothet-v1.0.1/ArpeProthetVSTPro-1.0.1-Setup.exe",
+        "size_bytes": 10441181,
+        "size_mb": "10.0",
+        "sha256": "6304837f2979ded155103e92765d56d65e3510d76737a45a82afc622d4072b8f",
+        "platform": "Windows 64-bit",
+        "formats": [
+          "VST3",
+          "Standalone"
+        ]
+      }
+    },
+    {
+      "slug": "arpesid-pro",
+      "name": "ArpeSID",
+      "type": "instrument",
+      "version": "1.0.0",
+      "color": "#3C78EC",
+      "tagline": "The classic 8-bit sound chip, emulated cycle by cycle, with 5,200 presets and a chip arpeggiator.",
+      "highlights": [
+        "Chip synth",
+        "5,200 presets",
+        "10 demo songs"
+      ],
+      "page": "plugins/arpesid-pro.html",
+      "icon": "assets/img/plugins/arpesid-pro/icon.png",
+      "poster": "assets/img/plugins/arpesid-pro/poster.jpg",
+      "video": [
+        "assets/video/arpesid-pro.webm",
+        "assets/video/arpesid-pro.mp4"
+      ],
+      "download": {
+        "file": "ArpeSIDVSTPro-1.0.0-Setup.exe",
+        "url": "https://github.com/MetaGLSL3/Arpe/releases/download/arpesid-v1.0.0/ArpeSIDVSTPro-1.0.0-Setup.exe",
+        "size_bytes": 10726677,
+        "size_mb": "10.2",
+        "sha256": "acdbb267990c083dccfb27fab8cab8e819242fc33e9d4f063f105df10af5a62f",
+        "platform": "Windows 64-bit",
+        "formats": [
+          "VST3",
+          "Standalone"
+        ]
+      }
+    },
+    {
+      "slug": "arpetechdrums-pro",
+      "name": "ArpeTechDrums",
+      "type": "instrument",
+      "version": "1.0.1",
+      "color": "#EF5A1F",
+      "tagline": "A 16-pad drum machine for techno and trance with 1,200 sounds, a sequencer and song mode.",
+      "highlights": [
+        "Drum machine",
+        "1,200 sounds",
+        "20 styles"
+      ],
+      "page": "plugins/arpetechdrums-pro.html",
+      "icon": "assets/img/plugins/arpetechdrums-pro/icon.png",
+      "poster": "assets/img/plugins/arpetechdrums-pro/poster.jpg",
+      "video": [
+        "assets/video/arpetechdrums-pro.webm",
+        "assets/video/arpetechdrums-pro.mp4"
+      ],
+      "download": {
+        "file": "ArpeTechDrumsVSTPro-1.0.1-Setup.exe",
+        "url": "https://github.com/MetaGLSL3/Arpe/releases/download/arpetechdrums-v1.0.1/ArpeTechDrumsVSTPro-1.0.1-Setup.exe",
+        "size_bytes": 267980209,
+        "size_mb": "256",
+        "sha256": "f4d4710cf522a8b1a35e7ad17d1583084124f5be67c55bb422e26e9309bb9472",
+        "platform": "Windows 64-bit",
+        "formats": [
+          "VST3",
+          "Standalone"
+        ]
+      }
+    },
+    {
+      "slug": "arpeseqlfo-pro",
+      "name": "ArpeSeqLFO",
+      "type": "effect",
+      "version": "1.0.0",
+      "color": "#A24CFF",
+      "tagline": "Three tempo-synced lanes that move your delay, filter and stereo position in small steps.",
+      "highlights": [
+        "Modulation",
+        "3 lanes",
+        "16 presets"
+      ],
+      "page": "plugins/arpeseqlfo-pro.html",
+      "icon": "assets/img/plugins/arpeseqlfo-pro/icon.png",
+      "poster": "assets/img/plugins/arpeseqlfo-pro/poster.jpg",
+      "video": [
+        "assets/video/arpeseqlfo-pro.webm",
+        "assets/video/arpeseqlfo-pro.mp4"
+      ],
+      "download": {
+        "file": "ArpeSeqLFOVSTPro-1.0.0-Setup.exe",
+        "url": "https://github.com/MetaGLSL3/Arpe/releases/download/arpeseqlfo-v1.0.0/ArpeSeqLFOVSTPro-1.0.0-Setup.exe",
+        "size_bytes": 9922115,
+        "size_mb": "9.5",
+        "sha256": "376a970b7114543d330a7cfe2b13bf7b0b87fe23ce3353b8bbb9e18e933935c5",
+        "platform": "Windows 64-bit",
+        "formats": [
+          "VST3",
+          "Standalone"
+        ]
+      }
+    },
+    {
+      "slug": "arpemaster-pro",
+      "name": "ArpeMaster",
+      "type": "effect",
+      "version": "1.2.0",
+      "color": "#1FD18B",
+      "tagline": "A complete mastering chain with a true-peak limiter, loudness meters and a reference track.",
+      "highlights": [
+        "Mastering",
+        "9 stages",
+        "Loudness meters"
+      ],
+      "page": "plugins/arpemaster-pro.html",
+      "icon": "assets/img/plugins/arpemaster-pro/icon.png",
+      "poster": "assets/img/plugins/arpemaster-pro/poster.jpg",
+      "video": [
+        "assets/video/arpemaster-pro.webm",
+        "assets/video/arpemaster-pro.mp4"
+      ],
+      "download": {
+        "file": "ArpeMasterVSTPro-1.2.0-Setup.exe",
+        "url": "https://github.com/MetaGLSL3/Arpe/releases/download/arpemaster-v1.2.0/ArpeMasterVSTPro-1.2.0-Setup.exe",
+        "size_bytes": 10221405,
+        "size_mb": "9.7",
+        "sha256": "3ac0477a41a53db820e032043e13c1765120bdd699f090ad559312f4a092b1df",
+        "platform": "Windows 64-bit",
+        "formats": [
+          "VST3",
+          "Standalone"
+        ]
+      }
+    }
+  ]
+}

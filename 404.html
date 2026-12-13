@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Page not found — Arpe by MetaGLSL</title>
+<meta name="theme-color" content="#6C4CFF">
+<style>
+*{box-sizing:border-box}
+body{margin:0;min-height:100vh;display:grid;place-items:center;background:#FAF9F7;color:#14121F;font-family:Inter,"Segoe UI",system-ui,Arial,sans-serif;font-size:17px;line-height:1.6;padding:32px 20px;overflow-x:hidden;position:relative}
+.blob{position:fixed;border-radius:50%;filter:blur(80px);opacity:.35;z-index:0}
+.b1{width:380px;height:380px;background:#FF5C8A;left:-100px;top:-90px}.b2{width:340px;height:340px;background:#2ED3C6;right:-80px;top:20%}.b3{width:360px;height:360px;background:#FFB020;left:30%;bottom:-160px}
+main{position:relative;z-index:1;max-width:680px;text-align:center}
+.logo{width:170px;margin:0 auto 28px;display:block}.logo svg{width:100%;height:auto}
+.n{font:700 clamp(5rem,20vw,9rem)/1 Poppins,Outfit,"Segoe UI",system-ui,sans-serif;letter-spacing:-.04em;margin:0;background:linear-gradient(100deg,#FF5C8A,#6C4CFF 55%,#2ED3C6);-webkit-background-clip:text;background-clip:text;color:transparent}
+h1{font:700 clamp(1.6rem,4vw,2.4rem)/1.15 Poppins,Outfit,"Segoe UI",system-ui,sans-serif;margin:.2em 0 .4em}
+p{color:#6B6780;margin:0 0 24px}
+.btn{display:inline-block;padding:15px 28px;border-radius:999px;font-weight:600;text-decoration:none;margin:4px}
+.dark{background:#14121F;color:#fff}.line{background:#fff;border:2px solid #E9E6F0;color:#14121F}
+.btn:hover{transform:translateY(-2px)}
+.chips{display:flex;flex-wrap:wrap;gap:8px;justify-content:center;margin-top:30px}
+.chips a{text-decoration:none;color:#14121F;background:#fff;border-radius:999px;padding:8px 16px;font-size:.92rem;font-weight:500;border:2px solid var(--c)}
+.chips a:hover{background:var(--c);color:#fff}
+</style>
+</head>
+<body>
+<span class="blob b1"></span><span class="blob b2"></span><span class="blob b3"></span>
+<main>
+  <a class="logo" id="home-logo" href="index.html" aria-label="Arpe by MetaGLSL — home"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 220 64" role="img" aria-label="Arpe by MetaGLSL">
+  <g fill="none" stroke-linecap="round" stroke-width="3.4" transform="translate(2 8)">
+    <path d="M2 8C14 8 24 28 36 28" stroke="#FF5C8A"/>
+    <path d="M2 20C14 20 24 8 36 8" stroke="#6C4CFF"/>
+    <path d="M2 32C14 32 24 48 36 48" stroke="#2ED3C6"/>
+    <path d="M2 44C14 44 24 32 36 32" stroke="#FFB020"/>
+    <circle cx="40" cy="28" r="3.2" stroke="#FF5C8A"/>
+    <circle cx="40" cy="8" r="3.2" stroke="#6C4CFF"/>
+    <circle cx="40" cy="48" r="3.2" stroke="#2ED3C6"/>
+    <circle cx="40" cy="32" r="3.2" stroke="#FFB020"/>
+  </g>
+  <text x="62" y="40" font-family="Poppins, Outfit, 'Segoe UI', Arial, sans-serif" font-weight="700" font-size="34" fill="#14121F" letter-spacing="-0.5">Arpe</text>
+  <text x="64" y="56" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-weight="500" font-size="11" fill="#6B6780" letter-spacing="1.6">BY METAGLSL</text>
+</svg>
+</a>
+  <p class="n" aria-hidden="true">404</p>
+  <h1>This track is missing from the mix.</h1>
+  <p>The page you are looking for does not exist, or it has moved. Let’s get you back to the music.</p>
+  <a class="btn dark" id="to-home" href="index.html">Back to the homepage</a>
+  <a class="btn line" id="to-plugins" href="plugins/index.html">Browse the plugins</a>
+  <nav class="chips" id="chips" aria-label="Plugins"><a href="plugins/arpevst-pro.html" style="--c:#FF5C8A">ArpeVST Pro</a><a href="plugins/arpesynth-pro.html" style="--c:#2ED3C6">ArpeSynth</a><a href="plugins/arpeprothet-pro.html" style="--c:#FFB020">ArpeProthet</a><a href="plugins/arpesid-pro.html" style="--c:#3C78EC">ArpeSID</a><a href="plugins/arpetechdrums-pro.html" style="--c:#EF5A1F">ArpeTechDrums</a><a href="plugins/arpeseqlfo-pro.html" style="--c:#A24CFF">ArpeSeqLFO</a><a href="plugins/arpemaster-pro.html" style="--c:#1FD18B">ArpeMaster</a></nav>
+</main>
+<script>
+// This page can be shown for any address, so links are rebuilt from the site root.
+(function(){
+  var h=location.hostname,seg=location.pathname.split('/')[1],base='/';
+  if(/\.github\.io$/.test(h)&&seg)base='/'+seg+'/';
+  function fix(a){var u=a.getAttribute('href');if(u&&!/^(https?:|mailto:|\/)/.test(u))a.setAttribute('href',base+u)}
+  [].forEach.call(document.querySelectorAll('a[href]'),fix);
+})();
+</script>
+</body>
+</html>
