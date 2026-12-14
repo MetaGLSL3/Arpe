@@ -197,6 +197,35 @@
       }
     },
     {
+      "slug": "arpedubstep-pro",
+      "name": "ArpeDubstep",
+      "type": "instrument",
+      "version": "1.0.0",
+      "color": "#B6F000",
+      "tagline": "A neurofunk and dubstep bass synth with a pure mono sub, a wavetable body and one AGGRO knob.",
+      "highlights": [
+        "Bass synth",
+        "24 presets",
+        "AGGRO macro"
+      ],
+      "page": "plugins/arpedubstep-pro.html",
+      "icon": "assets/img/plugins/arpedubstep-pro/icon.png",
+      "poster": "assets/img/plugins/arpedubstep-pro/poster.jpg",
+      "video": [],
+      "download": {
+        "file": "ArpeDubstepVSTPro-1.0.0-Setup.exe",
+        "url": "https://github.com/MetaGLSL3/Arpe/releases/download/arpedubstep-v1.0.0/ArpeDubstepVSTPro-1.0.0-Setup.exe",
+        "size_bytes": 9199937,
+        "size_mb": "8.8",
+        "sha256": "d0fc2eafb42919c384401d717037e24b887f68a504efd8d77cfd00ad7c239906",
+        "platform": "Windows 64-bit",
+        "formats": [
+          "VST3",
+          "Standalone"
+        ]
+      }
+    },
+    {
       "slug": "arpemaster-pro",
       "name": "ArpeMaster",
       "type": "effect",

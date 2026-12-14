@@ -6,7 +6,7 @@
 .hero-id{display:flex;align-items:center;gap:16px;margin-bottom:18px}
 .hero-id img{width:68px;height:68px;border-radius:18px;box-shadow:0 10px 24px rgba(0,0,0,.25)}
 .hero .tag{background:rgba(255,255,255,.2);color:#fff;margin:0}
-.hero h1{margin-bottom:.3em}
+.hero h1{margin-bottom:.3em;font-size:clamp(2.2rem,4.4vw,3.8rem)}
 .hero .lead{color:rgba(255,255,255,.92);margin-bottom:28px}
 .hero .btn-primary{background:#fff;color:var(--accent)}
 .hero .btn-ghost{color:#fff}
