@@ -200,7 +200,7 @@
       "slug": "arpedubstep-pro",
       "name": "ArpeDubstep",
       "type": "instrument",
-      "version": "1.0.0",
+      "version": "1.0.1",
       "color": "#B6F000",
       "tagline": "A neurofunk and dubstep bass synth with a pure mono sub, a wavetable body and one AGGRO knob.",
       "highlights": [
@@ -213,11 +213,11 @@
       "poster": "assets/img/plugins/arpedubstep-pro/poster.jpg",
       "video": [],
       "download": {
-        "file": "ArpeDubstepVSTPro-1.0.0-Setup.exe",
-        "url": "https://github.com/MetaGLSL3/Arpe/releases/download/arpedubstep-v1.0.0/ArpeDubstepVSTPro-1.0.0-Setup.exe",
-        "size_bytes": 9199937,
+        "file": "ArpeDubstepVSTPro-1.0.1-Setup.exe",
+        "url": "https://github.com/MetaGLSL3/Arpe/releases/download/arpedubstep-v1.0.1/ArpeDubstepVSTPro-1.0.1-Setup.exe",
+        "size_bytes": 9199825,
         "size_mb": "8.8",
-        "sha256": "d0fc2eafb42919c384401d717037e24b887f68a504efd8d77cfd00ad7c239906",
+        "sha256": "0430aeae39f478f69c0f3e6bdb842cee07703adf3b44d6f8d3f2159dc351166e",
         "platform": "Windows 64-bit",
         "formats": [
           "VST3",
