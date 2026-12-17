@@ -256,6 +256,38 @@
           "Standalone"
         ]
       }
+    },
+    {
+      "slug": "arpepads-pro",
+      "name": "ArpePADS",
+      "type": "instrument",
+      "version": "1.0.0",
+      "color": "#38B4FF",
+      "tagline": "A pad synth that blends wavetables with grains, with an arpeggiator, a step sequencer and wide ambient effects.",
+      "highlights": [
+        "Pad synth",
+        "64 presets",
+        "Granular"
+      ],
+      "page": "plugins/arpepads-pro.html",
+      "icon": "assets/img/plugins/arpepads-pro/icon.png",
+      "poster": "assets/img/plugins/arpepads-pro/poster.jpg",
+      "video": [
+        "assets/video/arpepads-pro.webm",
+        "assets/video/arpepads-pro.mp4"
+      ],
+      "download": {
+        "file": "ArpePADSVSTPro-1.0.0-Setup.exe",
+        "url": "https://github.com/MetaGLSL3/Arpe/releases/download/arpepads-v1.0.0/ArpePADSVSTPro-1.0.0-Setup.exe",
+        "size_bytes": 5359865,
+        "size_mb": "5.1",
+        "sha256": "1e7591873caab7e4a240689fc7f21c7a683334e7f437c0ca9ba9d35afc0e09d5",
+        "platform": "Windows 64-bit",
+        "formats": [
+          "VST3",
+          "Standalone"
+        ]
+      }
     }
   ]
 }
