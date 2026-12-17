@@ -320,6 +320,38 @@
           "Standalone"
         ]
       }
+    },
+    {
+      "slug": "arpefm",
+      "name": "ArpeFM",
+      "type": "instrument",
+      "version": "1.0.0",
+      "color": "#6FA8FF",
+      "tagline": "A six-operator FM synth with 32 algorithms, an arpeggiator and 256 presets.",
+      "highlights": [
+        "FM synth",
+        "256 presets",
+        "Arpeggiator"
+      ],
+      "page": "plugins/arpefm.html",
+      "icon": "assets/img/plugins/arpefm/icon.png",
+      "poster": "assets/img/plugins/arpefm/poster.jpg",
+      "video": [
+        "assets/video/arpefm.webm",
+        "assets/video/arpefm.mp4"
+      ],
+      "download": {
+        "file": "ArpeFM-1.0.0-Setup.exe",
+        "url": "https://github.com/MetaGLSL3/Arpe/releases/download/arpefm-v1.0.0/ArpeFM-1.0.0-Setup.exe",
+        "size_bytes": 4607221,
+        "size_mb": "4.4",
+        "sha256": "ce20e666e273d5dc4bca51c8d78b4d22ed1f70e5c077b5c3801a7bc793e75051",
+        "platform": "Windows 64-bit",
+        "formats": [
+          "VST3",
+          "Standalone"
+        ]
+      }
     }
   ]
 }
