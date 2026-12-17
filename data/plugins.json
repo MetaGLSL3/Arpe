@@ -288,6 +288,38 @@
           "Standalone"
         ]
       }
+    },
+    {
+      "slug": "arpewobble",
+      "name": "ArpeWobble",
+      "type": "instrument",
+      "version": "1.0.0",
+      "color": "#B6FF00",
+      "tagline": "A dubstep bass synth that talks, with a vowel filter and a rhythm chosen step by step.",
+      "highlights": [
+        "Bass synth",
+        "192 presets",
+        "Wobble"
+      ],
+      "page": "plugins/arpewobble.html",
+      "icon": "assets/img/plugins/arpewobble/icon.png",
+      "poster": "assets/img/plugins/arpewobble/poster.jpg",
+      "video": [
+        "assets/video/arpewobble.webm",
+        "assets/video/arpewobble.mp4"
+      ],
+      "download": {
+        "file": "ArpeWobble-1.0.0-Setup.exe",
+        "url": "https://github.com/MetaGLSL3/Arpe/releases/download/arpewobble-v1.0.0/ArpeWobble-1.0.0-Setup.exe",
+        "size_bytes": 3959947,
+        "size_mb": "3.8",
+        "sha256": "9b4b9343c41337d5752acf2c783108cc4fba6f5df7159ff054f61918e49dd69f",
+        "platform": "Windows 64-bit",
+        "formats": [
+          "VST3",
+          "Standalone"
+        ]
+      }
     }
   ]
 }
