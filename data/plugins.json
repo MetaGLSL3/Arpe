@@ -416,6 +416,35 @@
           "Standalone"
         ]
       }
+    },
+    {
+      "slug": "arperiser",
+      "name": "ArpeRiser",
+      "type": "instrument",
+      "version": "1.0.0",
+      "color": "#E0562E",
+      "tagline": "A transition instrument that builds risers, downlifters, impacts and sweeps from pure synthesis.",
+      "highlights": [
+        "Risers",
+        "256 presets",
+        "Impact"
+      ],
+      "page": "plugins/arperiser.html",
+      "icon": "assets/img/plugins/arperiser/icon.png",
+      "poster": "assets/img/plugins/arperiser/poster.jpg",
+      "video": [],
+      "download": {
+        "file": "ArpeRiser-1.0.0-Setup.exe",
+        "url": "https://github.com/MetaGLSL3/Arpe/releases/download/arperiser-v1.0.0/ArpeRiser-1.0.0-Setup.exe",
+        "size_bytes": 3872099,
+        "size_mb": "3.7",
+        "sha256": "892ae3e911dda7126e421bcaca95ef30edf4b3b536909fe5466275b8f61b3321",
+        "platform": "Windows 64-bit",
+        "formats": [
+          "VST3",
+          "Standalone"
+        ]
+      }
     }
   ]
 }
