@@ -418,6 +418,35 @@
       }
     },
     {
+      "slug": "arperumble",
+      "name": "ArpeRumble",
+      "type": "instrument",
+      "version": "1.0.0",
+      "color": "#F2A93B",
+      "tagline": "A techno kick and rumble generator with a step sequencer, ducking and a mono low end.",
+      "highlights": [
+        "Kick and rumble",
+        "128 presets",
+        "Sequencer"
+      ],
+      "page": "plugins/arperumble.html",
+      "icon": "assets/img/plugins/arperumble/icon.png",
+      "poster": "assets/img/plugins/arperumble/poster.jpg",
+      "video": [],
+      "download": {
+        "file": "ArpeRumble-1.0.0-Setup.exe",
+        "url": "https://github.com/MetaGLSL3/Arpe/releases/download/arperumble-v1.0.0/ArpeRumble-1.0.0-Setup.exe",
+        "size_bytes": 6016049,
+        "size_mb": "5.7",
+        "sha256": "e1f40fa7f1befb21fdfc0224998089a3a10a8a54ce2cbf427f06c6bcae417699",
+        "platform": "Windows 64-bit",
+        "formats": [
+          "VST3",
+          "Standalone"
+        ]
+      }
+    },
+    {
       "slug": "arperiser",
       "name": "ArpeRiser",
       "type": "instrument",
