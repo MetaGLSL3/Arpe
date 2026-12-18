@@ -354,6 +354,38 @@
       }
     },
     {
+      "slug": "arpemodular",
+      "name": "ArpeModular",
+      "type": "instrument",
+      "version": "1.0.0",
+      "color": "#D9824F",
+      "tagline": "A modular synth with 24 slots, 96 virtual cables, 8 macros and 200 presets.",
+      "highlights": [
+        "Modular synth",
+        "200 presets",
+        "Cables"
+      ],
+      "page": "plugins/arpemodular.html",
+      "icon": "assets/img/plugins/arpemodular/icon.png",
+      "poster": "assets/img/plugins/arpemodular/poster.jpg",
+      "video": [
+        "assets/video/arpemodular.webm",
+        "assets/video/arpemodular.mp4"
+      ],
+      "download": {
+        "file": "ArpeModular-1.0.0-Setup.exe",
+        "url": "https://github.com/MetaGLSL3/Arpe/releases/download/arpemodular-v1.0.0/ArpeModular-1.0.0-Setup.exe",
+        "size_bytes": 3968869,
+        "size_mb": "3.8",
+        "sha256": "48cd067a6872e90aa230c3a56535c28998b731c1c890f5c34ed1473ca8a445b5",
+        "platform": "Windows 64-bit",
+        "formats": [
+          "VST3",
+          "Standalone"
+        ]
+      }
+    },
+    {
       "slug": "arpetrance",
       "name": "ArpeTrance",
       "type": "instrument",
