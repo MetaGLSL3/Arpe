@@ -447,6 +447,35 @@
       }
     },
     {
+      "slug": "arpewave",
+      "name": "ArpeWave",
+      "type": "instrument",
+      "version": "1.1.0",
+      "color": "#E64CC0",
+      "tagline": "A wavetable synth with additive, granular and sampler engines, a table editor and 384 presets.",
+      "highlights": [
+        "Wavetable synth",
+        "384 presets",
+        "4 engines"
+      ],
+      "page": "plugins/arpewave.html",
+      "icon": "assets/img/plugins/arpewave/icon.png",
+      "poster": "assets/img/plugins/arpewave/poster.jpg",
+      "video": [],
+      "download": {
+        "file": "ArpeWave-1.1.0-Setup.exe",
+        "url": "https://github.com/MetaGLSL3/Arpe/releases/download/arpewave-v1.1.0/ArpeWave-1.1.0-Setup.exe",
+        "size_bytes": 50080859,
+        "size_mb": "47.8",
+        "sha256": "45efdf7b4fabfffd140f51b5294e46e8d0a63c076961ea32c97e7c86900e0a5d",
+        "platform": "Windows 64-bit",
+        "formats": [
+          "VST3",
+          "Standalone"
+        ]
+      }
+    },
+    {
       "slug": "arperiser",
       "name": "ArpeRiser",
       "type": "instrument",
