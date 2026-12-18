@@ -352,6 +352,38 @@
           "Standalone"
         ]
       }
+    },
+    {
+      "slug": "arpetrance",
+      "name": "ArpeTrance",
+      "type": "instrument",
+      "version": "1.0.1",
+      "color": "#6FA8FF",
+      "tagline": "A trance synth with three supersaw layers, a 32-step gate, an arpeggiator and 512 presets.",
+      "highlights": [
+        "Trance synth",
+        "512 presets",
+        "Trance gate"
+      ],
+      "page": "plugins/arpetrance.html",
+      "icon": "assets/img/plugins/arpetrance/icon.png",
+      "poster": "assets/img/plugins/arpetrance/poster.jpg",
+      "video": [
+        "assets/video/arpetrance.webm",
+        "assets/video/arpetrance.mp4"
+      ],
+      "download": {
+        "file": "ArpeTrance-1.0.1-Setup.exe",
+        "url": "https://github.com/MetaGLSL3/Arpe/releases/download/arpetrance-v1.0.1/ArpeTrance-1.0.1-Setup.exe",
+        "size_bytes": 3911763,
+        "size_mb": "3.7",
+        "sha256": "e558774bbe2725976a15e3569801b2f018fba39a771d7064fd5c0f1b958342c3",
+        "platform": "Windows 64-bit",
+        "formats": [
+          "VST3",
+          "Standalone"
+        ]
+      }
     }
   ]
 }
