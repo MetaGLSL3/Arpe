@@ -1,0 +1,71 @@
+{
+  "categories": [
+    {
+      "slug": "audio-plugins",
+      "name": "Audio Plugins",
+      "short": "Plugins",
+      "image": "assets/img/plugins/arpevst-pro/poster.jpg",
+      "tagline": "Free VST3 instruments and effects for electronic music.",
+      "color": "#6C4CFF",
+      "icon": "keys",
+      "published": true,
+      "count": 16,
+      "order": 1
+    },
+    {
+      "slug": "shader-tools",
+      "name": "Shader & Graphics Tools",
+      "tagline": "Editors, converters and viewers for GLSL and Shadertoy shaders.",
+      "color": "#2ED3C6",
+      "icon": "lanes",
+      "published": false,
+      "short": "Shader & Graphics Tools",
+      "count": 0,
+      "order": 2
+    },
+    {
+      "slug": "creative-animation",
+      "name": "Creative & Animation",
+      "tagline": "2D and 3D animation, creative coding and demoscene tools.",
+      "color": "#FF5C8A",
+      "icon": "star",
+      "published": false,
+      "short": "Creative & Animation",
+      "count": 0,
+      "order": 3
+    },
+    {
+      "slug": "retro-gaming",
+      "name": "Retro Gaming Tools",
+      "tagline": "Collection managers, translators and launchers for retro games.",
+      "color": "#FFB020",
+      "icon": "grid",
+      "published": false,
+      "short": "Retro Gaming Tools",
+      "count": 0,
+      "order": 4
+    },
+    {
+      "slug": "games",
+      "name": "Games",
+      "tagline": "Native Windows ports and small games.",
+      "color": "#EF5A1F",
+      "icon": "gift",
+      "published": false,
+      "short": "Games",
+      "count": 0,
+      "order": 5
+    },
+    {
+      "slug": "windows-utilities",
+      "name": "Windows Utilities",
+      "tagline": "Small, portable tools for Windows 11.",
+      "color": "#4C8DFF",
+      "icon": "user",
+      "published": false,
+      "short": "Windows Utilities",
+      "count": 0,
+      "order": 6
+    }
+  ]
+}

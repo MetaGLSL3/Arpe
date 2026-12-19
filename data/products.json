@@ -3,10 +3,11 @@
   "author": "Patrick JAILLET - MetaGLSL",
   "contact": "metaglsl@proton.me",
   "site": "https://metaglsl3.github.io/Arpe/",
-  "plugins": [
+  "products": [
     {
       "slug": "arpevst-pro",
       "name": "ArpeVST",
+      "category": "audio-plugins",
       "type": "instrument",
       "version": "2.2.0",
       "color": "#FF5C8A",
@@ -16,7 +17,7 @@
         "6 parts",
         "12 solo styles"
       ],
-      "page": "plugins/arpevst-pro.html",
+      "page": "audio-plugins/arpevst-pro.html",
       "icon": "assets/img/plugins/arpevst-pro/icon.png",
       "poster": "assets/img/plugins/arpevst-pro/poster.jpg",
       "video": [
@@ -39,6 +40,7 @@
     {
       "slug": "arpesynth-pro",
       "name": "ArpeSynth",
+      "category": "audio-plugins",
       "type": "instrument",
       "version": "1.0.1",
       "color": "#2ED3C6",
@@ -48,7 +50,7 @@
         "5,000 presets",
         "Arpeggiator"
       ],
-      "page": "plugins/arpesynth-pro.html",
+      "page": "audio-plugins/arpesynth-pro.html",
       "icon": "assets/img/plugins/arpesynth-pro/icon.png",
       "poster": "assets/img/plugins/arpesynth-pro/poster.jpg",
       "video": [
@@ -71,6 +73,7 @@
     {
       "slug": "arpeprothet-pro",
       "name": "ArpeProthet",
+      "category": "audio-plugins",
       "type": "instrument",
       "version": "1.0.1",
       "color": "#FFB020",
@@ -80,7 +83,7 @@
         "8 voices",
         "Arpeggiator"
       ],
-      "page": "plugins/arpeprothet-pro.html",
+      "page": "audio-plugins/arpeprothet-pro.html",
       "icon": "assets/img/plugins/arpeprothet-pro/icon.png",
       "poster": "assets/img/plugins/arpeprothet-pro/poster.jpg",
       "video": [
@@ -103,6 +106,7 @@
     {
       "slug": "arpesid-pro",
       "name": "ArpeSID",
+      "category": "audio-plugins",
       "type": "instrument",
       "version": "1.0.0",
       "color": "#3C78EC",
@@ -112,7 +116,7 @@
         "5,200 presets",
         "10 demo songs"
       ],
-      "page": "plugins/arpesid-pro.html",
+      "page": "audio-plugins/arpesid-pro.html",
       "icon": "assets/img/plugins/arpesid-pro/icon.png",
       "poster": "assets/img/plugins/arpesid-pro/poster.jpg",
       "video": [
@@ -135,6 +139,7 @@
     {
       "slug": "arpetechdrums-pro",
       "name": "ArpeTechDrums",
+      "category": "audio-plugins",
       "type": "instrument",
       "version": "1.0.1",
       "color": "#EF5A1F",
@@ -144,7 +149,7 @@
         "1,200 sounds",
         "20 styles"
       ],
-      "page": "plugins/arpetechdrums-pro.html",
+      "page": "audio-plugins/arpetechdrums-pro.html",
       "icon": "assets/img/plugins/arpetechdrums-pro/icon.png",
       "poster": "assets/img/plugins/arpetechdrums-pro/poster.jpg",
       "video": [
@@ -167,6 +172,7 @@
     {
       "slug": "arpeseqlfo-pro",
       "name": "ArpeSeqLFO",
+      "category": "audio-plugins",
       "type": "effect",
       "version": "1.0.0",
       "color": "#A24CFF",
@@ -176,7 +182,7 @@
         "3 lanes",
         "16 presets"
       ],
-      "page": "plugins/arpeseqlfo-pro.html",
+      "page": "audio-plugins/arpeseqlfo-pro.html",
       "icon": "assets/img/plugins/arpeseqlfo-pro/icon.png",
       "poster": "assets/img/plugins/arpeseqlfo-pro/poster.jpg",
       "video": [
@@ -199,6 +205,7 @@
     {
       "slug": "arpedubstep-pro",
       "name": "ArpeDubstep",
+      "category": "audio-plugins",
       "type": "instrument",
       "version": "1.0.1",
       "color": "#B6F000",
@@ -208,7 +215,7 @@
         "24 presets",
         "AGGRO macro"
       ],
-      "page": "plugins/arpedubstep-pro.html",
+      "page": "audio-plugins/arpedubstep-pro.html",
       "icon": "assets/img/plugins/arpedubstep-pro/icon.png",
       "poster": "assets/img/plugins/arpedubstep-pro/poster.jpg",
       "video": [],
@@ -228,6 +235,7 @@
     {
       "slug": "arpemaster-pro",
       "name": "ArpeMaster",
+      "category": "audio-plugins",
       "type": "effect",
       "version": "1.2.0",
       "color": "#1FD18B",
@@ -237,7 +245,7 @@
         "9 stages",
         "Loudness meters"
       ],
-      "page": "plugins/arpemaster-pro.html",
+      "page": "audio-plugins/arpemaster-pro.html",
       "icon": "assets/img/plugins/arpemaster-pro/icon.png",
       "poster": "assets/img/plugins/arpemaster-pro/poster.jpg",
       "video": [
@@ -260,6 +268,7 @@
     {
       "slug": "arpepads-pro",
       "name": "ArpePADS",
+      "category": "audio-plugins",
       "type": "instrument",
       "version": "1.0.0",
       "color": "#38B4FF",
@@ -269,7 +278,7 @@
         "64 presets",
         "Granular"
       ],
-      "page": "plugins/arpepads-pro.html",
+      "page": "audio-plugins/arpepads-pro.html",
       "icon": "assets/img/plugins/arpepads-pro/icon.png",
       "poster": "assets/img/plugins/arpepads-pro/poster.jpg",
       "video": [
@@ -292,6 +301,7 @@
     {
       "slug": "arpewobble",
       "name": "ArpeWobble",
+      "category": "audio-plugins",
       "type": "instrument",
       "version": "1.0.0",
       "color": "#B6FF00",
@@ -301,7 +311,7 @@
         "192 presets",
         "Wobble"
       ],
-      "page": "plugins/arpewobble.html",
+      "page": "audio-plugins/arpewobble.html",
       "icon": "assets/img/plugins/arpewobble/icon.png",
       "poster": "assets/img/plugins/arpewobble/poster.jpg",
       "video": [
@@ -324,6 +334,7 @@
     {
       "slug": "arpefm",
       "name": "ArpeFM",
+      "category": "audio-plugins",
       "type": "instrument",
       "version": "1.0.0",
       "color": "#6FA8FF",
@@ -333,7 +344,7 @@
         "256 presets",
         "Arpeggiator"
       ],
-      "page": "plugins/arpefm.html",
+      "page": "audio-plugins/arpefm.html",
       "icon": "assets/img/plugins/arpefm/icon.png",
       "poster": "assets/img/plugins/arpefm/poster.jpg",
       "video": [
@@ -356,6 +367,7 @@
     {
       "slug": "arpemodular",
       "name": "ArpeModular",
+      "category": "audio-plugins",
       "type": "instrument",
       "version": "1.0.0",
       "color": "#D9824F",
@@ -365,7 +377,7 @@
         "200 presets",
         "Cables"
       ],
-      "page": "plugins/arpemodular.html",
+      "page": "audio-plugins/arpemodular.html",
       "icon": "assets/img/plugins/arpemodular/icon.png",
       "poster": "assets/img/plugins/arpemodular/poster.jpg",
       "video": [
@@ -388,6 +400,7 @@
     {
       "slug": "arpetrance",
       "name": "ArpeTrance",
+      "category": "audio-plugins",
       "type": "instrument",
       "version": "1.0.1",
       "color": "#6FA8FF",
@@ -397,7 +410,7 @@
         "512 presets",
         "Trance gate"
       ],
-      "page": "plugins/arpetrance.html",
+      "page": "audio-plugins/arpetrance.html",
       "icon": "assets/img/plugins/arpetrance/icon.png",
       "poster": "assets/img/plugins/arpetrance/poster.jpg",
       "video": [
@@ -420,6 +433,7 @@
     {
       "slug": "arperumble",
       "name": "ArpeRumble",
+      "category": "audio-plugins",
       "type": "instrument",
       "version": "1.0.0",
       "color": "#F2A93B",
@@ -429,7 +443,7 @@
         "128 presets",
         "Sequencer"
       ],
-      "page": "plugins/arperumble.html",
+      "page": "audio-plugins/arperumble.html",
       "icon": "assets/img/plugins/arperumble/icon.png",
       "poster": "assets/img/plugins/arperumble/poster.jpg",
       "video": [],
@@ -449,6 +463,7 @@
     {
       "slug": "arpewave",
       "name": "ArpeWave",
+      "category": "audio-plugins",
       "type": "instrument",
       "version": "1.1.0",
       "color": "#E64CC0",
@@ -458,7 +473,7 @@
         "384 presets",
         "4 engines"
       ],
-      "page": "plugins/arpewave.html",
+      "page": "audio-plugins/arpewave.html",
       "icon": "assets/img/plugins/arpewave/icon.png",
       "poster": "assets/img/plugins/arpewave/poster.jpg",
       "video": [],
@@ -478,6 +493,7 @@
     {
       "slug": "arperiser",
       "name": "ArpeRiser",
+      "category": "audio-plugins",
       "type": "instrument",
       "version": "1.0.1",
       "color": "#E0562E",
@@ -487,7 +503,7 @@
         "256 presets",
         "Impact"
       ],
-      "page": "plugins/arperiser.html",
+      "page": "audio-plugins/arperiser.html",
       "icon": "assets/img/plugins/arperiser/icon.png",
       "poster": "assets/img/plugins/arperiser/poster.jpg",
       "video": [],
