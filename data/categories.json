@@ -5,6 +5,12 @@
       "schema": "MultimediaApplication",
       "name": "Audio Plugins",
       "short": "Plugins",
+      "cta": {
+        "h": "Not sure where to start?",
+        "p": "Try ArpeVST to get a whole arrangement from a few chords, then play it on ArpeSynth or ArpeSID.",
+        "label": "Discover ArpeVST",
+        "href": "arpevst-pro.html"
+      },
       "formats": "VST3 plugin and standalone application",
       "meta": "VST3 + standalone",
       "system": "Windows 10 / 11, 64-bit",
@@ -83,14 +89,16 @@
     },
     {
       "slug": "windows-utilities",
+      "formats": "Windows application (installer or portable)",
+      "meta": "Windows app",
       "schema": "UtilitiesApplication",
       "name": "Windows Utilities",
       "tagline": "Small, portable tools for Windows 11.",
       "color": "#4C8DFF",
       "icon": "user",
-      "published": false,
+      "published": true,
       "short": "Windows Utilities",
-      "count": 0,
+      "count": 1,
       "order": 6
     }
   ]

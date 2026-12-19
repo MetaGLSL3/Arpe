@@ -34,7 +34,8 @@
         "formats": [
           "VST3",
           "Standalone"
-        ]
+        ],
+        "extra": []
       }
     },
     {
@@ -67,7 +68,8 @@
         "formats": [
           "VST3",
           "Standalone"
-        ]
+        ],
+        "extra": []
       }
     },
     {
@@ -100,7 +102,8 @@
         "formats": [
           "VST3",
           "Standalone"
-        ]
+        ],
+        "extra": []
       }
     },
     {
@@ -133,7 +136,8 @@
         "formats": [
           "VST3",
           "Standalone"
-        ]
+        ],
+        "extra": []
       }
     },
     {
@@ -166,7 +170,8 @@
         "formats": [
           "VST3",
           "Standalone"
-        ]
+        ],
+        "extra": []
       }
     },
     {
@@ -199,7 +204,8 @@
         "formats": [
           "VST3",
           "Standalone"
-        ]
+        ],
+        "extra": []
       }
     },
     {
@@ -229,7 +235,8 @@
         "formats": [
           "VST3",
           "Standalone"
-        ]
+        ],
+        "extra": []
       }
     },
     {
@@ -262,7 +269,8 @@
         "formats": [
           "VST3",
           "Standalone"
-        ]
+        ],
+        "extra": []
       }
     },
     {
@@ -295,7 +303,8 @@
         "formats": [
           "VST3",
           "Standalone"
-        ]
+        ],
+        "extra": []
       }
     },
     {
@@ -328,7 +337,8 @@
         "formats": [
           "VST3",
           "Standalone"
-        ]
+        ],
+        "extra": []
       }
     },
     {
@@ -361,7 +371,8 @@
         "formats": [
           "VST3",
           "Standalone"
-        ]
+        ],
+        "extra": []
       }
     },
     {
@@ -394,7 +405,8 @@
         "formats": [
           "VST3",
           "Standalone"
-        ]
+        ],
+        "extra": []
       }
     },
     {
@@ -427,7 +439,8 @@
         "formats": [
           "VST3",
           "Standalone"
-        ]
+        ],
+        "extra": []
       }
     },
     {
@@ -457,7 +470,8 @@
         "formats": [
           "VST3",
           "Standalone"
-        ]
+        ],
+        "extra": []
       }
     },
     {
@@ -487,7 +501,8 @@
         "formats": [
           "VST3",
           "Standalone"
-        ]
+        ],
+        "extra": []
       }
     },
     {
@@ -517,6 +532,44 @@
         "formats": [
           "VST3",
           "Standalone"
+        ],
+        "extra": []
+      }
+    },
+    {
+      "slug": "numiseuro",
+      "name": "NumisEuro",
+      "category": "windows-utilities",
+      "type": "utility",
+      "version": "5.0.0",
+      "color": "#D9B35A",
+      "tagline": "A fully offline manager for your euro coin collection: photos, completeness matrix, wishlist and dashboard.",
+      "highlights": [
+        "Coin collection",
+        "Offline",
+        "4 languages"
+      ],
+      "page": "windows-utilities/numiseuro.html",
+      "icon": "assets/img/plugins/numiseuro/icon.png",
+      "poster": "assets/img/plugins/numiseuro/poster.jpg",
+      "video": [],
+      "download": {
+        "file": "NumisEuro-5.0.0-setup.exe",
+        "url": "https://github.com/MetaGLSL3/Arpe/releases/download/numiseuro-v5.0.0/NumisEuro-5.0.0-setup.exe",
+        "size_bytes": 3157039,
+        "size_mb": "3.0",
+        "sha256": "0aedc907c264deaf431266b01ba08290924d8d2136515b67de9f906d2f1a35ee",
+        "platform": "Windows 64-bit",
+        "formats": [
+          "Installer",
+          "Portable"
+        ],
+        "extra": [
+          {
+            "file": "NumisEuro-5.0.0-portable.zip",
+            "label": "Portable version (zip)",
+            "url": "https://github.com/MetaGLSL3/Arpe/releases/download/numiseuro-v5.0.0/NumisEuro-5.0.0-portable.zip"
+          }
         ]
       }
     }
