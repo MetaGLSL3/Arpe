@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 220 64" role="img" aria-label="Arpe by MetaGLSL">
+  <g fill="none" stroke-linecap="round" stroke-width="3.4" transform="translate(2 8)">
+    <path d="M2 8C14 8 24 28 36 28" stroke="#FF5C8A"/>
+    <path d="M2 20C14 20 24 8 36 8" stroke="#6C4CFF"/>
+    <path d="M2 32C14 32 24 48 36 48" stroke="#2ED3C6"/>
+    <path d="M2 44C14 44 24 32 36 32" stroke="#FFB020"/>
+    <circle cx="40" cy="28" r="3.2" stroke="#FF5C8A"/>
+    <circle cx="40" cy="8" r="3.2" stroke="#6C4CFF"/>
+    <circle cx="40" cy="48" r="3.2" stroke="#2ED3C6"/>
+    <circle cx="40" cy="32" r="3.2" stroke="#FFB020"/>
+  </g>
+  <text x="62" y="40" font-family="Poppins, Outfit, 'Segoe UI', Arial, sans-serif" font-weight="700" font-size="34" fill="#F4F2FB" letter-spacing="-0.5">Arpe</text>
+  <text x="64" y="56" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-weight="500" font-size="11" fill="#A29DB8" letter-spacing="1.6">BY METAGLSL</text>
+</svg>

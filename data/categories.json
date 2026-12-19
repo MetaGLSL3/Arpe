@@ -2,8 +2,29 @@
   "categories": [
     {
       "slug": "audio-plugins",
+      "schema": "MultimediaApplication",
       "name": "Audio Plugins",
       "short": "Plugins",
+      "formats": "VST3 plugin and standalone application",
+      "meta": "VST3 + standalone",
+      "system": "Windows 10 / 11, 64-bit",
+      "title": "Free plugins.",
+      "lead": "Instruments, effects and a MIDI tool. All VST3 and standalone for Windows, all free.",
+      "seo": "All the free Arpe plugins: synthesizers, a modular synth, a pad synth, two bass synths, a drum machine, a chord-to-music generator, a motion effect and a mastering chain. VST3 and standalone for Windows.",
+      "filters": [
+        [
+          "instrument",
+          "Instruments"
+        ],
+        [
+          "effect",
+          "Effects"
+        ],
+        [
+          "midi",
+          "MIDI tools"
+        ]
+      ],
       "image": "assets/img/plugins/arpevst-pro/poster.jpg",
       "tagline": "Free VST3 instruments and effects for electronic music.",
       "color": "#6C4CFF",
@@ -14,6 +35,7 @@
     },
     {
       "slug": "shader-tools",
+      "schema": "DesignApplication",
       "name": "Shader & Graphics Tools",
       "tagline": "Editors, converters and viewers for GLSL and Shadertoy shaders.",
       "color": "#2ED3C6",
@@ -25,6 +47,7 @@
     },
     {
       "slug": "creative-animation",
+      "schema": "MultimediaApplication",
       "name": "Creative & Animation",
       "tagline": "2D and 3D animation, creative coding and demoscene tools.",
       "color": "#FF5C8A",
@@ -36,6 +59,7 @@
     },
     {
       "slug": "retro-gaming",
+      "schema": "UtilitiesApplication",
       "name": "Retro Gaming Tools",
       "tagline": "Collection managers, translators and launchers for retro games.",
       "color": "#FFB020",
@@ -47,6 +71,7 @@
     },
     {
       "slug": "games",
+      "schema": "GameApplication",
       "name": "Games",
       "tagline": "Native Windows ports and small games.",
       "color": "#EF5A1F",
@@ -58,6 +83,7 @@
     },
     {
       "slug": "windows-utilities",
+      "schema": "UtilitiesApplication",
       "name": "Windows Utilities",
       "tagline": "Small, portable tools for Windows 11.",
       "color": "#4C8DFF",
