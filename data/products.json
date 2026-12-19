@@ -537,6 +537,40 @@
       }
     },
     {
+      "slug": "arpestudio",
+      "name": "ArpeStudio",
+      "category": "audio-plugins",
+      "type": "instrument",
+      "version": "1.0.0",
+      "color": "#FF9D1C",
+      "tagline": "A four-part electronic instrument that turns a key and scale into a playable arrangement of drums, acid bass and chord stabs.",
+      "highlights": [
+        "Four-part generator",
+        "16-step sequencer",
+        "MIDI export"
+      ],
+      "page": "audio-plugins/arpestudio.html",
+      "icon": "assets/img/plugins/arpestudio/icon.png",
+      "poster": "assets/img/plugins/arpestudio/poster.jpg",
+      "video": [
+        "assets/video/arpestudio.webm",
+        "assets/video/arpestudio.mp4"
+      ],
+      "download": {
+        "file": "ArpeStudio-1.0.0-Setup.exe",
+        "url": "https://github.com/MetaGLSL3/Arpe/releases/download/arpestudio-v1.0.0/ArpeStudio-1.0.0-Setup.exe",
+        "size_bytes": 7032817,
+        "size_mb": "6.7",
+        "sha256": "6b9e00faca0ef7f9975640a98d0624149bf81a95780a9ff85dbdfab06a7c4822",
+        "platform": "Windows 64-bit",
+        "formats": [
+          "VST3",
+          "Standalone"
+        ],
+        "extra": []
+      }
+    },
+    {
       "slug": "numiseuro",
       "name": "NumisEuro",
       "category": "windows-utilities",
