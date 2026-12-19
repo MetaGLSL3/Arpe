@@ -6,7 +6,7 @@
   "plugins": [
     {
       "slug": "arpevst-pro",
-      "name": "ArpeVST Pro",
+      "name": "ArpeVST",
       "type": "instrument",
       "version": "2.2.0",
       "color": "#FF5C8A",
