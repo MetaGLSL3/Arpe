@@ -1,0 +1,214 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Le Petit Editeur GLSL — Free live-coding shader editor with Shadertoy compatibility | Arpe by MetaGLSL</title>
+<meta name="description" content="Le Petit Editeur GLSL is a free live-coding shader editor: multi-pass, Shadertoy compatible, automatic sliders with keyframes, code golfing and export to PNG and MP4.">
+<meta property="og:title" content="Le Petit Editeur GLSL — Free live-coding shader editor with Shadertoy compatibility">
+<meta property="og:description" content="A free live-coding shader editor: multi-pass, Shadertoy compatible, with sliders, golfing and MP4 export.">
+<meta property="og:type" content="website">
+<meta property="og:image" content="https://metaglsl3.github.io/Arpe/assets/img/plugins/petit-editeur-glsl/poster.jpg">
+<meta name="theme-color" content="#22C1B5">
+<script>document.documentElement.className+=" js"</script>
+<link rel="icon" href="../assets/img/favicon.svg" type="image/svg+xml">
+<link rel="preload" href="../assets/fonts/inter-var.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="../assets/fonts/poppins-700.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="../assets/css/style.css">
+<link rel="stylesheet" href="../assets/css/product.css">
+<style>:root{--accent:#22C1B5;--accent-ink:#14121F;--accent-text:#0A6B64;--accent-soft:#DDF7F4}</style>
+<script type="application/ld+json">
+[{"@context": "https://schema.org", "@type": "SoftwareApplication", "name": "Le Petit Editeur GLSL", "applicationCategory": "DesignApplication", "operatingSystem": "Windows 10, Windows 11 (64-bit)", "softwareVersion": "0.1.18", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}, "author": {"@type": "Person", "name": "Patrick JAILLET - MetaGLSL"}}, {"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://metaglsl3.github.io/Arpe/"}, {"@type": "ListItem", "position": 2, "name": "Shader & Graphics Tools", "item": "https://metaglsl3.github.io/Arpe/shader-tools/"}, {"@type": "ListItem", "position": 3, "name": "Le Petit Editeur GLSL"}]}]
+</script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+
+<header class="site-header">
+  <div class="wrap nav">
+    <a class="brand" href="../index.html" aria-label="Arpe by MetaGLSL — home"><img src="../assets/img/logo.svg" alt="Arpe by MetaGLSL" width="160" height="44"></a>
+    <button class="burger" aria-label="Menu" aria-expanded="false"><span></span></button>
+    <ul class="nav-links">
+      <li><a href="index.html" aria-current="page">Shader & Graphics Tools</a></li>
+      <li><a href="../latest.html">Latest</a></li>
+      <li><a href="../install.html">Install</a></li>
+      <li><a href="../about.html">About</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+      <li><a class="btn btn-primary btn-sm" href="../downloads.html">Download</a></li>
+    </ul>
+  </div>
+</header>
+
+<main id="main">
+
+<section class="hero on-dark">
+  <div class="wrap hero-grid">
+    <div>
+      <div class="crumbs"><a href="../index.html">Home</a> &nbsp;/&nbsp; <a href="index.html">Shader & Graphics Tools</a> &nbsp;/&nbsp; Le Petit Editeur GLSL</div>
+      <div class="hero-id">
+        <img src="../assets/img/plugins/petit-editeur-glsl/icon.png" alt="Le Petit Editeur GLSL icon" width="68" height="68">
+        <span class="tag">Live-coding editor · Shader tool</span>
+      </div>
+      <h1>Le Petit Editeur GLSL</h1>
+      <p class="lead">Write a shader and watch it run as you type. Multi-pass, Shadertoy compatible, with sliders that animate and exports to image and video.</p>
+      <a class="btn btn-primary" href="https://github.com/MetaGLSL3/Arpe/releases/download/petit-editeur-glsl-v0.1.18/PetitEditeurGLSL-Setup-0.1.18.exe" download>
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12m0 0l-5-5m5 5l5-5M4 20h16"/></svg>
+        Download free · v0.1.18 (158.5 MB)
+      </a>
+      <a class="btn btn-ghost" href="#features">Discover</a>
+      <div class="hero-meta"><span>100% free</span><span>12 languages</span><span>Windows 64-bit</span></div>
+    </div>
+    <div class="device reveal">
+      <img src="../assets/img/plugins/petit-editeur-glsl/main-window-800.webp" alt="Le Petit Editeur GLSL main window" width="800" height="480" style="width:100%;height:auto;display:block">
+    </div>
+  </div>
+</section>
+
+<div class="wrap">
+  <div class="stats">
+    <div class="stat"><b>5</b><span>passes: Image, Buffers A to D and Common</span></div>
+    <div class="stat"><b>12</b><span>interface languages</span></div>
+    <div class="stat"><b>3</b><span>size targets for code golfing: 2, 4 and 8 KB</span></div>
+    <div class="stat"><b>100%</b><span>free for personal and professional use</span></div>
+  </div>
+</div>
+
+<section class="section" id="features">
+  <div class="wrap center">
+    <span class="eyebrow">Live coding</span>
+    <h2>Type, see, tweak.</h2>
+    <p class="lead">The preview updates as you type. Create multi-pass projects, feed them images, video, audio, a webcam or cubemaps, and keep your shaders in projects.</p>
+    <div class="pill-row reveal"><span class="pill">Multi-pass</span><span class="pill">Shadertoy import</span><span class="pill">GLSL &amp; WGSL</span><span class="pill">Auto sliders</span><span class="pill">Keyframes</span><span class="pill">iChannel inputs</span><span class="pill">Code golfing</span><span class="pill">PNG &amp; MP4</span><span class="pill">HLSL &amp; MSL</span><span class="pill">Shortcuts</span></div>
+  </div>
+</section>
+
+<section class="section alt">
+  <div class="wrap band">
+    <div class="band-text reveal">
+      <span class="eyebrow">The editor</span>
+      <h2>A full workspace for shaders.</h2>
+      <p>Work on the Image pass, Buffers A to D and a Common tab. Plain GLSL and WGSL shaders run too, and you can adjust the preview resolution to keep things smooth.</p>
+      <ul>
+        <li>Shadertoy import by link (a free API key is needed)</li>
+        <li>Inputs on every channel: images, video, audio, webcam, procedural textures and cubemaps</li>
+        <li>Customisable keyboard shortcuts and 12 interface languages</li>
+      </ul>
+    </div>
+    <div class="reveal">
+      <button class="shot" data-full="../assets/img/plugins/petit-editeur-glsl/main-window-1600.webp" data-alt="Le Petit Editeur GLSL main window"><img src="../assets/img/plugins/petit-editeur-glsl/main-window-800.webp" srcset="../assets/img/plugins/petit-editeur-glsl/main-window-800.webp 800w, ../assets/img/plugins/petit-editeur-glsl/main-window-1600.webp 1600w" sizes="(max-width:900px) 100vw, 640px" alt="Le Petit Editeur GLSL main window" width="1600" height="960" loading="lazy"></button><span class="shot-cap">The main window — click to enlarge</span>
+    </div>
+  </div>
+</section>
+
+<section class="section">
+  <div class="wrap band flip">
+    <div class="band-text reveal">
+      <span class="eyebrow">Animate and export</span>
+      <h2>Sliders, keyframes and a video at the end.</h2>
+      <p>Uniforms become sliders automatically, and you can animate them with keyframes and interpolation. When you are happy, export a PNG, an MP4 with music, or the code itself.</p>
+      <ul>
+        <li>Code golfing and minification with 2, 4 and 8 KB targets</li>
+        <li>Export golfed code, or translate it to HLSL and MSL</li>
+        <li>MP4 export with your music</li>
+      </ul>
+    </div>
+    <div class="reveal">
+      <button class="shot" data-full="../assets/img/plugins/petit-editeur-glsl/multipass-1600.webp" data-alt="A multi-pass project in Le Petit Editeur GLSL"><img src="../assets/img/plugins/petit-editeur-glsl/multipass-800.webp" srcset="../assets/img/plugins/petit-editeur-glsl/multipass-800.webp 800w, ../assets/img/plugins/petit-editeur-glsl/multipass-1600.webp 1600w" sizes="(max-width:900px) 100vw, 640px" alt="A multi-pass project in Le Petit Editeur GLSL" width="1600" height="960" loading="lazy"></button><span class="shot-cap">A multi-pass project</span>
+    </div>
+  </div>
+</section>
+
+<section class="section alt">
+  <div class="wrap">
+    <div class="center">
+      <span class="eyebrow">Everything in one editor</span>
+      <h2>Made for shader artists.</h2>
+    </div>
+    <div class="features">
+      <div class="feature reveal"><div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 20l4-1 11-11-3-3L5 16zM14 6l3 3"/></svg></div><h3>Live preview</h3><p>See every change as you type.</p></div>
+      <div class="feature reveal"><div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l9 5-9 5-9-5zM3 13l9 5 9-5"/></svg></div><h3>Multi-pass</h3><p>Image, Buffers A–D and Common, like on Shadertoy.</p></div>
+      <div class="feature reveal"><div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 4v16M12 4v16M19 4v16"/><circle cx="5" cy="9" r="2"/><circle cx="12" cy="15" r="2"/><circle cx="19" cy="8" r="2"/></svg></div><h3>Automatic sliders</h3><p>Uniforms become controls, with keyframes and interpolation.</p></div>
+      <div class="feature reveal"><div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="5"/><circle cx="12" cy="12" r="1"/></svg></div><h3>Code golfing</h3><p>Shrink a shader to fit 2, 4 or 8 KB.</p></div>
+      <div class="feature reveal"><div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v12m0 0l-5-5m5 5l5-5M4 20h16"/></svg></div><h3>Exports</h3><p>PNG, MP4 with music, golfed code, HLSL and MSL.</p></div>
+      <div class="feature reveal"><div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l2.2 5.6L20 9l-4.4 3.8L17 19l-5-3-5 3 1.4-6.2L4 9l5.8-.4z"/></svg></div><h3>12 languages</h3><p>The interface speaks your language.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="section">
+  <div class="wrap" style="max-width:860px">
+    <div class="center"><span class="eyebrow">Details</span><h2>Good to know.</h2></div>
+    <table class="spec reveal">
+      <tr><th>Version</th><td>0.1.18 — December 2026</td></tr>
+      <tr><th>Formats</th><td>Windows application (installer)</td></tr>
+      <tr><th>System</th><td>Windows 10 / 11, 64-bit</td></tr>
+      <tr><th>Type</th><td>Shader editor</td></tr>
+      <tr><th>Languages</th><td>12 interface languages</td></tr>
+      <tr><th>Licence</th><td>Proprietary freeware: free for personal or professional use; the unmodified installer may be redistributed with credit; no reverse engineering or resale</td></tr>
+      <tr><th>Size</th><td>158.5 MB</td></tr>
+      <tr><th>Price</th><td>Free</td></tr>
+      <tr><th>Checksum (SHA-256)</th><td class="hash">47b4d25b40437f067edda61de9592133bf7e3fc8dd88143a5b664624d9c4ee6e</td></tr>
+    </table>
+  </div>
+</section>
+
+<section class="section" id="download" style="padding-top:0">
+  <div class="wrap">
+    <div class="dl reveal">
+      <div>
+        <h2>Get Le Petit Editeur GLSL. It's free.</h2>
+        <p>No account, no ads, no time limit. Download the installer and run it. It is a large download because it includes everything it needs.</p>
+      </div>
+      <div>
+        <a class="btn btn-primary" href="https://github.com/MetaGLSL3/Arpe/releases/download/petit-editeur-glsl-v0.1.18/PetitEditeurGLSL-Setup-0.1.18.exe" download>
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12m0 0l-5-5m5 5l5-5M4 20h16"/></svg>
+          Download for Windows · 158.5 MB
+        </a>
+        
+        <p class="note">Windows may show a security prompt for new software — it is expected. <a href="../install.html#smartscreen">Here is what to do</a>.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="section" style="padding-top:0">
+  <div class="wrap faq" style="max-width:860px">
+    <h2 class="center">Questions</h2>
+    <details><summary>Is it compatible with Shadertoy?</summary><p>Yes: multi-pass shaders, inputs and uniforms follow the Shadertoy conventions. Plain GLSL and WGSL work too.</p></details>
+    <details><summary>How do I import a Shadertoy shader?</summary><p>Paste its link. This needs a free Shadertoy API key, which you can create on the Shadertoy website.</p></details>
+    <details><summary>Why is the installer so large?</summary><p>It includes the video tools needed to export MP4 files, so nothing else has to be installed.</p></details>
+    <details><summary>Can I use it for professional work?</summary><p>Yes. It is free for personal or professional use. See the Legal page for the licence terms.</p></details>
+    <details><summary>Windows shows a warning when I run the installer.</summary><p>This is expected: the installer is not digitally signed. <a href="../install.html#smartscreen">Here is exactly what to do</a>.</p></details>
+  </div>
+</section>
+
+
+<section class="section alt">
+  <div class="wrap">
+    <div class="center"><span class="eyebrow">Also in Shader &amp; Graphics Tools</span><h2>They go well together.</h2></div>
+    <div class="grid grid-3" style="margin-top:40px">
+      <a class="card pcard reveal" href="sliders-gl.html" style="--c:#2ED3C6"><div class="pcard-top"><img src="../assets/img/plugins/sliders-gl/poster.jpg" alt="" style="width:100%;height:100%;border-radius:0;object-fit:cover;box-shadow:none"></div><div class="pcard-body"><span class="tag">Shader tool</span><h3>Sliders GL</h3><p>A Shadertoy-compatible GLSL editor with precise sliders.</p></div></a>
+      <a class="card pcard reveal" href="videotoy.html" style="--c:#7C5CFF"><div class="pcard-top"><img src="../assets/img/plugins/videotoy/poster.jpg" alt="" style="width:100%;height:100%;border-radius:0;object-fit:cover;box-shadow:none"></div><div class="pcard-body"><span class="tag">Shader tool</span><h3>Videotoy</h3><p>Turn shaders into video, frame by frame.</p></div></a>
+    </div>
+  </div>
+</section>
+<section class="section"><div class="wrap center"><span class="eyebrow">More from Arpe</span><h2>Other categories.</h2><div class="cta-row" style="justify-content:center;margin-top:24px"><a class="btn btn-line" href="../audio-plugins/index.html">Audio Plugins</a><a class="btn btn-line" href="../games/index.html">Games</a><a class="btn btn-line" href="../windows-utilities/index.html">Windows Utilities</a></div></div></section>
+
+
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div class="footer-brand"><img src="../assets/img/logo.svg" alt="Arpe by MetaGLSL" width="170" height="48"><p>Free software for Windows.</p></div>
+      <div><p class="fh">Plugins</p><ul><li><a href="../audio-plugins/arpevst-pro.html">ArpeVST</a></li><li><a href="../audio-plugins/arpesynth-pro.html">ArpeSynth</a></li><li><a href="../audio-plugins/arpeprothet-pro.html">ArpeProthet</a></li><li><a href="../audio-plugins/arpesid-pro.html">ArpeSID</a></li><li><a href="../audio-plugins/arpetechdrums-pro.html">ArpeTechDrums</a></li><li><a href="../audio-plugins/arpeseqlfo-pro.html">ArpeSeqLFO</a></li><li><a href="../audio-plugins/arpemaster-pro.html">ArpeMaster</a></li><li><a href="../audio-plugins/arpedubstep-pro.html">ArpeDubstep</a></li><li><a href="../audio-plugins/arpepads-pro.html">ArpePADS</a></li><li><a href="../audio-plugins/arpewobble.html">ArpeWobble</a></li><li><a href="../audio-plugins/arpefm.html">ArpeFM</a></li><li><a href="../audio-plugins/arpetrance.html">ArpeTrance</a></li><li><a href="../audio-plugins/arpemodular.html">ArpeModular</a></li><li><a href="../audio-plugins/arperiser.html">ArpeRiser</a></li><li><a href="../audio-plugins/arperumble.html">ArpeRumble</a></li><li><a href="../audio-plugins/arpewave.html">ArpeWave</a></li></ul></div>
+      <div><p class="fh">Help</p><ul><li><a href="../latest.html">Latest</a></li><li><a href="../downloads.html">Downloads</a></li><li><a href="../install.html">Install guide</a></li><li><a href="../contact.html">Contact</a></li></ul></div>
+      <div><p class="fh">Arpe</p><ul><li><a href="../about.html">About</a></li><li><a href="../legal.html">Legal</a></li><li><a href="mailto:metaglsl@proton.me">metaglsl@proton.me</a></li></ul></div>
+    </div>
+    <div class="footer-bottom"><span>© 2026 Patrick JAILLET - MetaGLSL. All rights reserved.</span><span>VST is a trademark of Steinberg Media Technologies GmbH.</span></div>
+  </div>
+</footer>
+
+<script src="../assets/js/main.js" defer></script>
+</body>
+</html>

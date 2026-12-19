@@ -1,0 +1,263 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Video Converter for Shaders — Free Shadertoy to MP4 converter, up to 8K with sound | Arpe by MetaGLSL</title>
+<meta name="description" content="Video Converter for Shaders exports Shadertoy shaders to frame-perfect H.264 MP4 with AAC sound, from 480p to 8K, with batch export, motion blur and a browser-accurate renderer.">
+<meta property="og:title" content="Video Converter for Shaders — Free Shadertoy to MP4 converter, up to 8K with sound">
+<meta property="og:description" content="Export Shadertoy shaders to frame-perfect H.264 video with sound, up to 8K. Free for Windows.">
+<meta property="og:type" content="website">
+<meta property="og:image" content="https://metaglsl3.github.io/Arpe/assets/img/plugins/video-converter/poster.jpg">
+<meta name="theme-color" content="#FF8A3D">
+<script>document.documentElement.className+=" js"</script>
+<link rel="icon" href="../assets/img/favicon.svg" type="image/svg+xml">
+<link rel="preload" href="../assets/fonts/inter-var.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="../assets/fonts/poppins-700.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="../assets/css/style.css">
+<link rel="stylesheet" href="../assets/css/product.css">
+<style>:root{--accent:#FF8A3D;--accent-ink:#14121F;--accent-text:#A04A0A;--accent-soft:#FFEBDC}</style>
+<script type="application/ld+json">
+[{"@context": "https://schema.org", "@type": "SoftwareApplication", "name": "Video Converter for Shaders", "applicationCategory": "DesignApplication", "operatingSystem": "Windows 10, Windows 11 (64-bit)", "softwareVersion": "3.0.0", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}, "author": {"@type": "Person", "name": "Patrick JAILLET - MetaGLSL"}}, {"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://metaglsl3.github.io/Arpe/"}, {"@type": "ListItem", "position": 2, "name": "Shader & Graphics Tools", "item": "https://metaglsl3.github.io/Arpe/shader-tools/"}, {"@type": "ListItem", "position": 3, "name": "Video Converter for Shaders"}]}]
+</script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+
+<header class="site-header">
+  <div class="wrap nav">
+    <a class="brand" href="../index.html" aria-label="Arpe by MetaGLSL — home"><img src="../assets/img/logo.svg" alt="Arpe by MetaGLSL" width="160" height="44"></a>
+    <button class="burger" aria-label="Menu" aria-expanded="false"><span></span></button>
+    <ul class="nav-links">
+      <li><a href="index.html" aria-current="page">Shader & Graphics Tools</a></li>
+      <li><a href="../latest.html">Latest</a></li>
+      <li><a href="../install.html">Install</a></li>
+      <li><a href="../about.html">About</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+      <li><a class="btn btn-primary btn-sm" href="../downloads.html">Download</a></li>
+    </ul>
+  </div>
+</header>
+
+<main id="main">
+
+<section class="hero on-dark">
+  <div class="wrap hero-grid">
+    <div>
+      <div class="crumbs"><a href="../index.html">Home</a> &nbsp;/&nbsp; <a href="index.html">Shader & Graphics Tools</a> &nbsp;/&nbsp; Video Converter for Shaders</div>
+      <div class="hero-id">
+        <img src="../assets/img/plugins/video-converter/icon.png" alt="Video Converter for Shaders icon" width="68" height="68">
+        <span class="tag">Shader to video · Shader tool</span>
+      </div>
+      <h1>Video Converter for Shaders</h1>
+      <p class="lead">Turn any Shadertoy shader into a frame-perfect MP4 with sound — exactly as it looks in the browser, up to 8K.</p>
+      <a class="btn btn-primary" href="https://github.com/MetaGLSL3/Arpe/releases/download/video-converter-v3.0.0/Vcfs.exe" download>
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12m0 0l-5-5m5 5l5-5M4 20h16"/></svg>
+        Download free · v3.0.0 (27.6 MB)
+      </a>
+      <a class="btn btn-ghost" href="#features">Discover</a>
+      <div class="hero-meta"><span>100% free</span><span>Single file</span><span>Windows 64-bit</span></div>
+    </div>
+    <div class="device reveal">
+      <img src="../assets/img/plugins/video-converter/main-window-800.webp" alt="Video Converter for Shaders main window" width="800" height="667" style="width:100%;height:auto;display:block">
+    </div>
+  </div>
+</section>
+
+<div class="wrap">
+  <div class="stats">
+    <div class="stat"><b>8192</b><span>px per side at most for custom sizes</span></div>
+    <div class="stat"><b>480p–4K</b><span>ready-made sizes</span></div>
+    <div class="stat"><b>3</b><span>shader languages: GLSL, HLSL, WGSL</span></div>
+    <div class="stat"><b>1</b><span>single executable, nothing to install</span></div>
+  </div>
+</div>
+
+<section class="section" id="features">
+  <div class="wrap center">
+    <span class="eyebrow">Shader to MP4</span>
+    <h2>What you see in the browser is what you get.</h2>
+    <p class="lead">The renderer reproduces how a browser draws a shader, so the video matches what you saw on screen, frame for frame.</p>
+    <div class="pill-row reveal"><span class="pill">H.264 + AAC</span><span class="pill">480p to 4K</span><span class="pill">Custom up to 8192 px</span><span class="pill">Batch export</span><span class="pill">Motion blur</span><span class="pill">Multi-pass</span><span class="pill">Cubemaps</span><span class="pill">Sound pass</span><span class="pill">GLSL · HLSL · WGSL</span><span class="pill">Screenshots</span><span class="pill">GIF</span></div>
+  </div>
+</section>
+
+<section class="section alt">
+  <div class="wrap band">
+    <div class="band-text reveal">
+      <span class="eyebrow">Load and preview</span>
+      <h2>Bring a shader in any way you like.</h2>
+      <p>Open a file, type a Shadertoy ID, paste the code or drag and drop it. Multi-pass shaders, cubemaps and sound passes are supported, and a code editor tab lets you adjust things on the spot.</p>
+      <ul>
+        <li>GLSL, HLSL and WGSL</li>
+        <li>Take screenshots as PNG, JPEG, BMP or TIFF</li>
+        <li>Only talks to the network to load a shader from shadertoy.com</li>
+      </ul>
+    </div>
+    <div class="reveal">
+      <button class="shot" data-full="../assets/img/plugins/video-converter/main-window-1600.webp" data-alt="Video Converter for Shaders previewing a shader"><img src="../assets/img/plugins/video-converter/main-window-800.webp" srcset="../assets/img/plugins/video-converter/main-window-800.webp 800w, ../assets/img/plugins/video-converter/main-window-1600.webp 902w" sizes="(max-width:900px) 100vw, 640px" alt="Video Converter for Shaders previewing a shader" width="902" height="752" loading="lazy"></button><span class="shot-cap">Previewing a shader — click to enlarge</span>
+    </div>
+  </div>
+</section>
+
+<section class="section">
+  <div class="wrap band flip">
+    <div class="band-text reveal">
+      <span class="eyebrow">Sound</span>
+      <h2>Add music, or use the shader’s own sound.</h2>
+      <p>Pick a music file for the soundtrack, or use the audio that the shader itself generates, then export it with the video as AAC.</p>
+      <ul>
+        <li>Music file or shader-generated sound</li>
+        <li>Audio and video stay in sync</li>
+      </ul>
+    </div>
+    <div class="reveal">
+      <button class="shot" data-full="../assets/img/plugins/video-converter/audio-1600.webp" data-alt="The audio options of Video Converter for Shaders"><img src="../assets/img/plugins/video-converter/audio-800.webp" srcset="../assets/img/plugins/video-converter/audio-800.webp 800w, ../assets/img/plugins/video-converter/audio-1600.webp 902w" sizes="(max-width:900px) 100vw, 640px" alt="The audio options of Video Converter for Shaders" width="902" height="752" loading="lazy"></button><span class="shot-cap">Audio options</span>
+    </div>
+  </div>
+</section>
+
+<section class="section alt">
+  <div class="wrap band">
+    <div class="band-text reveal">
+      <span class="eyebrow">Export</span>
+      <h2>Big sizes, many shaders.</h2>
+      <p>Choose a ready-made size from 480p to 4K, or a custom one up to 8192 pixels per side, and watch the progress. A batch mode exports several shaders in a row.</p>
+      <ul>
+        <li>Batch export</li>
+        <li>Progress shown while exporting</li>
+      </ul>
+    </div>
+    <div class="reveal">
+      <button class="shot" data-full="../assets/img/plugins/video-converter/export-1600.webp" data-alt="The export progress of Video Converter for Shaders"><img src="../assets/img/plugins/video-converter/export-800.webp" srcset="../assets/img/plugins/video-converter/export-800.webp 800w, ../assets/img/plugins/video-converter/export-1600.webp 902w" sizes="(max-width:900px) 100vw, 640px" alt="The export progress of Video Converter for Shaders" width="902" height="752" loading="lazy"></button><span class="shot-cap">Export progress</span>
+    </div>
+  </div>
+</section>
+
+<section class="section">
+  <div class="wrap band flip">
+    <div class="band-text reveal">
+      <span class="eyebrow">Timeline</span>
+      <h2>Move through time and view.</h2>
+      <p>A timeline and view tools let you scrub through the shader and frame it the way you want before exporting.</p>
+      <ul>
+        <li>Timeline scrubbing</li>
+        <li>View tools for framing</li>
+      </ul>
+    </div>
+    <div class="reveal">
+      <button class="shot" data-full="../assets/img/plugins/video-converter/timeline-1600.webp" data-alt="The timeline and view tools"><img src="../assets/img/plugins/video-converter/timeline-800.webp" srcset="../assets/img/plugins/video-converter/timeline-800.webp 800w, ../assets/img/plugins/video-converter/timeline-1600.webp 902w" sizes="(max-width:900px) 100vw, 640px" alt="The timeline and view tools" width="902" height="752" loading="lazy"></button><span class="shot-cap">Timeline and view tools</span>
+    </div>
+  </div>
+</section>
+
+<section class="section alt">
+  <div class="wrap band">
+    <div class="band-text reveal">
+      <span class="eyebrow">Look</span>
+      <h2>Studio effects.</h2>
+      <p>Add motion blur and other finishing effects to give the video a polished look.</p>
+      <ul>
+        <li>Motion blur</li>
+        <li>Presets</li>
+      </ul>
+    </div>
+    <div class="reveal">
+      <button class="shot" data-full="../assets/img/plugins/video-converter/effects-1600.webp" data-alt="The studio effects of Video Converter for Shaders"><img src="../assets/img/plugins/video-converter/effects-800.webp" srcset="../assets/img/plugins/video-converter/effects-800.webp 800w, ../assets/img/plugins/video-converter/effects-1600.webp 902w" sizes="(max-width:900px) 100vw, 640px" alt="The studio effects of Video Converter for Shaders" width="902" height="752" loading="lazy"></button><span class="shot-cap">Studio effects</span>
+    </div>
+  </div>
+</section>
+
+<section class="section">
+  <div class="wrap">
+    <div class="center">
+      <span class="eyebrow">Frame-perfect by design</span>
+      <h2>A converter you can trust.</h2>
+    </div>
+    <div class="features">
+      <div class="feature reveal"><div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M2 12s4-7 10-7 10 7 10 7-4 7-10 7S2 12 2 12z"/><circle cx="12" cy="12" r="3"/></svg></div><h3>Browser-accurate</h3><p>An ANGLE-based renderer matches how browsers draw shaders.</p></div>
+      <div class="feature reveal"><div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg></div><h3>Frame-perfect</h3><p>Each frame is rendered on its own, so nothing is dropped.</p></div>
+      <div class="feature reveal"><div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 9v6h4l5 4V5L8 9zM16 9a4 4 0 010 6"/></svg></div><h3>With sound</h3><p>Music file or shader-generated audio, encoded as AAC.</p></div>
+      <div class="feature reveal"><div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l9 5-9 5-9-5zM3 13l9 5 9-5"/></svg></div><h3>Batch export</h3><p>Queue several shaders and let it work.</p></div>
+      <div class="feature reveal"><div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 4v16M12 4v16M19 4v16"/><circle cx="5" cy="9" r="2"/><circle cx="12" cy="15" r="2"/><circle cx="19" cy="8" r="2"/></svg></div><h3>Sizes and presets</h3><p>From 480p to 4K, or up to 8192 pixels per side.</p></div>
+      <div class="feature reveal"><div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l8 3v6c0 5-3.5 8-8 9-4.5-1-8-4-8-9V6z"/></svg></div><h3>Private</h3><p>The only network access is loading a shader from shadertoy.com.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="section">
+  <div class="wrap" style="max-width:860px">
+    <div class="center"><span class="eyebrow">Details</span><h2>Good to know.</h2></div>
+    <table class="spec reveal">
+      <tr><th>Version</th><td>3.0.0 — December 2026</td></tr>
+      <tr><th>Formats</th><td>Windows application (installer)</td></tr>
+      <tr><th>System</th><td>Windows 10 / 11, 64-bit</td></tr>
+      <tr><th>Type</th><td>Shader to video converter</td></tr>
+      <tr><th>Output</th><td>H.264 MP4 with AAC sound</td></tr>
+      <tr><th>Licence</th><td>Proprietary freeware; uses FFmpeg libraries (LGPL 2.1 or later) and ANGLE (BSD 3-clause)</td></tr>
+      <tr><th>Size</th><td>27.6 MB</td></tr>
+      <tr><th>Price</th><td>Free</td></tr>
+      <tr><th>Checksum (SHA-256)</th><td class="hash">03b294440009230251243fcfa2a6a37adc46b2bfbabcec97fbb863bed80c547d</td></tr>
+    </table>
+  </div>
+</section>
+
+<section class="section" id="download" style="padding-top:0">
+  <div class="wrap">
+    <div class="dl reveal">
+      <div>
+        <h2>Get Video Converter for Shaders. It's free.</h2>
+        <p>No account, no ads, no time limit. Download the program and run it; there is nothing to install. The relink kit is only for people who want to rebuild the program with their own version of the LGPL libraries.</p>
+      </div>
+      <div>
+        <a class="btn btn-primary" href="https://github.com/MetaGLSL3/Arpe/releases/download/video-converter-v3.0.0/Vcfs.exe" download>
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12m0 0l-5-5m5 5l5-5M4 20h16"/></svg>
+          Download for Windows · 27.6 MB
+        </a>
+        <p class="note" style="margin-bottom:6px"><a href="https://github.com/MetaGLSL3/Arpe/releases/download/video-converter-v3.0.0/Vcfs-relink-kit-3.0.0.zip" download>Relink kit for the LGPL libraries (zip, optional)</a></p>
+        <p class="note">Windows may show a security prompt for new software — it is expected. <a href="../install.html#smartscreen">Here is what to do</a>.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="section" style="padding-top:0">
+  <div class="wrap faq" style="max-width:860px">
+    <h2 class="center">Questions</h2>
+    <details><summary>Does it match what I see on Shadertoy?</summary><p>That is the goal: the renderer is built to reproduce how browsers draw shaders.</p></details>
+    <details><summary>What is the relink kit?</summary><p>The program uses FFmpeg libraries under the LGPL. The kit lets you rebuild it with your own version of those libraries. Most people never need it.</p></details>
+    <details><summary>Does it connect to the internet?</summary><p>Only to load a shader from shadertoy.com when you ask it to.</p></details>
+    <details><summary>Windows shows a warning when I run it.</summary><p>This is expected: the program is not digitally signed. <a href="../install.html#smartscreen">Here is exactly what to do</a>.</p></details>
+  </div>
+</section>
+
+
+<section class="section alt">
+  <div class="wrap">
+    <div class="center"><span class="eyebrow">Also in Shader &amp; Graphics Tools</span><h2>They go well together.</h2></div>
+    <div class="grid grid-3" style="margin-top:40px">
+      <a class="card pcard reveal" href="videotoy.html" style="--c:#7C5CFF"><div class="pcard-top"><img src="../assets/img/plugins/videotoy/poster.jpg" alt="" style="width:100%;height:100%;border-radius:0;object-fit:cover;box-shadow:none"></div><div class="pcard-body"><span class="tag">Shader tool</span><h3>Videotoy</h3><p>Turn shaders into video, frame by frame.</p></div></a>
+      <a class="card pcard reveal" href="sliders-gl.html" style="--c:#2ED3C6"><div class="pcard-top"><img src="../assets/img/plugins/sliders-gl/poster.jpg" alt="" style="width:100%;height:100%;border-radius:0;object-fit:cover;box-shadow:none"></div><div class="pcard-body"><span class="tag">Shader tool</span><h3>Sliders GL</h3><p>A Shadertoy-compatible GLSL editor with precise sliders.</p></div></a>
+    </div>
+  </div>
+</section>
+<section class="section"><div class="wrap center"><span class="eyebrow">More from Arpe</span><h2>Other categories.</h2><div class="cta-row" style="justify-content:center;margin-top:24px"><a class="btn btn-line" href="../audio-plugins/index.html">Audio Plugins</a><a class="btn btn-line" href="../games/index.html">Games</a><a class="btn btn-line" href="../windows-utilities/index.html">Windows Utilities</a></div></div></section>
+
+
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div class="footer-brand"><img src="../assets/img/logo.svg" alt="Arpe by MetaGLSL" width="170" height="48"><p>Free software for Windows.</p></div>
+      <div><p class="fh">Plugins</p><ul><li><a href="../audio-plugins/arpevst-pro.html">ArpeVST</a></li><li><a href="../audio-plugins/arpesynth-pro.html">ArpeSynth</a></li><li><a href="../audio-plugins/arpeprothet-pro.html">ArpeProthet</a></li><li><a href="../audio-plugins/arpesid-pro.html">ArpeSID</a></li><li><a href="../audio-plugins/arpetechdrums-pro.html">ArpeTechDrums</a></li><li><a href="../audio-plugins/arpeseqlfo-pro.html">ArpeSeqLFO</a></li><li><a href="../audio-plugins/arpemaster-pro.html">ArpeMaster</a></li><li><a href="../audio-plugins/arpedubstep-pro.html">ArpeDubstep</a></li><li><a href="../audio-plugins/arpepads-pro.html">ArpePADS</a></li><li><a href="../audio-plugins/arpewobble.html">ArpeWobble</a></li><li><a href="../audio-plugins/arpefm.html">ArpeFM</a></li><li><a href="../audio-plugins/arpetrance.html">ArpeTrance</a></li><li><a href="../audio-plugins/arpemodular.html">ArpeModular</a></li><li><a href="../audio-plugins/arperiser.html">ArpeRiser</a></li><li><a href="../audio-plugins/arperumble.html">ArpeRumble</a></li><li><a href="../audio-plugins/arpewave.html">ArpeWave</a></li></ul></div>
+      <div><p class="fh">Help</p><ul><li><a href="../latest.html">Latest</a></li><li><a href="../downloads.html">Downloads</a></li><li><a href="../install.html">Install guide</a></li><li><a href="../contact.html">Contact</a></li></ul></div>
+      <div><p class="fh">Arpe</p><ul><li><a href="../about.html">About</a></li><li><a href="../legal.html">Legal</a></li><li><a href="mailto:metaglsl@proton.me">metaglsl@proton.me</a></li></ul></div>
+    </div>
+    <div class="footer-bottom"><span>© 2026 Patrick JAILLET - MetaGLSL. All rights reserved.</span><span>VST is a trademark of Steinberg Media Technologies GmbH.</span></div>
+  </div>
+</footer>
+
+<script src="../assets/js/main.js" defer></script>
+</body>
+</html>

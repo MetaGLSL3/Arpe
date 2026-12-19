@@ -46,9 +46,14 @@
       "tagline": "Editors, converters and viewers for GLSL and Shadertoy shaders.",
       "color": "#2ED3C6",
       "icon": "lanes",
-      "published": false,
+      "published": true,
+      "formats": "Windows application (installer)",
+      "meta": "Windows app",
+      "title": "Shader tools.",
+      "lead": "Editors and converters for GLSL and Shadertoy shaders. All native Windows applications, all free.",
+      "seo": "Free Windows tools for GLSL and Shadertoy shaders: shader editors, a video converter and an animation exporter.",
       "short": "Shader & Graphics Tools",
-      "count": 0,
+      "count": 4,
       "order": 2
     },
     {
@@ -82,9 +87,14 @@
       "tagline": "Native Windows ports and small games.",
       "color": "#EF5A1F",
       "icon": "gift",
-      "published": false,
+      "published": true,
+      "formats": "Windows game (installer or portable)",
+      "meta": "Windows game",
+      "title": "Free games.",
+      "lead": "Native Windows ports of classic games, free to play.",
+      "seo": "Free native Windows ports of classic games.",
       "short": "Games",
-      "count": 0,
+      "count": 1,
       "order": 5
     },
     {
@@ -98,7 +108,7 @@
       "icon": "user",
       "published": true,
       "short": "Windows Utilities",
-      "count": 1,
+      "count": 4,
       "order": 6
     }
   ]

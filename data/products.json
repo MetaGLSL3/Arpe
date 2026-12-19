@@ -572,6 +572,266 @@
           }
         ]
       }
+    },
+    {
+      "slug": "sophia-win11",
+      "name": "Sophia for Windows 11",
+      "category": "windows-utilities",
+      "type": "utility",
+      "version": "1.2.0.0",
+      "color": "#D4AF37",
+      "tagline": "A native Windows 11 app to tune privacy, interface, gaming and security with 97 reversible tweaks.",
+      "highlights": [
+        "97 tweaks",
+        "Reversible",
+        "Offline"
+      ],
+      "page": "windows-utilities/sophia-win11.html",
+      "icon": "assets/img/plugins/sophia-win11/icon.png",
+      "poster": "assets/img/plugins/sophia-win11/poster.jpg",
+      "video": [],
+      "download": {
+        "file": "SophiaWin11-Setup.exe",
+        "url": "https://github.com/MetaGLSL3/Arpe/releases/download/sophia-win11-v1.2.0.0/SophiaWin11-Setup.exe",
+        "size_bytes": 79846148,
+        "size_mb": "76.1",
+        "sha256": "6a7237750d14ab1434d33bb9ce14d58aa82463bf98e1eb8e827dfe323570e93d",
+        "platform": "Windows 64-bit",
+        "formats": [
+          "Installer"
+        ],
+        "extra": []
+      }
+    },
+    {
+      "slug": "markdown-editor",
+      "name": "MarkDown Editor",
+      "category": "windows-utilities",
+      "type": "utility",
+      "version": "0.9.0",
+      "color": "#3B82F6",
+      "tagline": "A fast, native Markdown editor and viewer with a clean rendered view. Portable, offline, no telemetry.",
+      "highlights": [
+        "Portable",
+        "Light and dark",
+        "Offline"
+      ],
+      "page": "windows-utilities/markdown-editor.html",
+      "icon": "assets/img/plugins/markdown-editor/icon.png",
+      "poster": "assets/img/plugins/markdown-editor/poster.jpg",
+      "video": [],
+      "download": {
+        "file": "MarkDownEditor-portable-win-x64.zip",
+        "url": "https://github.com/MetaGLSL3/Arpe/releases/download/markdown-editor-v0.9.0/MarkDownEditor-portable-win-x64.zip",
+        "size_bytes": 73083471,
+        "size_mb": "69.7",
+        "sha256": "e2c2ee39b394b208de2ca03a953cfb33e7efe0cf83e4c5aada98e0c6dff54db0",
+        "platform": "Windows 64-bit",
+        "formats": [
+          "Portable"
+        ],
+        "extra": []
+      }
+    },
+    {
+      "slug": "nothingearpc",
+      "name": "NothingEarPC",
+      "category": "windows-utilities",
+      "type": "utility",
+      "version": "0.2.0",
+      "color": "#E5E5E5",
+      "tagline": "Control your Nothing Ear (2) from Windows 11: noise control, equalizer, gestures and battery.",
+      "highlights": [
+        "Noise control",
+        "Equalizer",
+        "Unofficial"
+      ],
+      "page": "windows-utilities/nothingearpc.html",
+      "icon": "assets/img/plugins/nothingearpc/icon.png",
+      "poster": "assets/img/plugins/nothingearpc/poster.jpg",
+      "video": [],
+      "download": {
+        "file": "NothingEarPC-0.2.0-setup-win64.exe",
+        "url": "https://github.com/MetaGLSL3/Arpe/releases/download/nothingearpc-v0.2.0/NothingEarPC-0.2.0-setup-win64.exe",
+        "size_bytes": 39215323,
+        "size_mb": "37.4",
+        "sha256": "d5308c71b73451b17d63118a5bf330eab923ac8deec0e50a8d6b91f5c083e238",
+        "platform": "Windows 64-bit",
+        "formats": [
+          "Installer",
+          "Portable"
+        ],
+        "extra": [
+          {
+            "file": "NothingEarPC-0.2.0-portable-win64.zip",
+            "label": "Portable version (zip)",
+            "url": "https://github.com/MetaGLSL3/Arpe/releases/download/nothingearpc-v0.2.0/NothingEarPC-0.2.0-portable-win64.zip"
+          }
+        ]
+      }
+    },
+    {
+      "slug": "sliders-gl",
+      "name": "Sliders GL",
+      "category": "shader-tools",
+      "type": "shader tool",
+      "version": "1.0.1",
+      "color": "#2ED3C6",
+      "tagline": "A Shadertoy-compatible GLSL editor with a Blender-style interface and precise uniform sliders.",
+      "highlights": [
+        "GLSL",
+        "Shadertoy import",
+        "Offline"
+      ],
+      "page": "shader-tools/sliders-gl.html",
+      "icon": "assets/img/plugins/sliders-gl/icon.png",
+      "poster": "assets/img/plugins/sliders-gl/poster.jpg",
+      "video": [],
+      "download": {
+        "file": "Sliders.GL_1.0.1_x64-setup.exe",
+        "url": "https://github.com/MetaGLSL3/Arpe/releases/download/sliders-gl-v1.0.1/Sliders.GL_1.0.1_x64-setup.exe",
+        "size_bytes": 7901209,
+        "size_mb": "7.5",
+        "sha256": "23747efd116dd4a7672c11c284a76200794ecf054141a21a1c30704f0fcaa273",
+        "platform": "Windows 64-bit",
+        "formats": [
+          "Installer"
+        ],
+        "extra": []
+      }
+    },
+    {
+      "slug": "petit-editeur-glsl",
+      "name": "Le Petit Editeur GLSL",
+      "category": "shader-tools",
+      "type": "shader tool",
+      "version": "0.1.18",
+      "color": "#22C1B5",
+      "tagline": "A live-coding shader editor: multi-pass, Shadertoy compatible, automatic sliders and video export.",
+      "highlights": [
+        "Multi-pass",
+        "Code golfing",
+        "MP4 export"
+      ],
+      "page": "shader-tools/petit-editeur-glsl.html",
+      "icon": "assets/img/plugins/petit-editeur-glsl/icon.png",
+      "poster": "assets/img/plugins/petit-editeur-glsl/poster.jpg",
+      "video": [],
+      "download": {
+        "file": "PetitEditeurGLSL-Setup-0.1.18.exe",
+        "url": "https://github.com/MetaGLSL3/Arpe/releases/download/petit-editeur-glsl-v0.1.18/PetitEditeurGLSL-Setup-0.1.18.exe",
+        "size_bytes": 166221279,
+        "size_mb": "158.5",
+        "sha256": "47b4d25b40437f067edda61de9592133bf7e3fc8dd88143a5b664624d9c4ee6e",
+        "platform": "Windows 64-bit",
+        "formats": [
+          "Installer"
+        ],
+        "extra": []
+      }
+    },
+    {
+      "slug": "videotoy",
+      "name": "Videotoy",
+      "category": "shader-tools",
+      "type": "shader tool",
+      "version": "2.4.1",
+      "color": "#7C5CFF",
+      "tagline": "Turn Shadertoy-style shaders into video and animated images, frame by frame.",
+      "highlights": [
+        "GLSL · WGSL · HLSL",
+        "Deterministic",
+        "Video export"
+      ],
+      "page": "shader-tools/videotoy.html",
+      "icon": "assets/img/plugins/videotoy/icon.png",
+      "poster": "assets/img/plugins/videotoy/poster.jpg",
+      "video": [],
+      "download": {
+        "file": "Videotoy-Setup-2.4.1.exe",
+        "url": "https://github.com/MetaGLSL3/Arpe/releases/download/videotoy-v2.4.1/Videotoy-Setup-2.4.1.exe",
+        "size_bytes": 36217967,
+        "size_mb": "34.5",
+        "sha256": "c1ce0705b856aea52d7d8cd6f8e25822c5a8816fe0ea2bf0b993c153b85f99e7",
+        "platform": "Windows 64-bit",
+        "formats": [
+          "Installer"
+        ],
+        "extra": []
+      }
+    },
+    {
+      "slug": "video-converter",
+      "name": "Video Converter for Shaders",
+      "category": "shader-tools",
+      "type": "shader tool",
+      "version": "3.0.0",
+      "color": "#FF8A3D",
+      "tagline": "Export Shadertoy shaders to frame-perfect H.264 video, up to 8K, with sound.",
+      "highlights": [
+        "H.264 + AAC",
+        "Up to 8K",
+        "Batch export"
+      ],
+      "page": "shader-tools/video-converter.html",
+      "icon": "assets/img/plugins/video-converter/icon.png",
+      "poster": "assets/img/plugins/video-converter/poster.jpg",
+      "video": [],
+      "download": {
+        "file": "Vcfs.exe",
+        "url": "https://github.com/MetaGLSL3/Arpe/releases/download/video-converter-v3.0.0/Vcfs.exe",
+        "size_bytes": 28936060,
+        "size_mb": "27.6",
+        "sha256": "03b294440009230251243fcfa2a6a37adc46b2bfbabcec97fbb863bed80c547d",
+        "platform": "Windows 64-bit",
+        "formats": [
+          "Application"
+        ],
+        "extra": [
+          {
+            "file": "Vcfs-relink-kit-3.0.0.zip",
+            "label": "Relink kit for the LGPL libraries (zip)",
+            "url": "https://github.com/MetaGLSL3/Arpe/releases/download/video-converter-v3.0.0/Vcfs-relink-kit-3.0.0.zip"
+          }
+        ]
+      }
+    },
+    {
+      "slug": "abuse",
+      "name": "Abuse",
+      "category": "games",
+      "type": "game",
+      "version": "0.9.0",
+      "color": "#EF5A1F",
+      "tagline": "A native Windows 11 port of the 1995 run-and-gun classic, with a level editor and network play.",
+      "highlights": [
+        "Classic",
+        "Level editor",
+        "Multiplayer"
+      ],
+      "page": "games/abuse.html",
+      "icon": "assets/img/plugins/abuse/icon.png",
+      "poster": "assets/img/plugins/abuse/poster.jpg",
+      "video": [],
+      "download": {
+        "file": "abuse-0.9.0-setup.exe",
+        "url": "https://github.com/MetaGLSL3/Arpe/releases/download/abuse-v0.9.0/abuse-0.9.0-setup.exe",
+        "size_bytes": 6991522,
+        "size_mb": "6.7",
+        "sha256": "b7b0d4636ca89d45a07e1b85b1dcacbc8f0f7761a609e8e1aa1d0842fe9af89e",
+        "platform": "Windows 64-bit",
+        "formats": [
+          "Installer",
+          "Portable"
+        ],
+        "extra": [
+          {
+            "file": "abuse-0.9.0-win64.zip",
+            "label": "Portable version (zip)",
+            "url": "https://github.com/MetaGLSL3/Arpe/releases/download/abuse-v0.9.0/abuse-0.9.0-win64.zip"
+          }
+        ]
+      }
     }
   ]
 }
