@@ -540,6 +540,40 @@
       }
     },
     {
+      "slug": "psyrevolution",
+      "name": "PsyRevolution",
+      "category": "audio-plugins",
+      "type": "instrument",
+      "version": "1.0.0",
+      "color": "#3D8FE0",
+      "tagline": "A psytrance groovebox with a tuned kick, a rolling bass, an acid line and a stereo trance gate, locked to your tempo.",
+      "highlights": [
+        "Psytrance",
+        "64 presets",
+        "Trance gate"
+      ],
+      "page": "audio-plugins/psyrevolution.html",
+      "icon": "assets/img/plugins/psyrevolution/icon.png",
+      "poster": "assets/img/plugins/psyrevolution/poster.jpg",
+      "video": [
+        "assets/video/psyrevolution.webm",
+        "assets/video/psyrevolution.mp4"
+      ],
+      "download": {
+        "file": "PsyRevolution-1.0.0-Setup.exe",
+        "url": "https://github.com/MetaGLSL3/Arpe/releases/download/psyrevolution-v1.0.0/PsyRevolution-1.0.0-Setup.exe",
+        "size_bytes": 32114125,
+        "size_mb": "30.6",
+        "sha256": "d5ff7059cfc6393f63c43731c60c7ab3c18662105e565753ffe4b341d02b637e",
+        "platform": "Windows 64-bit",
+        "formats": [
+          "VST3",
+          "Standalone"
+        ],
+        "extra": []
+      }
+    },
+    {
       "slug": "arperiser",
       "name": "ArpeRiser",
       "category": "audio-plugins",

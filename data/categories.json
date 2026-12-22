@@ -16,7 +16,7 @@
       "system": "Windows 10 / 11, 64-bit",
       "title": "Free plugins.",
       "lead": "Instruments, effects and a MIDI tool. All VST3 and standalone for Windows, all free.",
-      "seo": "All the free Arpe plugins: synthesizers, a modular synth, a pad synth, two bass synths, a drum machine, a chord-to-music generator, a motion effect and a mastering chain. VST3 and standalone for Windows.",
+      "seo": "All the free Arpe plugins: synthesizers, a modular synth, a pad synth, two bass synths, a drum machine, a psytrance groovebox, a chord-to-music generator, a motion effect and a mastering chain. VST3 and standalone for Windows.",
       "filters": [
         [
           "instrument",
@@ -36,7 +36,7 @@
       "color": "#6C4CFF",
       "icon": "keys",
       "published": true,
-      "count": 18,
+      "count": 19,
       "order": 1
     },
     {
