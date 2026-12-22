@@ -475,37 +475,6 @@
       }
     },
     {
-      "slug": "arpecrush",
-      "name": "ArpeCrush",
-      "category": "audio-plugins",
-      "type": "effect",
-      "version": "1.0.0",
-      "color": "#B6FF00",
-      "tagline": "A three-band distortion and compression effect with a protected sub and 96 factory presets.",
-      "highlights": [
-        "Multiband effect",
-        "96 presets",
-        "Protected sub"
-      ],
-      "page": "audio-plugins/arpecrush.html",
-      "icon": "assets/img/plugins/arpecrush/icon.png",
-      "poster": "assets/img/plugins/arpecrush/poster.jpg",
-      "video": [],
-      "download": {
-        "file": "ArpeCrush-1.0.0-Setup.exe",
-        "url": "https://github.com/MetaGLSL3/Arpe/releases/download/arpecrush-v1.0.0/ArpeCrush-1.0.0-Setup.exe",
-        "size_bytes": 4508163,
-        "size_mb": "4.3",
-        "sha256": "83a40d9486adbacc5d7f20ad748caf61e6733d4b47df2dd9ba9065773588a95b",
-        "platform": "Windows 64-bit",
-        "formats": [
-          "VST3",
-          "Standalone"
-        ],
-        "extra": []
-      }
-    },
-    {
       "slug": "arpeacid",
       "name": "ArpeAcid",
       "category": "audio-plugins",
