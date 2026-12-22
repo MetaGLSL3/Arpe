@@ -1,0 +1,271 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>HybridSynth — Free polyphonic wavetable synth with warps and a mod matrix | Arpe by MetaGLSL</title>
+<meta name="description" content="HybridSynth is a free polyphonic wavetable synthesizer: two oscillators with 64 tables, WAV import, 16-voice unison and seven warps, two filters, drawable LFOs, a 32-slot modulation matrix, six effects and 128 presets. VST3 and standalone for Windows.">
+<meta property="og:title" content="HybridSynth — Free polyphonic wavetable synth with warps and a mod matrix">
+<meta property="og:description" content="A free polyphonic wavetable synth: two warped oscillators, two filters, drawable LFOs and a 32-slot modulation matrix. VST3 + standalone for Windows.">
+<meta property="og:type" content="website">
+<meta property="og:image" content="https://metaglsl3.github.io/Arpe/assets/img/plugins/hybridsynth/poster.jpg">
+<meta name="theme-color" content="#70D6F0">
+<script>document.documentElement.className+=" js"</script>
+<link rel="icon" href="../assets/img/favicon.svg" type="image/svg+xml">
+<link rel="preload" href="../assets/fonts/inter-var.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="../assets/fonts/poppins-700.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="../assets/css/style.css">
+<link rel="stylesheet" href="../assets/css/product.css">
+<style>:root{--accent:#70D6F0;--accent-ink:#14121F;--accent-text:#13627A;--accent-soft:#E2F6FC}</style>
+<script type="application/ld+json">
+[{"@context": "https://schema.org", "@type": "SoftwareApplication", "name": "HybridSynth", "applicationCategory": "MultimediaApplication", "operatingSystem": "Windows 10, Windows 11 (64-bit)", "softwareVersion": "1.0.1", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}, "author": {"@type": "Person", "name": "Patrick JAILLET - MetaGLSL"}}, {"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://metaglsl3.github.io/Arpe/"}, {"@type": "ListItem", "position": 2, "name": "Audio Plugins", "item": "https://metaglsl3.github.io/Arpe/audio-plugins/"}, {"@type": "ListItem", "position": 3, "name": "HybridSynth"}]}]
+</script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+
+<header class="site-header">
+  <div class="wrap nav">
+    <a class="brand" href="../index.html" aria-label="Arpe by MetaGLSL — home"><img src="../assets/img/logo.svg" alt="Arpe by MetaGLSL" width="160" height="44"></a>
+    <button class="burger" aria-label="Menu" aria-expanded="false"><span></span></button>
+    <ul class="nav-links">
+      <li><a href="index.html" aria-current="page">Plugins</a></li>
+      <li><a href="../latest.html">Latest</a></li>
+      <li><a href="../install.html">Install</a></li>
+      <li><a href="../about.html">About</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+      <li><a class="btn btn-primary btn-sm" href="../downloads.html">Download</a></li>
+    </ul>
+  </div>
+</header>
+
+<main id="main">
+
+<section class="hero on-dark">
+  <div class="wrap hero-grid">
+    <div>
+      <div class="crumbs"><a href="../index.html">Home</a> &nbsp;/&nbsp; <a href="index.html">Plugins</a> &nbsp;/&nbsp; HybridSynth</div>
+      <div class="hero-id">
+        <img src="../assets/img/plugins/hybridsynth/icon.png" alt="HybridSynth icon" width="68" height="68">
+        <span class="tag">Wavetable synth · Instrument</span>
+      </div>
+      <h1>HybridSynth</h1>
+      <p class="lead">Two wavetable oscillators that morph, stack and bend into each other, two filters, three envelopes, four LFOs you draw yourself and a modulation matrix that reaches almost every knob. Every factory sound is synthesized.</p>
+      <a class="btn btn-primary" href="https://github.com/MetaGLSL3/Arpe/releases/download/hybridsynth-v1.0.1/HybridSynth-1.0.1-Setup.exe" download>
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12m0 0l-5-5m5 5l5-5M4 20h16"/></svg>
+        Download free · v1.0.1 (60.2 MB)
+      </a>
+      <a class="btn btn-ghost" href="#features">Discover</a>
+      <div class="hero-meta"><span>100% free</span><span>VST3 + standalone</span><span>Windows 64-bit</span></div>
+    </div>
+    <div class="device reveal">
+      <video autoplay muted loop playsinline preload="metadata" poster="../assets/img/plugins/hybridsynth/poster.jpg" aria-label="HybridSynth in action"><source src="../assets/video/hybridsynth.webm" type="video/webm"><source src="../assets/video/hybridsynth.mp4" type="video/mp4"></video>
+    </div>
+  </div>
+</section>
+
+<div class="wrap">
+  <div class="stats">
+    <div class="stat"><b>128</b><span>factory presets</span></div>
+    <div class="stat"><b>64</b><span>wavetables</span></div>
+    <div class="stat"><b>32</b><span>modulation slots</span></div>
+    <div class="stat"><b>16</b><span>unison voices per oscillator</span></div>
+  </div>
+</div>
+
+<section class="section" id="features">
+  <div class="wrap center">
+    <span class="eyebrow">Hybrid wavetable synth</span>
+    <h2>Morph a sound until it moves.</h2>
+    <p class="lead">Sweep through the frames of a wavetable, warp its cycle, stack up to sixteen detuned copies and let the LFOs and envelopes move it all. The screens show what you hear while you play.</p>
+    <div class="pill-row reveal"><span class="pill">64 wavetables</span><span class="pill">WAV import</span><span class="pill">Unison</span><span class="pill">7 warps</span><span class="pill">Sub and noise</span><span class="pill">2 filters</span><span class="pill">Drawable LFOs</span><span class="pill">Mod matrix</span><span class="pill">6 effects</span></div>
+  </div>
+</section>
+
+<section class="section alt">
+  <div class="wrap band">
+    <div class="band-text reveal">
+      <span class="eyebrow">Oscillators</span>
+      <h2>Two oscillators, seven warps.</h2>
+      <p>Each oscillator plays one of 64 wavetables, or your own WAV file, and its screen draws the frames as you move through them. A warp reshapes the cycle: sync, bend, pulse width, mirror, or FM, AM and ring modulation from the other oscillator.</p>
+      <ul>
+        <li>Up to 16 unison voices with detune, blend and stereo width</li>
+        <li>A sub oscillator in four shapes and eight noise colours</li>
+        <li>Import any WAV file of up to 256 frames</li>
+      </ul>
+    </div>
+    <div class="reveal">
+      <button class="shot" data-full="../assets/img/plugins/hybridsynth/main-window-1600.webp" data-alt="The HybridSynth oscillator page"><img src="../assets/img/plugins/hybridsynth/main-window-800.webp" srcset="../assets/img/plugins/hybridsynth/main-window-800.webp 800w, ../assets/img/plugins/hybridsynth/main-window-1600.webp 1600w" sizes="(max-width:900px) 100vw, 640px" alt="The HybridSynth oscillator page" width="1600" height="1000" loading="lazy"></button><span class="shot-cap">The oscillator page · click to enlarge</span>
+    </div>
+  </div>
+</section>
+
+<section class="section">
+  <div class="wrap band flip">
+    <div class="band-text reveal">
+      <span class="eyebrow">Filters</span>
+      <h2>Two filters, side by side or in a row.</h2>
+      <p>Low-pass, high-pass, band-pass and comb filters with drive and key tracking. Chain the two filters, or run them in parallel and blend between them. The response curves follow every knob and every modulation.</p>
+      <ul>
+        <li>Low-pass 12 and 24, high-pass, band-pass and comb</li>
+        <li>Serial or parallel routing with a balance control</li>
+        <li>Poly, mono and legato voices with portamento</li>
+      </ul>
+    </div>
+    <div class="reveal">
+      <button class="shot" data-full="../assets/img/plugins/hybridsynth/filter-1600.webp" data-alt="The HybridSynth filter page"><img src="../assets/img/plugins/hybridsynth/filter-800.webp" srcset="../assets/img/plugins/hybridsynth/filter-800.webp 800w, ../assets/img/plugins/hybridsynth/filter-1600.webp 1600w" sizes="(max-width:900px) 100vw, 640px" alt="The HybridSynth filter page" width="1600" height="1000" loading="lazy"></button><span class="shot-cap">The filters and the voice settings</span>
+    </div>
+  </div>
+</section>
+
+<section class="section alt">
+  <div class="wrap band">
+    <div class="band-text reveal">
+      <span class="eyebrow">Modulation</span>
+      <h2>Draw the motion.</h2>
+      <p>Three envelopes and four LFOs, each with its own screen. Draw an LFO shape with up to 32 points, bend its segments and snap it to a grid, then sync it to your tempo or let it run free.</p>
+      <ul>
+        <li>Envelopes with attack, hold, decay, sustain and release</li>
+        <li>Free, retriggered or one-shot LFOs with rise and smoothing</li>
+        <li>A moving dot shows where each envelope and LFO is</li>
+      </ul>
+    </div>
+    <div class="reveal">
+      <button class="shot" data-full="../assets/img/plugins/hybridsynth/modulation-1600.webp" data-alt="The HybridSynth modulation page"><img src="../assets/img/plugins/hybridsynth/modulation-800.webp" srcset="../assets/img/plugins/hybridsynth/modulation-800.webp 800w, ../assets/img/plugins/hybridsynth/modulation-1600.webp 1600w" sizes="(max-width:900px) 100vw, 640px" alt="The HybridSynth modulation page" width="1600" height="1000" loading="lazy"></button><span class="shot-cap">Envelopes and drawable LFOs</span>
+    </div>
+  </div>
+</section>
+
+<section class="section">
+  <div class="wrap band flip">
+    <div class="band-text reveal">
+      <span class="eyebrow">Matrix</span>
+      <h2>Thirty-two routes to anywhere.</h2>
+      <p>Connect envelopes, LFOs, macros, velocity, the mod wheel, aftertouch or a random value to 45 destinations. Each slot has an amount, a second modulator to scale it and a curve, and a ring around every knob shows how far it moves.</p>
+      <ul>
+        <li>32 slots with amount, aux modulator, curve and bypass</li>
+        <li>Four macros on the top bar</li>
+        <li>Modulation rings that follow the last note you play</li>
+      </ul>
+    </div>
+    <div class="reveal">
+      <button class="shot" data-full="../assets/img/plugins/hybridsynth/matrix-1600.webp" data-alt="The HybridSynth modulation matrix"><img src="../assets/img/plugins/hybridsynth/matrix-800.webp" srcset="../assets/img/plugins/hybridsynth/matrix-800.webp 800w, ../assets/img/plugins/hybridsynth/matrix-1600.webp 1600w" sizes="(max-width:900px) 100vw, 640px" alt="The HybridSynth modulation matrix" width="1600" height="1000" loading="lazy"></button><span class="shot-cap">The modulation matrix</span>
+    </div>
+  </div>
+</section>
+
+<section class="section alt">
+  <div class="wrap band">
+    <div class="band-text reveal">
+      <span class="eyebrow">Effects</span>
+      <h2>Finished in the box.</h2>
+      <p>Distortion, chorus, delay, reverb, a three-band EQ and a compressor, always in the same order. The EQ draws its curve and the compressor shows its gain reduction.</p>
+      <ul>
+        <li>Distortion with 4× oversampling in four modes</li>
+        <li>Tempo-synced ping-pong delay and a wide reverb</li>
+        <li>EQ with a live curve and a compressor with a meter</li>
+      </ul>
+    </div>
+    <div class="reveal">
+      <button class="shot" data-full="../assets/img/plugins/hybridsynth/effects-1600.webp" data-alt="The HybridSynth effects page"><img src="../assets/img/plugins/hybridsynth/effects-800.webp" srcset="../assets/img/plugins/hybridsynth/effects-800.webp 800w, ../assets/img/plugins/hybridsynth/effects-1600.webp 1600w" sizes="(max-width:900px) 100vw, 640px" alt="The HybridSynth effects page" width="1600" height="1000" loading="lazy"></button><span class="shot-cap">The effects page</span>
+    </div>
+  </div>
+</section>
+
+<section class="section">
+  <div class="wrap">
+    <div class="center">
+      <span class="eyebrow">Made to be played</span>
+      <h2>Sound design you can see.</h2>
+    </div>
+    <div class="features">
+      <div class="feature reveal"><div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 12c3 0 3-6 6-6s3 12 6 12 3-6 6-6"/></svg></div><h3>Your own wavetables</h3><p>Load a WAV file into either oscillator. It is cut into frames, cleaned and saved with your project and your presets.</p></div>
+      <div class="feature reveal"><div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M2 12s4-7 10-7 10 7 10 7-4 7-10 7S2 12 2 12z"/><circle cx="12" cy="12" r="3"/></svg></div><h3>Live screens</h3><p>Wavetables, filter curves, envelopes, LFOs and the EQ move with the sound while you play.</p></div>
+      <div class="feature reveal"><div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="5"/><circle cx="12" cy="12" r="1"/></svg></div><h3>Modulation rings</h3><p>Every knob that is modulated shows its range, and a bright arc follows the note you are playing.</p></div>
+      <div class="feature reveal"><div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l2.2 5.6L20 9l-4.4 3.8L17 19l-5-3-5 3 1.4-6.2L4 9l5.8-.4z"/></svg></div><h3>128 presets</h3><p>Basses, leads, pads, plucks, keys, bells, textures and effects, plus your own presets saved as files.</p></div>
+      <div class="feature reveal"><div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg></div><h3>Same sound everywhere</h3><p>The sound does not depend on the buffer size, and an offline render matches what you heard.</p></div>
+      <div class="feature reveal"><div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="6" width="18" height="12" rx="2"/><path d="M8 6v7M12 6v7M16 6v7"/></svg></div><h3>Play instantly</h3><p>Use the on-screen keyboard, your computer keys or any MIDI keyboard, with pitch bend, mod wheel, aftertouch and sustain.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="section">
+  <div class="wrap" style="max-width:860px">
+    <div class="center"><span class="eyebrow">Details</span><h2>Good to know.</h2></div>
+    <table class="spec reveal">
+      <tr><th>Version</th><td>1.0.1 — December 2026</td></tr>
+      <tr><th>Formats</th><td>VST3 plugin and standalone application</td></tr>
+      <tr><th>System</th><td>Windows 10 / 11, 64-bit</td></tr>
+      <tr><th>Sounds</th><td>128 factory presets</td></tr>
+      <tr><th>Oscillators</th><td>2 wavetable oscillators, sub, noise</td></tr>
+      <tr><th>Modulation</th><td>3 envelopes, 4 LFOs, 4 macros, 32-slot matrix</td></tr>
+      <tr><th>Effects</th><td>Distortion, chorus, delay, reverb, EQ, compressor</td></tr>
+      <tr><th>Window</th><td>Resizable from 75% to 200%</td></tr>
+      <tr><th>Size</th><td>60.2 MB</td></tr>
+      <tr><th>Price</th><td>Free</td></tr>
+      <tr><th>Checksum (SHA-256)</th><td class="hash">3ab1718a7e15d5442c1cfa083f985d1e9f0cd778db9f4acfa79831dbceff1cc1</td></tr>
+    </table>
+  </div>
+</section>
+
+<section class="section" id="download" style="padding-top:0">
+  <div class="wrap">
+    <div class="dl reveal">
+      <div>
+        <h2>Get HybridSynth. It's free.</h2>
+        <p>No account, no ads, no time limit. Download the installer, run it, and find HybridSynth in your DAW’s plugin list.</p>
+      </div>
+      <div>
+        <a class="btn btn-primary" href="https://github.com/MetaGLSL3/Arpe/releases/download/hybridsynth-v1.0.1/HybridSynth-1.0.1-Setup.exe" download>
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12m0 0l-5-5m5 5l5-5M4 20h16"/></svg>
+          Download for Windows · 60.2 MB
+        </a>
+        
+        <p class="note">Windows may show a security prompt for new software — it is expected. <a href="../install.html#smartscreen">Here is what to do</a>.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="section" style="padding-top:0">
+  <div class="wrap faq" style="max-width:860px">
+    <h2 class="center">Questions</h2>
+    <details><summary>Which DAWs does it work with?</summary><p>Any DAW that loads VST3 instruments on Windows, such as Ableton Live, FL Studio, Reaper, Cubase, Studio One and Bitwig. A standalone version is included too.</p></details>
+    <details><summary>Where are the presets?</summary><p>The 128 factory presets are built into the instrument: pick them from the preset list. The installer also copies them as files to your Documents folder, under HybridSynth, in a Presets folder. Save and Load write and read presets in the same format.</p></details>
+    <details><summary>Which WAV files can I import?</summary><p>Uncompressed or floating-point WAV files at any sample rate. A short file becomes a single cycle; a longer one is cut into frames of 2048 samples, up to 256 frames.</p></details>
+    <details><summary>How do I choose my MIDI keyboard in the standalone application?</summary><p>Connect it before you start the application, then open Options, Audio/MIDI Settings and enable it as a MIDI input.</p></details>
+    <details><summary>What does my computer need?</summary><p>64-bit Windows 10 version 1607 or later.</p></details>
+  </div>
+</section>
+
+
+<section class="section alt">
+  <div class="wrap">
+    <div class="center"><span class="eyebrow">Also in Plugins</span><h2>They go well together.</h2></div>
+    <div class="grid grid-3" style="margin-top:40px">
+      <a class="card pcard reveal" href="arpewave.html" style="--c:#E64CC0"><div class="pcard-top"><img src="../assets/img/plugins/arpewave/poster.jpg" alt="" style="width:100%;height:100%;border-radius:0;object-fit:cover;box-shadow:none"></div><div class="pcard-body"><span class="tag">Instrument</span><h3>ArpeWave</h3><p>Wavetable, additive, granular and sampler engines in one synth.</p></div></a>
+      <a class="card pcard reveal" href="arpesynth-pro.html" style="--c:#2ED3C6"><div class="pcard-top"><img src="../assets/img/plugins/arpesynth-pro/poster.jpg" alt="" style="width:100%;height:100%;border-radius:0;object-fit:cover;box-shadow:none"></div><div class="pcard-body"><span class="tag">Instrument</span><h3>ArpeSynth</h3><p>A generous wavetable synth with 5,000 sounds.</p></div></a>
+      <a class="card pcard reveal" href="arpepads-pro.html" style="--c:#38B4FF"><div class="pcard-top"><img src="../assets/img/plugins/arpepads-pro/poster.jpg" alt="" style="width:100%;height:100%;border-radius:0;object-fit:cover;box-shadow:none"></div><div class="pcard-body"><span class="tag">Instrument</span><h3>ArpePADS</h3><p>A wavetable and granular pad synth with wide ambient effects.</p></div></a>
+    </div>
+  </div>
+</section>
+<section class="section"><div class="wrap center"><span class="eyebrow">More from Arpe</span><h2>Other categories.</h2><div class="cta-row" style="justify-content:center;margin-top:24px"><a class="btn btn-line" href="../shader-tools/index.html">Shader &amp; Graphics Tools</a><a class="btn btn-line" href="../games/index.html">Games</a><a class="btn btn-line" href="../windows-utilities/index.html">Windows Utilities</a></div></div></section>
+
+
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div class="footer-brand"><img src="../assets/img/logo.svg" alt="Arpe by MetaGLSL" width="170" height="48"><p>Free software for Windows.</p></div>
+      <div><p class="fh">Plugins</p><ul><li><a href="arpevst-pro.html">ArpeVST</a></li><li><a href="arpesynth-pro.html">ArpeSynth</a></li><li><a href="arpeprothet-pro.html">ArpeProthet</a></li><li><a href="arpesid-pro.html">ArpeSID</a></li><li><a href="arpetechdrums-pro.html">ArpeTechDrums</a></li><li><a href="arpeseqlfo-pro.html">ArpeSeqLFO</a></li><li><a href="arpemaster-pro.html">ArpeMaster</a></li><li><a href="arpedubstep-pro.html">ArpeDubstep</a></li><li><a href="arpepads-pro.html">ArpePADS</a></li><li><a href="arpewobble.html">ArpeWobble</a></li><li><a href="arpefm.html">ArpeFM</a></li><li><a href="arpetrance.html">ArpeTrance</a></li><li><a href="arpemodular.html">ArpeModular</a></li><li><a href="arperiser.html">ArpeRiser</a></li><li><a href="arpestudio.html">ArpeStudio</a></li><li><a href="arperumble.html">ArpeRumble</a></li><li><a href="arpeacid.html">ArpeAcid</a></li><li><a href="arpewave.html">ArpeWave</a></li><li><a href="psyrevolution.html">PsyRevolution</a></li><li><a href="hybridsynth.html">HybridSynth</a></li></ul></div>
+      <div><p class="fh">Help</p><ul><li><a href="../latest.html">Latest</a></li><li><a href="../downloads.html">Downloads</a></li><li><a href="../install.html">Install guide</a></li><li><a href="../contact.html">Contact</a></li></ul></div>
+      <div><p class="fh">Arpe</p><ul><li><a href="../about.html">About</a></li><li><a href="../legal.html">Legal</a></li><li><a href="mailto:metaglsl@proton.me">metaglsl@proton.me</a></li></ul></div>
+    </div>
+    <div class="footer-bottom"><span>© 2026 Patrick JAILLET - MetaGLSL. All rights reserved.</span><span>VST is a trademark of Steinberg Media Technologies GmbH.</span></div>
+  </div>
+</footer>
+
+<script src="../assets/js/main.js" defer></script>
+</body>
+</html>

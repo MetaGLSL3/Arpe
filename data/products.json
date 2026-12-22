@@ -574,6 +574,40 @@
       }
     },
     {
+      "slug": "hybridsynth",
+      "name": "HybridSynth",
+      "category": "audio-plugins",
+      "type": "instrument",
+      "version": "1.0.1",
+      "color": "#70D6F0",
+      "tagline": "A polyphonic wavetable synth with two warped oscillators, two filters, a 32-slot modulation matrix and 128 presets.",
+      "highlights": [
+        "Wavetable synth",
+        "128 presets",
+        "Mod matrix"
+      ],
+      "page": "audio-plugins/hybridsynth.html",
+      "icon": "assets/img/plugins/hybridsynth/icon.png",
+      "poster": "assets/img/plugins/hybridsynth/poster.jpg",
+      "video": [
+        "assets/video/hybridsynth.webm",
+        "assets/video/hybridsynth.mp4"
+      ],
+      "download": {
+        "file": "HybridSynth-1.0.1-Setup.exe",
+        "url": "https://github.com/MetaGLSL3/Arpe/releases/download/hybridsynth-v1.0.1/HybridSynth-1.0.1-Setup.exe",
+        "size_bytes": 63150657,
+        "size_mb": "60.2",
+        "sha256": "3ab1718a7e15d5442c1cfa083f985d1e9f0cd778db9f4acfa79831dbceff1cc1",
+        "platform": "Windows 64-bit",
+        "formats": [
+          "VST3",
+          "Standalone"
+        ],
+        "extra": []
+      }
+    },
+    {
       "slug": "arperiser",
       "name": "ArpeRiser",
       "category": "audio-plugins",
