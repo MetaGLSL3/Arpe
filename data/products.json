@@ -506,6 +506,40 @@
       }
     },
     {
+      "slug": "arpeacid",
+      "name": "ArpeAcid",
+      "category": "audio-plugins",
+      "type": "instrument",
+      "version": "1.0.0",
+      "color": "#3FD0F0",
+      "tagline": "A monophonic acid bass synth with a resonant filter, accent and slide, and a 16-step sequencer.",
+      "highlights": [
+        "Acid bass",
+        "128 presets",
+        "Sequencer"
+      ],
+      "page": "audio-plugins/arpeacid.html",
+      "icon": "assets/img/plugins/arpeacid/icon.png",
+      "poster": "assets/img/plugins/arpeacid/poster.jpg",
+      "video": [
+        "assets/video/arpeacid.webm",
+        "assets/video/arpeacid.mp4"
+      ],
+      "download": {
+        "file": "ArpeAcid-1.0.0-Setup.exe",
+        "url": "https://github.com/MetaGLSL3/Arpe/releases/download/arpeacid-v1.0.0/ArpeAcid-1.0.0-Setup.exe",
+        "size_bytes": 33324253,
+        "size_mb": "31.8",
+        "sha256": "64a8a250a89084cb23a20ec836ba14b127bc5f723018ff62e9a380534fbcde0b",
+        "platform": "Windows 64-bit",
+        "formats": [
+          "VST3",
+          "Standalone"
+        ],
+        "extra": []
+      }
+    },
+    {
       "slug": "arpewave",
       "name": "ArpeWave",
       "category": "audio-plugins",
