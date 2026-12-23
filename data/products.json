@@ -578,13 +578,14 @@
       "name": "HybridSynth",
       "category": "audio-plugins",
       "type": "instrument",
-      "version": "1.1.0",
+      "version": "1.2.0",
       "color": "#70D6F0",
-      "tagline": "A polyphonic wavetable synth with three warped oscillators, a table editor, ten effects, MPE and 160 presets.",
+      "tagline": "A polyphonic wavetable synth with three warped oscillators, a table editor, an arpeggiator, a clip sequencer, MIDI output, ten effects, MPE and 192 presets.",
       "highlights": [
         "Wavetable synth",
-        "160 presets",
-        "MPE"
+        "Arpeggiator",
+        "Clip sequencer",
+        "192 presets"
       ],
       "page": "audio-plugins/hybridsynth.html",
       "icon": "assets/img/plugins/hybridsynth/icon.png",
@@ -594,11 +595,11 @@
         "assets/video/hybridsynth.mp4"
       ],
       "download": {
-        "file": "HybridSynth-1.1.0-Setup.exe",
-        "url": "https://github.com/MetaGLSL3/Arpe/releases/download/hybridsynth-v1.1.0/HybridSynth-1.1.0-Setup.exe",
-        "size_bytes": 88380269,
-        "size_mb": "84.3",
-        "sha256": "3345e72745cf28951191eade2eb4a43a0fe83611dd8ab88da4962bf3b44361df",
+        "file": "HybridSynth-1.2.0-Setup.exe",
+        "url": "https://github.com/MetaGLSL3/Arpe/releases/download/hybridsynth-v1.2.0/HybridSynth-1.2.0-Setup.exe",
+        "size_bytes": 113938629,
+        "size_mb": "109",
+        "sha256": "df2011118e7a4a45b6c217b00715f9c4b07d0cc0fe2f1ebaf53b1017f8695808",
         "platform": "Windows 64-bit",
         "formats": [
           "VST3",
