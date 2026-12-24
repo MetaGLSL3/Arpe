@@ -812,7 +812,7 @@
       "name": "GLadius",
       "category": "shader-tools",
       "type": "shader tool",
-      "version": "0.2.2",
+      "version": "0.2.3",
       "color": "#C2813B",
       "tagline": "A native live-coding shader editor: multi-pass, Shadertoy compatible, automatic sliders, code golfing and video export.",
       "highlights": [
@@ -825,11 +825,11 @@
       "poster": "assets/img/plugins/gladius/poster.jpg",
       "video": [],
       "download": {
-        "file": "GLadius-0.2.2-setup.exe",
-        "url": "https://github.com/MetaGLSL3/Arpe/releases/download/gladius-v0.2.2/GLadius-0.2.2-setup.exe",
-        "size_bytes": 32129041,
-        "size_mb": "30.6",
-        "sha256": "18f573cb99a88dffa85ac9848376e00f0deaabc65643fe3a9ef4dab7b02cc041",
+        "file": "GLadius-0.2.3-setup.exe",
+        "url": "https://github.com/MetaGLSL3/Arpe/releases/download/gladius-v0.2.3/GLadius-0.2.3-setup.exe",
+        "size_bytes": 32146925,
+        "size_mb": "30.7",
+        "sha256": "498b0827c746f592d632978dccb345e38afcc4de64f3dc7a1c451ff288f998be",
         "platform": "Windows 64-bit",
         "formats": [
           "Installer"
