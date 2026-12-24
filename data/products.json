@@ -838,66 +838,6 @@
       }
     },
     {
-      "slug": "sliders-gl",
-      "name": "Sliders GL",
-      "category": "shader-tools",
-      "type": "shader tool",
-      "version": "1.0.1",
-      "color": "#2ED3C6",
-      "tagline": "A Shadertoy-compatible GLSL editor with a Blender-style interface and precise uniform sliders.",
-      "highlights": [
-        "GLSL",
-        "Shadertoy import",
-        "Offline"
-      ],
-      "page": "shader-tools/sliders-gl.html",
-      "icon": "assets/img/plugins/sliders-gl/icon.png",
-      "poster": "assets/img/plugins/sliders-gl/poster.jpg",
-      "video": [],
-      "download": {
-        "file": "Sliders.GL_1.0.1_x64-setup.exe",
-        "url": "https://github.com/MetaGLSL3/Arpe/releases/download/sliders-gl-v1.0.1/Sliders.GL_1.0.1_x64-setup.exe",
-        "size_bytes": 7901209,
-        "size_mb": "7.5",
-        "sha256": "23747efd116dd4a7672c11c284a76200794ecf054141a21a1c30704f0fcaa273",
-        "platform": "Windows 64-bit",
-        "formats": [
-          "Installer"
-        ],
-        "extra": []
-      }
-    },
-    {
-      "slug": "petit-editeur-glsl",
-      "name": "Le Petit Editeur GLSL",
-      "category": "shader-tools",
-      "type": "shader tool",
-      "version": "0.1.18",
-      "color": "#22C1B5",
-      "tagline": "A live-coding shader editor: multi-pass, Shadertoy compatible, automatic sliders and video export.",
-      "highlights": [
-        "Multi-pass",
-        "Code golfing",
-        "MP4 export"
-      ],
-      "page": "shader-tools/petit-editeur-glsl.html",
-      "icon": "assets/img/plugins/petit-editeur-glsl/icon.png",
-      "poster": "assets/img/plugins/petit-editeur-glsl/poster.jpg",
-      "video": [],
-      "download": {
-        "file": "PetitEditeurGLSL-Setup-0.1.18.exe",
-        "url": "https://github.com/MetaGLSL3/Arpe/releases/download/petit-editeur-glsl-v0.1.18/PetitEditeurGLSL-Setup-0.1.18.exe",
-        "size_bytes": 166221279,
-        "size_mb": "158.5",
-        "sha256": "47b4d25b40437f067edda61de9592133bf7e3fc8dd88143a5b664624d9c4ee6e",
-        "platform": "Windows 64-bit",
-        "formats": [
-          "Installer"
-        ],
-        "extra": []
-      }
-    },
-    {
       "slug": "video-converter",
       "name": "Video Converter for Shaders",
       "category": "shader-tools",
