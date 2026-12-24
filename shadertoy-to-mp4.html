@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>How to Convert a Shadertoy Shader to MP4 on Windows | Arpe</title>
+<meta name="description" content="Turn a Shadertoy shader into an MP4 video on Windows, with sound and no dropped frames: load it, choose size, frame rate and length, export. Free, step by step.">
+<link rel="canonical" href="https://metaglsl3.github.io/Arpe/shadertoy-to-mp4.html">
+<meta property="og:url" content="https://metaglsl3.github.io/Arpe/shadertoy-to-mp4.html">
+<meta property="og:site_name" content="Arpe by MetaGLSL">
+<meta property="og:title" content="How to Convert a Shadertoy Shader to MP4 on Windows | Arpe">
+<meta property="og:description" content="Turn a Shadertoy shader into an MP4 video on Windows, with sound and no dropped frames: load it, choose size, frame rate and length, export. Free, step by step.">
+<meta property="og:type" content="website">
+<meta property="og:image" content="https://metaglsl3.github.io/Arpe/assets/img/plugins/video-converter/poster.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#17120E">
+<script>document.documentElement.className+=" js"</script>
+<link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
+<link rel="preload" href="assets/fonts/inter-var.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="assets/fonts/poppins-700.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="assets/css/site.css?v=4f4db661">
+<script type="application/ld+json">[{"@context": "https://schema.org", "@type": "TechArticle", "headline": "How to convert a Shadertoy shader to MP4 on Windows", "description": "Turn a Shadertoy shader into an MP4 video on Windows, with sound and no dropped frames: load it, choose size, frame rate and length, export. Free, step by step.", "url": "https://metaglsl3.github.io/Arpe/shadertoy-to-mp4.html", "image": "https://metaglsl3.github.io/Arpe/assets/img/plugins/video-converter/poster.jpg", "datePublished": "2026-12-24", "inLanguage": "en", "author": {"@type": "Organization", "name": "MetaGLSL", "url": "https://metaglsl3.github.io/Arpe/"}}, {"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://metaglsl3.github.io/Arpe/"}, {"@type": "ListItem", "position": 2, "name": "Shader & Graphics Tools", "item": "https://metaglsl3.github.io/Arpe/shader-tools/"}, {"@type": "ListItem", "position": 3, "name": "Shadertoy to MP4"}]}]</script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="site-header">
+  <div class="wrap nav">
+    <a class="brand" href="index.html" aria-label="Arpe by MetaGLSL, home"><svg class="mark" viewBox="0 0 46 52" width="35" height="40" aria-hidden="true"><g fill="none" stroke-linecap="round" stroke-width="3.4" transform="translate(0 -2)"><path d="M2 8C14 8 24 28 36 28" stroke="#FF5C8A"/><path d="M2 20C14 20 24 8 36 8" stroke="#8F77FF"/><path d="M2 32C14 32 24 48 36 48" stroke="#2ED3C6"/><path d="M2 44C14 44 24 32 36 32" stroke="#FFB020"/><circle cx="40" cy="28" r="3.2" stroke="#FF5C8A"/><circle cx="40" cy="8" r="3.2" stroke="#8F77FF"/><circle cx="40" cy="48" r="3.2" stroke="#2ED3C6"/><circle cx="40" cy="32" r="3.2" stroke="#FFB020"/></g></svg><span><b>Arpe</b><small>by MetaGLSL</small></span></a>
+    <button class="burger" type="button" aria-label="Menu" aria-expanded="false" aria-controls="menu"><span></span></button>
+    <nav id="menu" class="menu" aria-label="Main"><ul>
+      <li><a href="audio-plugins/index.html">Audio plugins</a></li><li><a href="shader-tools/index.html" aria-current="page">Shader tools</a></li><li><a href="windows-utilities/index.html">Utilities</a></li><li><a href="games/index.html">Games</a></li>
+      <li><a href="latest.html">Latest</a></li><li><a href="install.html">Install</a></li>
+      <li><a class="btn btn-primary btn-sm" href="downloads.html">Downloads</a></li>
+    </ul></nav>
+  </div>
+</header>
+
+<main id="main">
+<section class="top lit"><div class="sky" data-budget="13" aria-hidden="true"><script>(function(b){var L=[["fireball",5.5],["quantum",7],["maelstrom",2.5],["blackhole",4],["vortex",14],["lattice",7]],w=(location.search.match(/shader=(\w+)/)||[])[1],x=L.filter(function(l){return l[0]===w})[0]||L[Math.random()*L.length|0],p="assets/img/shaders/"+x[0],i=new Image();b.setAttribute("data-shader",x[0]);b.setAttribute("data-t",x[1]);i.alt="";i.sizes="(max-width:900px) 640px, 1200px";i.srcset=p+"-800.webp 800w, "+p+"-1600.webp 1600w";i.src=p+"-1600.webp";b.appendChild(i)})(document.currentScript.parentNode)</script><noscript><img src="assets/img/shaders/quantum-1600.webp" alt="" width="1600" height="800"></noscript></div><button class="pause" type="button" data-sky hidden>Pause animation</button><div class="wrap"><nav class="crumbs" aria-label="Breadcrumb"><ol><li><a href="index.html">Home</a></li><li><a href="shader-tools/index.html">Shader tools</a></li><li><span aria-current="page">Shadertoy to MP4</span></li></ol></nav>
+  <h1>Convert a Shadertoy shader to MP4 on Windows</h1>
+  <p class="lead">Load the shader in Video Converter for Shaders, choose the size, the frame rate and the length, then export. The program is free, and there is no script to run and no FFmpeg to install.</p>
+  <div class="acts"><a class="btn btn-primary" href="https://github.com/MetaGLSL3/Arpe/releases/download/video-converter-v3.0.0/Vcfs.exe" download><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4v11M7 11l5 5 5-5M5 20h14"/></svg> Download for Windows</a></div>
+  <p class="fine">Version 3.0.0 · 27.6 MB · Windows 10 and 11, 64-bit</p>
+</div></section>
+
+<section class="section" id="steps"><div class="wrap">
+  <div class="sh"><h2>The short version</h2></div>
+  <ol class="steps">
+    <li><b>Install</b>Run <code>Vcfs.exe</code> and follow the installer. Windows may show a prompt: <a href="install.html#smartscreen">what to do</a>.</li>
+    <li><b>Load</b>Paste the code, open a file or type the address of the shader. <a href="#load">Which one to pick</a></li>
+    <li><b>Choose</b>Set the duration, the resolution and the frame rate. <a href="#settings">Settings that work</a></li>
+    <li><b>Export</b>Click <b style="display:inline;font:inherit;font-weight:600">Export video as MP4</b>, pick a folder, then Open video.</li>
+  </ol>
+</div></section>
+
+<section class="section sand" id="load"><div class="wrap">
+  <div class="split"><div><h2>1. Load the shader</h2>
+    <p>The preview starts as soon as the shader is loaded. If the code does not compile, each failing pass is listed with its line number.</p>
+    <p>A Shadertoy address only works for shaders published as <b>Public + API</b>, with your own Shadertoy key saved in the Settings tab. A file always works.</p></div>
+    <div><button class="shot" type="button" data-full="assets/img/plugins/video-converter/main-window-1600.webp" data-alt="Video Converter for Shaders with a pasted shader running in the preview"><img src="assets/img/plugins/video-converter/main-window-1600.webp" srcset="assets/img/plugins/video-converter/main-window-800.webp 800w, assets/img/plugins/video-converter/main-window-1600.webp 902w" sizes="(max-width:900px) 92vw, 640px" alt="Video Converter for Shaders with a pasted shader running in the preview" width="902" height="752" loading="lazy"></button></div></div>
+  <div class="scroll" style="margin-top:var(--s5)" tabindex="0" role="region" aria-label="Ways to load a shader"><table class="table"><thead><tr><th scope="col">You have</th><th scope="col">Use</th></tr></thead><tbody>
+    <tr><th scope="row">The code, in one piece</th><td><b>Paste shader code</b>, straight from the clipboard</td></tr>
+    <tr><th scope="row">A shader with Buffers, a Cubemap or a Sound pass</th><td><b>Load shader</b>, with the Shadertoy JSON export, which holds every pass</td></tr>
+    <tr><th scope="row">A page on shadertoy.com</th><td><b>Load from Shadertoy</b>, with its address or its six-character ID</td></tr>
+    <tr><th scope="row">A .glsl or .frag file</th><td><b>Load shader</b>, or drop the file on the window</td></tr></tbody></table></div>
+</div></section>
+
+<section class="section" id="sound"><div class="wrap">
+  <div class="split flip"><div><h2>2. Add sound, if you want some</h2>
+    <p>Click <b>Load audio</b> to add music. The video then takes the length of the file, and picture and sound stay in sync.</p>
+    <ul class="rows"><li>MP3, WAV, FLAC, M4A, AAC, Ogg Vorbis and Opus</li><li>The sound of an MP4, MOV, MKV or WebM file</li><li>The Sound pass of the shader, up to 180 seconds</li><li>A mix of the shader and your file</li></ul></div>
+    <div><button class="shot" type="button" data-full="assets/img/plugins/video-converter/audio-1600.webp" data-alt="An audio file loaded: the duration of the video follows the music"><img src="assets/img/plugins/video-converter/audio-1600.webp" srcset="assets/img/plugins/video-converter/audio-800.webp 800w, assets/img/plugins/video-converter/audio-1600.webp 902w" sizes="(max-width:900px) 92vw, 640px" alt="An audio file loaded: the duration of the video follows the music" width="902" height="752" loading="lazy"></button></div></div>
+</div></section>
+
+<section class="section sand" id="settings"><div class="wrap">
+  <div class="sh"><h2>3. Choose the settings</h2><p>The Export tab has ready-made presets. These are good starting points.</p></div>
+  <div class="scroll" tabindex="0" role="region" aria-label="Settings for each use"><table class="table"><thead><tr><th scope="col">For</th><th scope="col">Shape</th><th scope="col">Size</th><th scope="col">Frame rate</th></tr></thead><tbody>
+    <tr><th scope="row">YouTube, a portfolio</th><td>16:9</td><td>1080p, or 2160p for 4K</td><td>60 fps</td></tr>
+    <tr><th scope="row">Shorts, Reels, TikTok</th><td>9:16</td><td>1080 × 1920</td><td>30 or 60 fps</td></tr>
+    <tr><th scope="row">A square post</th><td>1:1</td><td>1080 × 1080</td><td>30 fps</td></tr>
+    <tr><th scope="row">A quick test</th><td>16:9</td><td>480p</td><td>30 fps</td></tr></tbody></table></div>
+  <dl class="facts" style="margin-top:var(--s5)">
+    <div><dt>Jagged edges?</dt><dd>Set Shader resolution to 200%. The shader is drawn larger, then reduced. It takes longer.</dd></div>
+    <div><dt>Fast movement?</dt><dd>Turn on motion blur in the settings: 4, 8 or 16 images are blended into each frame.</dd></div>
+    <div><dt>Only a part?</dt><dd>Use Time range to set a start and an end, instead of the whole duration.</dd></div>
+    <div><dt>A perfect loop?</dt><dd>Tick Loop without a seam: the end is blended into the start. Check the loop shows the join before you export.</dd></div>
+  </dl>
+</div></section>
+
+<section class="section" id="export"><div class="wrap">
+  <div class="split"><div><h2>4. Export the video</h2>
+    <p>The bar shows the current frame and the time remaining. You can cancel at any time.</p>
+    <p>The result is an H.264 MP4 with AAC sound. The same tab also makes a GIF or an animated PNG, and the Queue tab exports several shaders in a row.</p></div>
+    <div><button class="shot" type="button" data-full="assets/img/plugins/video-converter/export-1600.webp" data-alt="An export in progress: frame 89 of 180"><img src="assets/img/plugins/video-converter/export-1600.webp" srcset="assets/img/plugins/video-converter/export-800.webp 800w, assets/img/plugins/video-converter/export-1600.webp 902w" sizes="(max-width:900px) 92vw, 640px" alt="An export in progress: frame 89 of 180" width="902" height="752" loading="lazy"></button></div></div>
+</div></section>
+
+<section class="section dark" id="why"><div class="wrap plain">
+  <div><h2>Why not record the screen?</h2></div>
+  <div><p style="color:inherit">A screen recorder films what your computer manages to show. If the shader runs at 20 frames per second, the video stutters too.</p>
+    <p style="color:inherit;margin-top:var(--s3)">Here, every frame is calculated one by one. A one-minute video at 60 fps is always 3,600 frames, even on a slow computer: it only takes longer to make.</p></div>
+</div></section>
+
+<section class="section" id="help"><div class="wrap know">
+  <div><h2>If something goes wrong</h2><p class="muted">Still stuck? <a href="contact.html">Write to the author</a> with the shader and the message you see.</p></div>
+  <div class="qa">
+    <details><summary>The shader needs a webcam, a microphone or SoundCloud.</summary><p>Choose a video or audio file from your PC to replace it. The export button tells you what is missing.</p></details>
+    <details><summary>The shader reacts to the mouse.</summary><p>Record your mouse and keyboard in the preview and save the recording. Each export then replays it frame by frame.</p></details>
+    <details><summary>The H.264 encoder is unavailable.</summary><p>This happens on the N editions of Windows. Install the Media Feature Pack from Microsoft, then restart.</p></details>
+    <details><summary>The shader is very heavy.</summary><p>Try a short export at 480p first. Large frames are drawn in tiles, which makes graphics timeouts less likely. An export tells you at which frame it stopped, and why.</p></details>
+    <details><summary>Does it work with HLSL or WGSL?</summary><p>Yes. The language is recognized from the code, and the shader is translated.</p></details>
+    <details><summary>May I publish a video of someone else’s shader?</summary><p>That depends on the licence its author chose. Look for it in the comments at the top of the code, credit the author, and ask when in doubt.</p></details>
+  </div>
+</div></section>
+
+<section class="section sand"><div class="wrap">
+  <div class="sh"><h2>Writing your own shader?</h2><p>These editors run Shadertoy code on your PC. GLadius also exports to MP4.</p></div>
+  <div class="tiles two"><article class="tile" style="--t:#4A331C"><div class="tile-view"><img src="assets/img/plugins/gladius/window-1600.webp" srcset="assets/img/plugins/gladius/window-800.webp 800w, assets/img/plugins/gladius/window-1600.webp 1475w" sizes="(max-width:620px) 92vw, (max-width:980px) 45vw, 360px" alt="" width="1475" height="952" loading="lazy"></div><h3><a href="shader-tools/gladius.html">GLadius</a></h3><p>Shaders and creative coding, with video export.</p></article><article class="tile" style="--t:#1E4C45"><div class="tile-view"><img src="assets/img/plugins/sliders-gl/main-window-1600.webp" srcset="assets/img/plugins/sliders-gl/main-window-800.webp 800w, assets/img/plugins/sliders-gl/main-window-1600.webp 1600w" sizes="(max-width:620px) 92vw, (max-width:980px) 45vw, 360px" alt="" width="1600" height="867" loading="lazy"></div><h3><a href="shader-tools/sliders-gl.html">Sliders GL</a></h3><p>A Shadertoy-compatible editor with precise sliders.</p></article></div>
+</div></section>
+
+<section class="end dark lit"><div class="sky" data-shader="vortex" data-t="14" data-budget="13" aria-hidden="true"><img src="assets/img/shaders/vortex-1600.webp" srcset="assets/img/shaders/vortex-800.webp 800w, assets/img/shaders/vortex-1600.webp 1600w" sizes="(max-width:900px) 640px, 1200px" alt="" width="1600" height="800" loading="lazy"></div><button class="pause" type="button" data-sky hidden>Pause animation</button><div class="wrap"><h2>Your shader, as a video.</h2><p class="big">Free, no account, no ads.</p><div class="acts"><a class="btn btn-primary" href="https://github.com/MetaGLSL3/Arpe/releases/download/video-converter-v3.0.0/Vcfs.exe" download><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4v11M7 11l5 5 5-5M5 20h14"/></svg> Download for Windows</a><a class="btn btn-ghost" href="shader-tools/video-converter.html">All about the program</a></div></div></section>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="foot">
+      <div class="foot-audio"><h2><a href="audio-plugins/index.html">Audio plugins</a></h2><ul><li><a href="audio-plugins/arpevst-pro.html">ArpeVST</a></li><li><a href="audio-plugins/arpesynth-pro.html">ArpeSynth</a></li><li><a href="audio-plugins/arpeprothet-pro.html">ArpeProthet</a></li><li><a href="audio-plugins/arpesid-pro.html">ArpeSID</a></li><li><a href="audio-plugins/arpetechdrums-pro.html">ArpeTechDrums</a></li><li><a href="audio-plugins/arpeseqlfo-pro.html">ArpeSeqLFO</a></li><li><a href="audio-plugins/arpedubstep-pro.html">ArpeDubstep</a></li><li><a href="audio-plugins/arpemaster-pro.html">ArpeMaster</a></li><li><a href="audio-plugins/arpepads-pro.html">ArpePADS</a></li><li><a href="audio-plugins/arpewobble.html">ArpeWobble</a></li><li><a href="audio-plugins/arpefm.html">ArpeFM</a></li><li><a href="audio-plugins/arpemodular.html">ArpeModular</a></li><li><a href="audio-plugins/arpetrance.html">ArpeTrance</a></li><li><a href="audio-plugins/arperumble.html">ArpeRumble</a></li><li><a href="audio-plugins/arpeacid.html">ArpeAcid</a></li><li><a href="audio-plugins/arpewave.html">ArpeWave</a></li><li><a href="audio-plugins/psyrevolution.html">PsyRevolution</a></li><li><a href="audio-plugins/hybridsynth.html">HybridSynth</a></li><li><a href="audio-plugins/arperiser.html">ArpeRiser</a></li><li><a href="audio-plugins/arpestudio.html">ArpeStudio</a></li></ul></div>
+      <div><h2><a href="shader-tools/index.html">Shader tools</a></h2><ul><li><a href="shader-tools/gladius.html">GLadius</a></li><li><a href="shader-tools/sliders-gl.html">Sliders GL</a></li><li><a href="shader-tools/petit-editeur-glsl.html">Le Petit Editeur GLSL</a></li><li><a href="shader-tools/video-converter.html">Video Converter for Shaders</a></li></ul></div>
+      <div><h2><a href="windows-utilities/index.html">Windows utilities</a></h2><ul><li><a href="windows-utilities/numiseuro.html">NumisEuro</a></li><li><a href="windows-utilities/sophia-win11.html">Sophia for Windows 11</a></li><li><a href="windows-utilities/markdown-editor.html">MarkDown Editor</a></li><li><a href="windows-utilities/nothingearpc.html">NothingEarPC</a></li></ul><h2><a href="games/index.html">Games</a></h2><ul><li><a href="games/abuse.html">Abuse</a></li></ul></div>
+      <div><h2>Arpe</h2><ul><li><a href="downloads.html">Downloads</a></li><li><a href="latest.html">Latest</a></li><li><a href="install.html">Install guide</a></li><li><a href="shadertoy-to-mp4.html">Shadertoy to MP4</a></li><li><a href="about.html">About</a></li><li><a href="contact.html">Contact</a></li><li><a href="legal.html">Legal</a></li></ul></div>
+    </div>
+    <div class="foot-end"><span>© 2026 Patrick JAILLET - MetaGLSL. All rights reserved.</span><a href="mailto:metaglsl@proton.me">metaglsl@proton.me</a><span>VST is a trademark of Steinberg Media Technologies GmbH.</span></div>
+  </div>
+</footer>
+
+<script src="assets/js/main.js?v=368ca483" defer></script>
+<script src="assets/js/shaders.js?v=9e31f101" defer></script>
+</body>
+</html>
