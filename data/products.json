@@ -808,6 +808,36 @@
       }
     },
     {
+      "slug": "gladius",
+      "name": "GLadius",
+      "category": "shader-tools",
+      "type": "shader tool",
+      "version": "0.2.0",
+      "color": "#C2813B",
+      "tagline": "A native live-coding shader editor: multi-pass, Shadertoy compatible, automatic sliders, code golfing and video export.",
+      "highlights": [
+        "GLSL · WGSL",
+        "Code golfing",
+        "MP4 export"
+      ],
+      "page": "shader-tools/gladius.html",
+      "icon": "assets/img/plugins/gladius/icon.png",
+      "poster": "assets/img/plugins/gladius/poster.jpg",
+      "video": [],
+      "download": {
+        "file": "GLadius-0.2.0-setup.exe",
+        "url": "https://github.com/MetaGLSL3/Arpe/releases/download/gladius-v0.2.0/GLadius-0.2.0-setup.exe",
+        "size_bytes": 32123465,
+        "size_mb": "30.6",
+        "sha256": "4363df30ab69a8e1f3c5330eeef321c0cdd193178bda3f2697eda8d5d8fb5be3",
+        "platform": "Windows 64-bit",
+        "formats": [
+          "Installer"
+        ],
+        "extra": []
+      }
+    },
+    {
       "slug": "sliders-gl",
       "name": "Sliders GL",
       "category": "shader-tools",
