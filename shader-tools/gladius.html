@@ -3,10 +3,10 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>GLadius — Free native shader editor for GLSL, WGSL and Shadertoy | Arpe by MetaGLSL</title>
-<meta name="description" content="GLadius is a free native Windows shader editor: live preview, Shadertoy-style multi-pass, GLSL and WGSL, automatic sliders, code golfing and MP4 export with sound.">
-<meta property="og:title" content="GLadius — Free native shader editor for GLSL, WGSL and Shadertoy">
-<meta property="og:description" content="A free native shader editor for Windows: live preview, multi-pass, sliders, golfing and MP4 export.">
+<title>GLadius — Free shader and creative coding editor for Windows | Arpe by MetaGLSL</title>
+<meta name="description" content="GLadius is a free Windows editor for GLSL and WGSL shaders, p5.js, PixiJS, Processing, py5 and raylib: automatic sliders, code golfing and MP4 export.">
+<meta property="og:title" content="GLadius — Free shader and creative coding editor for Windows">
+<meta property="og:description" content="A free Windows editor for shaders, p5.js, PixiJS, Processing, py5 and raylib, with sliders and MP4 export.">
 <meta property="og:type" content="website">
 <meta property="og:image" content="https://metaglsl3.github.io/Arpe/assets/img/plugins/gladius/poster.jpg">
 <meta name="theme-color" content="#C2813B">
@@ -18,7 +18,7 @@
 <link rel="stylesheet" href="../assets/css/product.css">
 <style>:root{--accent:#C2813B;--accent-ink:#14121F;--accent-text:#7A4A14;--accent-soft:#F6EBDC}</style>
 <script type="application/ld+json">
-[{"@context": "https://schema.org", "@type": "SoftwareApplication", "name": "GLadius", "applicationCategory": "DesignApplication", "operatingSystem": "Windows 10, Windows 11 (64-bit)", "softwareVersion": "0.2.3", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}, "author": {"@type": "Person", "name": "Patrick JAILLET - MetaGLSL"}}, {"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://metaglsl3.github.io/Arpe/"}, {"@type": "ListItem", "position": 2, "name": "Shader & Graphics Tools", "item": "https://metaglsl3.github.io/Arpe/shader-tools/"}, {"@type": "ListItem", "position": 3, "name": "GLadius"}]}]
+[{"@context": "https://schema.org", "@type": "SoftwareApplication", "name": "GLadius", "applicationCategory": "DesignApplication", "operatingSystem": "Windows 10, Windows 11 (64-bit)", "softwareVersion": "0.3.0", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}, "author": {"@type": "Person", "name": "Patrick JAILLET - MetaGLSL"}}, {"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://metaglsl3.github.io/Arpe/"}, {"@type": "ListItem", "position": 2, "name": "Shader & Graphics Tools", "item": "https://metaglsl3.github.io/Arpe/shader-tools/"}, {"@type": "ListItem", "position": 3, "name": "GLadius"}]}]
 </script>
 </head>
 <body>
@@ -50,10 +50,10 @@
         <span class="tag">Live-coding editor · Shader tool</span>
       </div>
       <h1>GLadius</h1>
-      <p class="lead">Write a shader and watch it run as you type. GLadius is the native successor of Le Petit Editeur GLSL: written in C++, with a new interface and a much smaller installer.</p>
-      <a class="btn btn-primary" href="https://github.com/MetaGLSL3/Arpe/releases/download/gladius-v0.2.3/GLadius-0.2.3-setup.exe" download>
+      <p class="lead">Write a shader and watch it run as you type. GLadius is the native successor of Le Petit Editeur GLSL: written in C++, with a new interface. It now runs p5.js, PixiJS, Processing, py5 and raylib too, with nothing else to install.</p>
+      <a class="btn btn-primary" href="https://github.com/MetaGLSL3/Arpe/releases/download/gladius-v0.3.0/GLadius-0.3.0-setup.exe" download>
         <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12m0 0l-5-5m5 5l5-5M4 20h16"/></svg>
-        Download free · v0.2.3 (30.7 MB)
+        Download free · v0.3.0 (100.4 MB)
       </a>
       <a class="btn btn-ghost" href="#features">Discover</a>
       <div class="hero-meta"><span>100% free</span><span>12 languages</span><span>Windows 64-bit</span></div>
@@ -68,7 +68,7 @@
   <div class="stats">
     <div class="stat"><b>5</b><span>passes: Image, Buffers A to D and Common</span></div>
     <div class="stat"><b>12</b><span>interface languages</span></div>
-    <div class="stat"><b>30.7</b><span>MB installer</span></div>
+    <div class="stat"><b>6</b><span>kinds of projects: shaders, p5.js, PixiJS, Processing, py5 and raylib</span></div>
     <div class="stat"><b>100%</b><span>free for personal and professional use</span></div>
   </div>
 </div>
@@ -103,6 +103,24 @@
 <section class="section">
   <div class="wrap band flip">
     <div class="band-text reveal">
+      <span class="eyebrow">New in 0.3 — creative coding</span>
+      <h2>Not only shaders.</h2>
+      <p>Start a p5.js, PixiJS, Processing, py5 or raylib project from the File menu. Everything needed is included: no Java, Python or compiler to install.</p>
+      <ul>
+        <li>p5.js and PixiJS run in the preview, offline</li>
+        <li>Processing, py5 and raylib (in C) open in their own window</li>
+        <li>Sliders, PNG and MP4 export work with all of them</li>
+      </ul>
+    </div>
+    <div class="reveal">
+      <button class="shot" data-full="../assets/img/plugins/gladius/sketch-1600.webp" data-alt="A p5.js sketch running in GLadius"><img src="../assets/img/plugins/gladius/sketch-800.webp" srcset="../assets/img/plugins/gladius/sketch-800.webp 800w, ../assets/img/plugins/gladius/sketch-1600.webp 1600w" sizes="(max-width:900px) 100vw, 640px" alt="A p5.js sketch running in GLadius" width="1600" height="1031" loading="lazy"></button><span class="shot-cap">A p5.js sketch, with its sliders and console</span>
+    </div>
+  </div>
+</section>
+
+<section class="section alt">
+  <div class="wrap band">
+    <div class="band-text reveal">
       <span class="eyebrow">Code golfing</span>
       <h2>Smaller shaders in one click.</h2>
       <p>Golf renames identifiers, removes dead code and simplifies expressions, then keeps the result readable. The status bar shows the size before and after.</p>
@@ -118,8 +136,8 @@
   </div>
 </section>
 
-<section class="section alt">
-  <div class="wrap band">
+<section class="section">
+  <div class="wrap band flip">
     <div class="band-text reveal">
       <span class="eyebrow">Export</span>
       <h2>A video at the end.</h2>
@@ -136,7 +154,7 @@
   </div>
 </section>
 
-<section class="section">
+<section class="section alt">
   <div class="wrap">
     <div class="center">
       <span class="eyebrow">Everything in one editor</span>
@@ -145,7 +163,7 @@
     <div class="features">
       <div class="feature reveal"><div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 20l4-1 11-11-3-3L5 16zM14 6l3 3"/></svg></div><h3>Live preview</h3><p>See every change as you type.</p></div>
       <div class="feature reveal"><div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l9 5-9 5-9-5zM3 13l9 5 9-5"/></svg></div><h3>Multi-pass</h3><p>Image, Buffers A–D and Common, like on Shadertoy.</p></div>
-      <div class="feature reveal"><div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 4v16M12 4v16M19 4v16"/><circle cx="5" cy="9" r="2"/><circle cx="12" cy="15" r="2"/><circle cx="19" cy="8" r="2"/></svg></div><h3>Automatic sliders</h3><p>Numbers become controls, with keyframes.</p></div>
+      <div class="feature reveal"><div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 4v16M12 4v16M19 4v16"/><circle cx="5" cy="9" r="2"/><circle cx="12" cy="15" r="2"/><circle cx="19" cy="8" r="2"/></svg></div><h3>Automatic sliders</h3><p>Numbers become controls, with keyframes for shaders.</p></div>
       <div class="feature reveal"><div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="5"/><circle cx="12" cy="12" r="1"/></svg></div><h3>Code golfing</h3><p>See the size of your shader shrink, and undo it any time.</p></div>
       <div class="feature reveal"><div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v12m0 0l-5-5m5 5l5-5M4 20h16"/></svg></div><h3>Exports</h3><p>PNG, MP4 with music, golfed code, HLSL and MSL.</p></div>
       <div class="feature reveal"><div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l2.2 5.6L20 9l-4.4 3.8L17 19l-5-3-5 3 1.4-6.2L4 9l5.8-.4z"/></svg></div><h3>12 languages</h3><p>The interface speaks your language.</p></div>
@@ -157,15 +175,17 @@
   <div class="wrap" style="max-width:860px">
     <div class="center"><span class="eyebrow">Details</span><h2>Good to know.</h2></div>
     <table class="spec reveal">
-      <tr><th>Version</th><td>0.2.3 — December 2026</td></tr>
+      <tr><th>Version</th><td>0.3.0 — December 2026</td></tr>
       <tr><th>Formats</th><td>Windows application (installer)</td></tr>
       <tr><th>System</th><td>Windows 10 / 11, 64-bit</td></tr>
-      <tr><th>Type</th><td>Shader editor</td></tr>
+      <tr><th>Type</th><td>Shader and creative coding editor</td></tr>
+      <tr><th>Project types</th><td>GLSL and WGSL shaders, p5.js, PixiJS, Processing, py5 (Python), raylib (C)</td></tr>
+      <tr><th>Disk space</th><td>About 300 MB once installed</td></tr>
       <tr><th>Languages</th><td>12 interface languages</td></tr>
       <tr><th>Licence</th><td>Proprietary freeware: free for personal or professional use; your shaders and exports are yours; no redistribution or reverse engineering</td></tr>
-      <tr><th>Size</th><td>30.7 MB</td></tr>
+      <tr><th>Size</th><td>100.4 MB</td></tr>
       <tr><th>Price</th><td>Free</td></tr>
-      <tr><th>Checksum (SHA-256)</th><td class="hash">498b0827c746f592d632978dccb345e38afcc4de64f3dc7a1c451ff288f998be</td></tr>
+      <tr><th>Checksum (SHA-256)</th><td class="hash">8cbca1ecf53a3fcfa802c62b85f2ef6f3e1a9cea50700fa80d4ea1b8e1c80177</td></tr>
     </table>
   </div>
 </section>
@@ -178,9 +198,9 @@
         <p>No account, no ads, no time limit. Download the installer and run it.</p>
       </div>
       <div>
-        <a class="btn btn-primary" href="https://github.com/MetaGLSL3/Arpe/releases/download/gladius-v0.2.3/GLadius-0.2.3-setup.exe" download>
+        <a class="btn btn-primary" href="https://github.com/MetaGLSL3/Arpe/releases/download/gladius-v0.3.0/GLadius-0.3.0-setup.exe" download>
           <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12m0 0l-5-5m5 5l5-5M4 20h16"/></svg>
-          Download for Windows · 30.7 MB
+          Download for Windows · 100.4 MB
         </a>
         
         <p class="note">Windows may show a security prompt for new software — it is expected. <a href="../install.html#smartscreen">Here is what to do</a>.</p>
@@ -193,6 +213,9 @@
   <div class="wrap faq" style="max-width:860px">
     <h2 class="center">Questions</h2>
     <details><summary>Is it compatible with Shadertoy?</summary><p>Yes: multi-pass shaders, inputs and uniforms follow the Shadertoy conventions. Plain GLSL and WGSL work too.</p></details>
+    <details><summary>Do I need Java, Python or a compiler?</summary><p>No. GLadius includes what Processing, py5 and raylib need.</p></details>
+    <details><summary>Will every Processing sketch run?</summary><p>Most should, but not all: GLadius converts .pde files itself, so an unusual sketch may be refused. The Sound library is included; others go in a folder that the File menu opens.</p></details>
+    <details><summary>Is the sound of a sketch recorded in the MP4?</summary><p>No. You can add a music file to the video instead.</p></details>
     <details><summary>How is it different from Le Petit Editeur GLSL?</summary><p>It is its successor, rewritten as a native C++ application with a new interface. Settings from the older editor are not carried over.</p></details>
     <details><summary>How do I import a Shadertoy shader?</summary><p>Paste its link. This needs a free Shadertoy API key, which you can create on the Shadertoy website.</p></details>
     <details><summary>Can I use it for professional work?</summary><p>Yes. It is free for personal or professional use. See the Legal page for the licence terms.</p></details>
