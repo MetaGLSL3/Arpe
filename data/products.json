@@ -898,36 +898,6 @@
       }
     },
     {
-      "slug": "videotoy",
-      "name": "Videotoy",
-      "category": "shader-tools",
-      "type": "shader tool",
-      "version": "2.4.1",
-      "color": "#7C5CFF",
-      "tagline": "Turn Shadertoy-style shaders into video and animated images, frame by frame.",
-      "highlights": [
-        "GLSL · WGSL · HLSL",
-        "Deterministic",
-        "Video export"
-      ],
-      "page": "shader-tools/videotoy.html",
-      "icon": "assets/img/plugins/videotoy/icon.png",
-      "poster": "assets/img/plugins/videotoy/poster.jpg",
-      "video": [],
-      "download": {
-        "file": "Videotoy-Setup-2.4.1.exe",
-        "url": "https://github.com/MetaGLSL3/Arpe/releases/download/videotoy-v2.4.1/Videotoy-Setup-2.4.1.exe",
-        "size_bytes": 36217967,
-        "size_mb": "34.5",
-        "sha256": "c1ce0705b856aea52d7d8cd6f8e25822c5a8816fe0ea2bf0b993c153b85f99e7",
-        "platform": "Windows 64-bit",
-        "formats": [
-          "Installer"
-        ],
-        "extra": []
-      }
-    },
-    {
       "slug": "video-converter",
       "name": "Video Converter for Shaders",
       "category": "shader-tools",
