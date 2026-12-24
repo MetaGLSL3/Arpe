@@ -194,8 +194,8 @@ figcaption{font-size:.9rem;color:var(--muted);margin-top:12px}
 /* Home ------------------------------------------------------------------- */
 .hh{position:relative;isolation:isolate;background:var(--coal);color:var(--on-coal);overflow:hidden;--muted:var(--on-coal-2)}
 .hh-text{position:relative;z-index:2;padding-top:clamp(40px,6.5vh,80px)}
-.hh h1{max-width:9em;font-size:clamp(2.2rem,8.2vw + .4rem,5.7rem);line-height:.98;letter-spacing:-.045em}
-.hh-side{display:grid;gap:var(--s3);max-width:620px;margin-top:var(--s3)}
+.hh h1{max-width:9em;font-size:clamp(2.2rem,8.2vw + .4rem,4.4rem);line-height:.98;letter-spacing:-.045em}
+.hh-side{display:grid;gap:var(--s3);max-width:min(600px,100%);margin-top:var(--s3)}
 .hh-side p{font-size:clamp(1.1rem,1.5vw,1.3rem);line-height:1.55;color:#E9DECD;margin:0;max-width:33em}
 .arp{margin-top:clamp(24px,4vh,48px)}
 .arp-view{position:relative;height:clamp(210px,34vh,360px)}
@@ -448,6 +448,7 @@ figcaption{font-size:.9rem;color:var(--muted);margin-top:12px}
 .sky img,.sky canvas{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
 .sky canvas{opacity:0;transition:opacity .7s}
 .sky.live canvas{opacity:1}
+@media (min-width:901px){.hh h1{font-size:min(6.2vw,5.7rem)}.hh-side{max-width:min(600px,47vw)}}
 .lit{position:relative;isolation:isolate;overflow:hidden}
 .lit>.wrap{position:relative;z-index:1}
 .lit>.sky{top:0;bottom:0;right:0;width:calc(100% - max(24px,(100% - 1180px)/2) - 440px);-webkit-mask-image:linear-gradient(90deg,transparent 6%,rgba(0,0,0,.14) 28%,#000 58%);mask-image:linear-gradient(90deg,transparent 6%,rgba(0,0,0,.14) 28%,#000 58%)}
@@ -457,7 +458,7 @@ figcaption{font-size:.9rem;color:var(--muted);margin-top:12px}
 .end.lit>.wrap>*{max-width:min(660px,54vw)}
 .lost.lit{padding-bottom:clamp(200px,24vw,320px)}
 .hh>.pause{top:20px}
-.arp-view .sky{left:calc(50% + min(30vw,430px));bottom:-24px;height:min(700px,54vw);width:min(1400px,108vw);transform:translateX(-50%);-webkit-mask-image:linear-gradient(90deg,transparent 8%,#000 38%),linear-gradient(transparent,#000 14%,#000 55%,rgba(0,0,0,.45) 80%,transparent);mask-image:linear-gradient(90deg,transparent 8%,#000 38%),linear-gradient(transparent,#000 14%,#000 55%,rgba(0,0,0,.45) 80%,transparent);-webkit-mask-composite:source-in;mask-composite:intersect}
+.arp-view .sky{left:calc(50% + min(30vw,430px));bottom:-24px;height:min(700px,54vw);width:min(1400px,108vw);transform:translateX(-50%);-webkit-mask-image:linear-gradient(90deg,transparent 7%,rgba(0,0,0,.26) 22%,rgba(0,0,0,.48) 32%,#000 45%),linear-gradient(transparent,#000 14%,#000 55%,rgba(0,0,0,.45) 80%,transparent);mask-image:linear-gradient(90deg,transparent 7%,rgba(0,0,0,.26) 22%,rgba(0,0,0,.48) 32%,#000 45%),linear-gradient(transparent,#000 14%,#000 55%,rgba(0,0,0,.45) 80%,transparent);-webkit-mask-composite:source-in;mask-composite:intersect}
 @media (max-width:900px){
   .top.lit,.end.lit{padding-bottom:300px;min-height:0}
   .top.lit>.wrap>*,.end.lit>.wrap>*{max-width:640px}
@@ -498,3 +499,19 @@ html:not(.js) .gal-pick{display:none}
   .gal-pick img{height:76px}
   .gal-pick span{padding:10px 10px 14px;font-size:.95rem}
 }
+
+/* Program pages: the shader on the right, everything to read on the left */
+.ph.lit>.wrap>*{max-width:min(640px,54vw)}
+.ph.lit h1{font-size:min(6.6rem,calc(min(640px,54vw)/(var(--n)*.62)))}
+.ph.lit .ph-info{grid-template-columns:auto minmax(0,1fr)}
+.ph.lit .ph-get{grid-column:1/-1;justify-items:start;padding:0}
+.ph.lit>.pause{top:20px;bottom:auto}
+@media (max-width:900px){
+  .ph.lit{padding-bottom:calc(clamp(110px,18.5vw,250px) + 230px)}
+  .ph.lit>.wrap>*{max-width:640px}
+  .ph.lit h1{font-size:min(6.6rem,calc((100vw - 48px)/(var(--n)*.62)))}
+  .ph.lit>.sky{bottom:calc(clamp(110px,18.5vw,250px) - 40px);height:290px;-webkit-mask-image:linear-gradient(transparent,#000 45%,#000 80%,transparent);mask-image:linear-gradient(transparent,#000 45%,#000 80%,transparent)}
+  .ph.lit>.pause{top:auto;bottom:calc(clamp(110px,18.5vw,250px) + 16px)}
+}
+@media (max-width:560px){.ph.lit .ph-info{grid-template-columns:minmax(0,1fr)}.ph.lit .ph-get{justify-items:stretch}}
+@media (min-width:901px){.top.lit a.mail{font-size:min(3.5vw,3.2rem);white-space:nowrap}}
