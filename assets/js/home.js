@@ -79,7 +79,7 @@
   function frame(){
     while(queue.length&&queue[0].t<=ctx.currentTime){
       var n=queue.shift().n;
-      dots.forEach(function(d,k){d.classList.toggle('on',k===n)});
+      dots.forEach(function(d,k){d.classList.toggle('on',k===n)});document.dispatchEvent(new Event('arp-note'));
       keys.forEach(function(k,c){k.classList.toggle('now',c===Math.floor(n/8))});
       draw();
     }
