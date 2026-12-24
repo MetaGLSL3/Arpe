@@ -2,6 +2,7 @@
   "categories": [
     {
       "slug": "audio-plugins",
+      "seo_title": "Free VST3 Plugins for Windows: Synths, Drums, Mastering",
       "schema": "MultimediaApplication",
       "name": "Audio Plugins",
       "short": "Plugins",
@@ -16,7 +17,7 @@
       "system": "Windows 10 / 11, 64-bit",
       "title": "Audio plugins",
       "lead": "Instruments, effects and a MIDI tool. Each one is a VST3 plugin and a standalone program, and each one is free.",
-      "seo": "All the free Arpe plugins: synthesizers, a modular synth, a pad synth, two bass synths, a drum machine, a psytrance groovebox, a chord-to-music generator, a motion effect and a mastering chain. VST3 and standalone for Windows.",
+      "seo": "20 free VST3 plugins for Windows: wavetable, FM, modular and acid synths, drum machines, a chord generator and mastering. Each one also runs standalone.",
       "filters": [
         [
           "instrument",
@@ -41,6 +42,7 @@
     },
     {
       "slug": "shader-tools",
+      "seo_title": "Free Shader Editors and Shadertoy Tools for Windows",
       "schema": "DesignApplication",
       "name": "Shader & Graphics Tools",
       "tagline": "Editors, converters and viewers for GLSL and Shadertoy shaders.",
@@ -82,6 +84,7 @@
     },
     {
       "slug": "games",
+      "seo_title": "Free Windows Ports of Classic Games",
       "schema": "GameApplication",
       "name": "Games",
       "tagline": "Native Windows ports and small games.",
@@ -92,13 +95,15 @@
       "meta": "Windows game",
       "title": "Games",
       "lead": "Native Windows ports of classic games, free to play.",
-      "seo": "Free native Windows ports of classic games.",
+      "seo": "Abuse, the 1995 side-scrolling platform shooter, as a free native port for Windows 11. No account and no ads.",
       "short": "Games",
       "count": 1,
       "order": 5
     },
     {
       "slug": "windows-utilities",
+      "seo_title": "Free Windows 11 Utilities: Tweaks, Markdown, Coins",
+      "seo": "Free Windows utilities: a Windows 11 tweaking app, a portable Markdown editor, a euro coin collection manager and a control app for the Nothing Ear (2).",
       "formats": "Windows application (installer or portable)",
       "meta": "Windows app",
       "schema": "UtilitiesApplication",
