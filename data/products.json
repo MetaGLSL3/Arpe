@@ -812,7 +812,7 @@
       "name": "GLadius",
       "category": "shader-tools",
       "type": "shader tool",
-      "version": "0.3.0",
+      "version": "0.3.1",
       "color": "#C2813B",
       "tagline": "A live-coding editor for shaders, p5.js, PixiJS, Processing, py5 and raylib, with automatic sliders and video export.",
       "highlights": [
@@ -825,11 +825,11 @@
       "poster": "assets/img/plugins/gladius/poster.jpg",
       "video": [],
       "download": {
-        "file": "GLadius-0.3.0-setup.exe",
-        "url": "https://github.com/MetaGLSL3/Arpe/releases/download/gladius-v0.3.0/GLadius-0.3.0-setup.exe",
-        "size_bytes": 105303043,
+        "file": "GLadius-0.3.1-setup.exe",
+        "url": "https://github.com/MetaGLSL3/Arpe/releases/download/gladius-v0.3.1/GLadius-0.3.1-setup.exe",
+        "size_bytes": 105327299,
         "size_mb": "100.4",
-        "sha256": "8cbca1ecf53a3fcfa802c62b85f2ef6f3e1a9cea50700fa80d4ea1b8e1c80177",
+        "sha256": "a06cf7422ed9bfb13a12966ced9bf77f51098fb67f50c3a8c36583b12c12f857",
         "platform": "Windows 64-bit",
         "formats": [
           "Installer"
