@@ -39,8 +39,8 @@
 <section class="top lit"><div class="sky" data-budget="13" aria-hidden="true"><script>(function(b){var L=[["fireball",5.5],["quantum",7],["maelstrom",2.5],["blackhole",4],["vortex",14],["lattice",7]],w=(location.search.match(/shader=(\w+)/)||[])[1],x=L.filter(function(l){return l[0]===w})[0]||L[Math.random()*L.length|0],p="assets/img/shaders/"+x[0],i=new Image();b.setAttribute("data-shader",x[0]);b.setAttribute("data-t",x[1]);i.alt="";i.sizes="(max-width:900px) 640px, 1200px";i.srcset=p+"-800.webp 800w, "+p+"-1600.webp 1600w";i.src=p+"-1600.webp";b.appendChild(i)})(document.currentScript.parentNode)</script><noscript><img src="assets/img/shaders/quantum-1600.webp" alt="" width="1600" height="800"></noscript></div><button class="pause" type="button" data-sky hidden>Pause animation</button><div class="wrap"><nav class="crumbs" aria-label="Breadcrumb"><ol><li><a href="index.html">Home</a></li><li><a href="shader-tools/index.html">Shader tools</a></li><li><span aria-current="page">Shadertoy to MP4</span></li></ol></nav>
   <h1>Convert a Shadertoy shader to MP4 on Windows</h1>
   <p class="lead">Load the shader in Video Converter for Shaders, choose the size, the frame rate and the length, then export. The program is free, and there is no script to run and no FFmpeg to install.</p>
-  <div class="acts"><a class="btn btn-primary" href="https://github.com/MetaGLSL3/Arpe/releases/download/video-converter-v3.0.2/Vcfs.exe" download><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4v11M7 11l5 5 5-5M5 20h14"/></svg> Download for Windows</a></div>
-  <p class="fine">Version 3.0.2 · 27.6 MB · Windows 10 and 11, 64-bit</p>
+  <div class="acts"><a class="btn btn-primary" href="https://github.com/MetaGLSL3/Arpe/releases/download/video-converter-v3.1.0/Vcfs.exe" download><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4v11M7 11l5 5 5-5M5 20h14"/></svg> Download for Windows</a></div>
+  <p class="fine">Version 3.1.0 · 27.7 MB · Windows 10 and 11, 64-bit</p>
 </div></section>
 
 <section class="section" id="steps"><div class="wrap">
@@ -56,8 +56,8 @@
 <section class="section sand" id="load"><div class="wrap">
   <div class="split"><div><h2>1. Load the shader</h2>
     <p>The preview starts as soon as the shader is loaded. If the code does not compile, each failing pass is listed with its line number.</p>
-    <p>A Shadertoy address only works for shaders published as <b>Public + API</b>, with your own Shadertoy key saved in the Settings tab. A file always works.</p></div>
-    <div><button class="shot" type="button" data-full="assets/img/plugins/video-converter/main-window-1600.webp" data-alt="Video Converter for Shaders with a pasted shader running in the preview"><img src="assets/img/plugins/video-converter/main-window-1600.webp" srcset="assets/img/plugins/video-converter/main-window-800.webp 800w, assets/img/plugins/video-converter/main-window-1600.webp 902w" sizes="(max-width:900px) 92vw, 640px" alt="Video Converter for Shaders with a pasted shader running in the preview" width="902" height="752" loading="lazy"></button></div></div>
+    <p>A Shadertoy address only works for shaders published as <b>Public + API</b>, with your own Shadertoy key saved in the Settings page. A file always works.</p></div>
+    <div><button class="shot" type="button" data-full="assets/img/plugins/video-converter/main-window-1600.webp" data-alt="Video Converter for Shaders with a shader running in the preview"><img src="assets/img/plugins/video-converter/main-window-1600.webp" srcset="assets/img/plugins/video-converter/main-window-800.webp 800w, assets/img/plugins/video-converter/main-window-1600.webp 1280w" sizes="(max-width:900px) 92vw, 640px" alt="Video Converter for Shaders with a shader running in the preview" width="1280" height="850" loading="lazy"></button></div></div>
   <div class="scroll" style="margin-top:var(--s5)" tabindex="0" role="region" aria-label="Ways to load a shader"><table class="table"><thead><tr><th scope="col">You have</th><th scope="col">Use</th></tr></thead><tbody>
     <tr><th scope="row">The code, in one piece</th><td><b>Paste shader code</b>, straight from the clipboard</td></tr>
     <tr><th scope="row">A shader with Buffers, a Cubemap or a Sound pass</th><td><b>Load shader</b>, with the Shadertoy JSON export, which holds every pass</td></tr>
@@ -69,11 +69,11 @@
   <div class="split flip"><div><h2>2. Add sound, if you want some</h2>
     <p>Click <b>Load audio</b> to add music. The video then takes the length of the file, and picture and sound stay in sync.</p>
     <ul class="rows"><li>MP3, WAV, FLAC, M4A, AAC, Ogg Vorbis and Opus</li><li>The sound of an MP4, MOV, MKV or WebM file</li><li>The Sound pass of the shader, up to 180 seconds</li><li>A mix of the shader and your file</li></ul></div>
-    <div><button class="shot" type="button" data-full="assets/img/plugins/video-converter/audio-1600.webp" data-alt="An audio file loaded: the duration of the video follows the music"><img src="assets/img/plugins/video-converter/audio-1600.webp" srcset="assets/img/plugins/video-converter/audio-800.webp 800w, assets/img/plugins/video-converter/audio-1600.webp 902w" sizes="(max-width:900px) 92vw, 640px" alt="An audio file loaded: the duration of the video follows the music" width="902" height="752" loading="lazy"></button></div></div>
+    <div><button class="shot" type="button" data-full="assets/img/plugins/video-converter/audio-1600.webp" data-alt="An audio file loaded: the duration of the video follows the music"><img src="assets/img/plugins/video-converter/audio-1600.webp" srcset="assets/img/plugins/video-converter/audio-800.webp 800w, assets/img/plugins/video-converter/audio-1600.webp 1280w" sizes="(max-width:900px) 92vw, 640px" alt="An audio file loaded: the duration of the video follows the music" width="1280" height="850" loading="lazy"></button></div></div>
 </div></section>
 
 <section class="section sand" id="settings"><div class="wrap">
-  <div class="sh"><h2>3. Choose the settings</h2><p>The Export tab has ready-made presets. These are good starting points.</p></div>
+  <div class="sh"><h2>3. Choose the settings</h2><p>The Export page has ready-made presets. These are good starting points.</p></div>
   <div class="scroll" tabindex="0" role="region" aria-label="Settings for each use"><table class="table"><thead><tr><th scope="col">For</th><th scope="col">Shape</th><th scope="col">Size</th><th scope="col">Frame rate</th></tr></thead><tbody>
     <tr><th scope="row">YouTube, a portfolio</th><td>16:9</td><td>1080p, or 2160p for 4K</td><td>60 fps</td></tr>
     <tr><th scope="row">Shorts, Reels, TikTok</th><td>9:16</td><td>1080 × 1920</td><td>30 or 60 fps</td></tr>
@@ -90,8 +90,8 @@
 <section class="section" id="export"><div class="wrap">
   <div class="split"><div><h2>4. Export the video</h2>
     <p>The bar shows the current frame and the time remaining. You can cancel at any time.</p>
-    <p>The result is an H.264 MP4 with AAC sound. The same tab also makes a GIF or an animated PNG, and the Queue tab exports several shaders in a row.</p></div>
-    <div><button class="shot" type="button" data-full="assets/img/plugins/video-converter/export-1600.webp" data-alt="An export in progress: frame 89 of 180"><img src="assets/img/plugins/video-converter/export-1600.webp" srcset="assets/img/plugins/video-converter/export-800.webp 800w, assets/img/plugins/video-converter/export-1600.webp 902w" sizes="(max-width:900px) 92vw, 640px" alt="An export in progress: frame 89 of 180" width="902" height="752" loading="lazy"></button></div></div>
+    <p>The result is an H.264 MP4 with AAC sound. The same page also makes a GIF or an animated PNG, and the Queue page exports several shaders in a row.</p></div>
+    <div><button class="shot" type="button" data-full="assets/img/plugins/video-converter/export-1600.webp" data-alt="An export in progress: frame 53 of 240"><img src="assets/img/plugins/video-converter/export-1600.webp" srcset="assets/img/plugins/video-converter/export-800.webp 800w, assets/img/plugins/video-converter/export-1600.webp 1280w" sizes="(max-width:900px) 92vw, 640px" alt="An export in progress: frame 53 of 240" width="1280" height="850" loading="lazy"></button></div></div>
 </div></section>
 
 <section class="section dark" id="why"><div class="wrap plain">
@@ -117,7 +117,7 @@
   <a class="btn btn-primary" href="shader-tools/gladius.html">Discover GLadius</a>
 </div></section>
 
-<section class="end dark lit"><div class="sky" data-shader="vortex" data-t="14" data-budget="13" aria-hidden="true"><img src="assets/img/shaders/vortex-1600.webp" srcset="assets/img/shaders/vortex-800.webp 800w, assets/img/shaders/vortex-1600.webp 1600w" sizes="(max-width:900px) 640px, 1200px" alt="" width="1600" height="800" loading="lazy"></div><button class="pause" type="button" data-sky hidden>Pause animation</button><div class="wrap"><h2>Your shader, as a video.</h2><p class="big">Free, no account, no ads.</p><div class="acts"><a class="btn btn-primary" href="https://github.com/MetaGLSL3/Arpe/releases/download/video-converter-v3.0.2/Vcfs.exe" download><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4v11M7 11l5 5 5-5M5 20h14"/></svg> Download for Windows</a><a class="btn btn-ghost" href="shader-tools/video-converter.html">All about the program</a></div></div></section>
+<section class="end dark lit"><div class="sky" data-shader="vortex" data-t="14" data-budget="13" aria-hidden="true"><img src="assets/img/shaders/vortex-1600.webp" srcset="assets/img/shaders/vortex-800.webp 800w, assets/img/shaders/vortex-1600.webp 1600w" sizes="(max-width:900px) 640px, 1200px" alt="" width="1600" height="800" loading="lazy"></div><button class="pause" type="button" data-sky hidden>Pause animation</button><div class="wrap"><h2>Your shader, as a video.</h2><p class="big">Free, no account, no ads.</p><div class="acts"><a class="btn btn-primary" href="https://github.com/MetaGLSL3/Arpe/releases/download/video-converter-v3.1.0/Vcfs.exe" download><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4v11M7 11l5 5 5-5M5 20h14"/></svg> Download for Windows</a><a class="btn btn-ghost" href="shader-tools/video-converter.html">All about the program</a></div></div></section>
 </main>
 
 <footer class="site-footer">

@@ -842,7 +842,7 @@
       "name": "Video Converter for Shaders",
       "category": "shader-tools",
       "type": "shader tool",
-      "version": "3.0.2",
+      "version": "3.1.0",
       "color": "#FF8A3D",
       "tagline": "Export Shadertoy shaders to frame-perfect H.264 video, up to 8K, with sound.",
       "highlights": [
@@ -856,19 +856,19 @@
       "video": [],
       "download": {
         "file": "Vcfs.exe",
-        "url": "https://github.com/MetaGLSL3/Arpe/releases/download/video-converter-v3.0.2/Vcfs.exe",
-        "size_bytes": 28947110,
-        "size_mb": "27.6",
-        "sha256": "e97576b66f0383304814f04e5ef64632d3c3f3e1159187240d9710447488e78b",
+        "url": "https://github.com/MetaGLSL3/Arpe/releases/download/video-converter-v3.1.0/Vcfs.exe",
+        "size_bytes": 29069501,
+        "size_mb": "27.7",
+        "sha256": "15b6b7b21d68402faf7a5dedd0b4e6fa7ec7ab36650cd06050072ad806a65364",
         "platform": "Windows 64-bit",
         "formats": [
           "Application"
         ],
         "extra": [
           {
-            "file": "Vcfs-relink-kit-3.0.2.zip",
+            "file": "Vcfs-relink-kit-3.1.0.zip",
             "label": "Relink kit for the LGPL libraries (zip)",
-            "url": "https://github.com/MetaGLSL3/Arpe/releases/download/video-converter-v3.0.2/Vcfs-relink-kit-3.0.2.zip"
+            "url": "https://github.com/MetaGLSL3/Arpe/releases/download/video-converter-v3.1.0/Vcfs-relink-kit-3.1.0.zip"
           }
         ]
       }
