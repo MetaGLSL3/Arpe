@@ -8,139 +8,57 @@
 <meta property="og:title" content="Shader &amp; Graphics Tools — Arpe by MetaGLSL">
 <meta property="og:description" content="Free Windows tools for GLSL and Shadertoy shaders: shader editors, a video converter and an animation exporter.">
 <meta property="og:type" content="website">
-<meta property="og:image" content="https://metaglsl3.github.io/Arpe/assets/img/photos/cat-shader-tools.webp">
-<meta name="theme-color" content="#6C4CFF">
+<meta property="og:image" content="https://metaglsl3.github.io/Arpe/assets/img/plugins/gladius/poster.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#17120E">
 <script>document.documentElement.className+=" js"</script>
 <link rel="icon" href="../assets/img/favicon.svg" type="image/svg+xml">
 <link rel="preload" href="../assets/fonts/inter-var.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="../assets/fonts/poppins-700.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="../assets/css/style.css">
-<link rel="stylesheet" href="../assets/css/product.css">
-<link rel="stylesheet" href="../assets/css/home.css">
+<link rel="stylesheet" href="../assets/css/site.css">
 <script type="application/ld+json">[{"@context": "https://schema.org", "@type": "CollectionPage", "name": "Shader & Graphics Tools", "description": "Free Windows tools for GLSL and Shadertoy shaders: shader editors, a video converter and an animation exporter.", "mainEntity": {"@type": "ItemList", "itemListElement": [{"@type": "ListItem", "position": 1, "url": "gladius.html", "name": "GLadius"}, {"@type": "ListItem", "position": 2, "url": "sliders-gl.html", "name": "Sliders GL"}, {"@type": "ListItem", "position": 3, "url": "petit-editeur-glsl.html", "name": "Le Petit Editeur GLSL"}, {"@type": "ListItem", "position": 4, "url": "videotoy.html", "name": "Videotoy"}, {"@type": "ListItem", "position": 5, "url": "video-converter.html", "name": "Video Converter for Shaders"}]}}, {"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://metaglsl3.github.io/Arpe/"}, {"@type": "ListItem", "position": 2, "name": "Shader & Graphics Tools", "item": "https://metaglsl3.github.io/Arpe/shader-tools/"}]}]</script>
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
 <header class="site-header">
   <div class="wrap nav">
-    <a class="brand" href="../index.html" aria-label="Arpe by MetaGLSL — home"><img src="../assets/img/logo.svg" alt="Arpe by MetaGLSL" width="160" height="44"></a>
-    <button class="burger" aria-label="Menu" aria-expanded="false"><span></span></button>
-    <ul class="nav-links">
-      <li><a href="index.html" aria-current="page">Shader &amp; Graphics Tools</a></li>
-      <li><a href="../latest.html">Latest</a></li>
-      <li><a href="../install.html">Install</a></li>
-      <li><a href="../about.html">About</a></li>
-      <li><a href="../contact.html">Contact</a></li>
-      <li><a class="btn btn-primary btn-sm" href="../downloads.html">Download</a></li>
-    </ul>
+    <a class="brand" href="../index.html" aria-label="Arpe by MetaGLSL, home"><svg class="mark" viewBox="0 0 46 52" width="35" height="40" aria-hidden="true"><g fill="none" stroke-linecap="round" stroke-width="3.4" transform="translate(0 -2)"><path d="M2 8C14 8 24 28 36 28" stroke="#FF5C8A"/><path d="M2 20C14 20 24 8 36 8" stroke="#8F77FF"/><path d="M2 32C14 32 24 48 36 48" stroke="#2ED3C6"/><path d="M2 44C14 44 24 32 36 32" stroke="#FFB020"/><circle cx="40" cy="28" r="3.2" stroke="#FF5C8A"/><circle cx="40" cy="8" r="3.2" stroke="#8F77FF"/><circle cx="40" cy="48" r="3.2" stroke="#2ED3C6"/><circle cx="40" cy="32" r="3.2" stroke="#FFB020"/></g></svg><span><b>Arpe</b><small>by MetaGLSL</small></span></a>
+    <button class="burger" type="button" aria-label="Menu" aria-expanded="false" aria-controls="menu"><span></span></button>
+    <nav id="menu" class="menu" aria-label="Main"><ul>
+      <li><a href="../audio-plugins/index.html">Audio plugins</a></li><li><a href="../shader-tools/index.html" aria-current="page">Shader tools</a></li><li><a href="../windows-utilities/index.html">Utilities</a></li><li><a href="../games/index.html">Games</a></li>
+      <li><a href="../latest.html">Latest</a></li><li><a href="../install.html">Install</a></li>
+      <li><a class="btn btn-primary btn-sm" href="../downloads.html">Downloads</a></li>
+    </ul></nav>
   </div>
 </header>
+
 <main id="main">
+<section class="top"><div class="wrap">
+  <nav class="crumbs" aria-label="Breadcrumb"><ol><li><a href="../index.html">Home</a></li><li><span aria-current="page">Shader &amp; Graphics Tools</span></li></ol></nav>
+  <h1>Shader tools</h1>
+  <p class="lead">Editors and converters for GLSL and Shadertoy shaders. All native Windows applications, all free.</p>
+  
+</div></section>
 
-<section class="page-head" style="background:radial-gradient(60% 120% at 50% 0%,#2ED3C633,transparent 70%),linear-gradient(rgba(250,249,247,.88),#FAF9F7),url(../assets/img/photos/cat-shader-tools.webp) center/cover no-repeat">
-  <div class="wrap">
-    <div class="crumbs"><a href="../index.html">Home</a> &nbsp;/&nbsp; Shader &amp; Graphics Tools</div>
-    <span class="eyebrow">Shader &amp; Graphics Tools</span>
-    <h1 style="font-size:clamp(2.4rem,5.5vw,4.2rem)">Shader tools.</h1>
-    <p class="lead">Editors and converters for GLSL and Shadertoy shaders. All native Windows applications, all free.</p>
-    
-  </div>
-</section>
+<section class="section"><div class="wrap"><p class="vh count" role="status"></p><div class="tiles two"><article class="tile" style="--t:#4A331C" data-cats="utility" data-text="GLadius Shader tool A live-coding editor for shaders, p5.js, PixiJS, Processing, py5 and raylib, with automatic sliders and video export. Shaders and creative coding, with video export. GLSL · WGSL p5.js · Processing MP4 export"><div class="tile-view"><img src="../assets/img/plugins/gladius/window-1600.webp" srcset="../assets/img/plugins/gladius/window-800.webp 800w, ../assets/img/plugins/gladius/window-1600.webp 1475w" sizes="(max-width:620px) 92vw, 550px" alt="" width="1475" height="952" loading="lazy"></div><h2><a href="gladius.html">GLadius</a></h2><p>Shaders and creative coding, with video export.</p><p class="meta">GLSL · WGSL · p5.js · Processing · MP4 export</p></article><article class="tile" style="--t:#1E4C45" data-cats="utility" data-text="Sliders GL Shader tool A Shadertoy-compatible GLSL editor with a Blender-style interface and precise uniform sliders. A Shadertoy-compatible editor with precise sliders. GLSL Shadertoy import Offline"><div class="tile-view"><img src="../assets/img/plugins/sliders-gl/main-window-1600.webp" srcset="../assets/img/plugins/sliders-gl/main-window-800.webp 800w, ../assets/img/plugins/sliders-gl/main-window-1600.webp 1600w" sizes="(max-width:620px) 92vw, 550px" alt="" width="1600" height="867" loading="lazy"></div><h2><a href="sliders-gl.html">Sliders GL</a></h2><p>A Shadertoy-compatible editor with precise sliders.</p><p class="meta">GLSL · Shadertoy import · Offline</p></article><article class="tile" style="--t:#1A4640" data-cats="utility" data-text="Le Petit Editeur GLSL Shader tool A live-coding shader editor: multi-pass, Shadertoy compatible, automatic sliders and video export. Live-coding, multi-pass shaders and video export. Multi-pass Code golfing MP4 export"><div class="tile-view"><img src="../assets/img/plugins/petit-editeur-glsl/main-window-1600.webp" srcset="../assets/img/plugins/petit-editeur-glsl/main-window-800.webp 800w, ../assets/img/plugins/petit-editeur-glsl/main-window-1600.webp 1600w" sizes="(max-width:620px) 92vw, 550px" alt="" width="1600" height="960" loading="lazy"></div><h2><a href="petit-editeur-glsl.html">Le Petit Editeur GLSL</a></h2><p>Live-coding, multi-pass shaders and video export.</p><p class="meta">Multi-pass · Code golfing · MP4 export</p></article><article class="tile" style="--t:#352856" data-cats="utility" data-text="Videotoy Shader tool Turn Shadertoy-style shaders into video and animated images, frame by frame. Turn shaders into video, frame by frame. GLSL · WGSL · HLSL Deterministic Video export"><div class="tile-view"><img src="../assets/img/plugins/videotoy/main-window-1600.webp" srcset="../assets/img/plugins/videotoy/main-window-800.webp 800w, ../assets/img/plugins/videotoy/main-window-1600.webp 1600w" sizes="(max-width:620px) 92vw, 550px" alt="" width="1600" height="900" loading="lazy"></div><h2><a href="videotoy.html">Videotoy</a></h2><p>Turn shaders into video, frame by frame.</p><p class="meta">GLSL · WGSL · HLSL · Deterministic · Video export</p></article><article class="tile" style="--t:#5D361C" data-cats="utility" data-text="Video Converter for Shaders Shader tool Export Shadertoy shaders to frame-perfect H.264 video, up to 8K, with sound. Export Shadertoy shaders to MP4, up to 8K. H.264 + AAC Up to 8K Batch export"><div class="tile-view"><img src="../assets/img/plugins/video-converter/main-window-1600.webp" srcset="../assets/img/plugins/video-converter/main-window-800.webp 800w, ../assets/img/plugins/video-converter/main-window-1600.webp 902w" sizes="(max-width:620px) 92vw, 550px" alt="" width="902" height="752" loading="lazy"></div><h2><a href="video-converter.html">Video Converter for Shaders</a></h2><p>Export Shadertoy shaders to MP4, up to 8K.</p><p class="meta">H.264 + AAC · Up to 8K · Batch export</p></article></div><p class="none" hidden>Nothing matches. Try another word, or choose All.</p>
+  <p class="fine" style="margin-top:var(--s5)">Windows may show a security prompt the first time you run an installer. This is expected: <a href="../install.html#smartscreen">here is what to do</a>.</p>
+</div></section>
 
-
-<section class="section" style="padding-top:8px">
-  <div class="wrap">
-    <div class="catalog" id="catalog">
-      <article class="card cat-card reveal" data-cats="utility" style="--c:#C2813B;--on:#14121F;--accent:#C2813B;--accent-ink:#14121F">
-        <a class="cat-top" href="gladius.html" tabindex="-1" aria-hidden="true"><img class="shotbg" src="../assets/img/plugins/gladius/poster.jpg" alt="" width="960" height="646" loading="lazy"><img class="badge" src="../assets/img/plugins/gladius/icon.png" alt="" width="64" height="64" loading="lazy"></a>
-        <div class="cat-body">
-          <h2><a href="gladius.html" style="text-decoration:none">GLadius</a></h2>
-          <div class="cat-meta"><span class="tag" style="background:#C2813B22;color:#14121F">Shader tool</span><span class="tag" style="background:#F1EFF6;color:#6B6780">GLSL · WGSL</span><span class="tag" style="background:#F1EFF6;color:#6B6780">p5.js · Processing</span><span class="tag" style="background:#F1EFF6;color:#6B6780">MP4 export</span></div>
-          <p>A live-coding editor for shaders, p5.js, PixiJS, Processing, py5 and raylib, with automatic sliders and video export.</p>
-          <div class="cat-actions">
-            <a class="btn btn-acc btn-sm" href="https://github.com/MetaGLSL3/Arpe/releases/download/gladius-v0.3.1/GLadius-0.3.1-setup.exe" download><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12m0 0l-5-5m5 5l5-5M4 20h16"/></svg> Download · 100.4 MB</a>
-            <a class="btn btn-line btn-sm" href="gladius.html">About GLadius</a>
-            <span class="ver">v0.3.1</span>
-          </div>
-        </div>
-      </article>
-      <article class="card cat-card reveal" data-cats="utility" style="--c:#2ED3C6;--on:#14121F;--accent:#2ED3C6;--accent-ink:#14121F">
-        <a class="cat-top" href="sliders-gl.html" tabindex="-1" aria-hidden="true"><img class="shotbg" src="../assets/img/plugins/sliders-gl/poster.jpg" alt="" width="960" height="646" loading="lazy"><img class="badge" src="../assets/img/plugins/sliders-gl/icon.png" alt="" width="64" height="64" loading="lazy"></a>
-        <div class="cat-body">
-          <h2><a href="sliders-gl.html" style="text-decoration:none">Sliders GL</a></h2>
-          <div class="cat-meta"><span class="tag" style="background:#2ED3C622;color:#14121F">Shader tool</span><span class="tag" style="background:#F1EFF6;color:#6B6780">GLSL</span><span class="tag" style="background:#F1EFF6;color:#6B6780">Shadertoy import</span><span class="tag" style="background:#F1EFF6;color:#6B6780">Offline</span></div>
-          <p>A Shadertoy-compatible GLSL editor with a Blender-style interface and precise uniform sliders.</p>
-          <div class="cat-actions">
-            <a class="btn btn-acc btn-sm" href="https://github.com/MetaGLSL3/Arpe/releases/download/sliders-gl-v1.0.1/Sliders.GL_1.0.1_x64-setup.exe" download><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12m0 0l-5-5m5 5l5-5M4 20h16"/></svg> Download · 7.5 MB</a>
-            <a class="btn btn-line btn-sm" href="sliders-gl.html">About Sliders GL</a>
-            <span class="ver">v1.0.1</span>
-          </div>
-        </div>
-      </article>
-      <article class="card cat-card reveal" data-cats="utility" style="--c:#22C1B5;--on:#14121F;--accent:#22C1B5;--accent-ink:#14121F">
-        <a class="cat-top" href="petit-editeur-glsl.html" tabindex="-1" aria-hidden="true"><img class="shotbg" src="../assets/img/plugins/petit-editeur-glsl/poster.jpg" alt="" width="960" height="646" loading="lazy"><img class="badge" src="../assets/img/plugins/petit-editeur-glsl/icon.png" alt="" width="64" height="64" loading="lazy"></a>
-        <div class="cat-body">
-          <h2><a href="petit-editeur-glsl.html" style="text-decoration:none">Le Petit Editeur GLSL</a></h2>
-          <div class="cat-meta"><span class="tag" style="background:#22C1B522;color:#14121F">Shader tool</span><span class="tag" style="background:#F1EFF6;color:#6B6780">Multi-pass</span><span class="tag" style="background:#F1EFF6;color:#6B6780">Code golfing</span><span class="tag" style="background:#F1EFF6;color:#6B6780">MP4 export</span></div>
-          <p>A live-coding shader editor: multi-pass, Shadertoy compatible, automatic sliders and video export.</p>
-          <div class="cat-actions">
-            <a class="btn btn-acc btn-sm" href="https://github.com/MetaGLSL3/Arpe/releases/download/petit-editeur-glsl-v0.1.18/PetitEditeurGLSL-Setup-0.1.18.exe" download><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12m0 0l-5-5m5 5l5-5M4 20h16"/></svg> Download · 158.5 MB</a>
-            <a class="btn btn-line btn-sm" href="petit-editeur-glsl.html">About Le Petit Editeur GLSL</a>
-            <span class="ver">v0.1.18</span>
-          </div>
-        </div>
-      </article>
-      <article class="card cat-card reveal" data-cats="utility" style="--c:#7C5CFF;--on:#14121F;--accent:#7C5CFF;--accent-ink:#14121F">
-        <a class="cat-top" href="videotoy.html" tabindex="-1" aria-hidden="true"><img class="shotbg" src="../assets/img/plugins/videotoy/poster.jpg" alt="" width="960" height="646" loading="lazy"><img class="badge" src="../assets/img/plugins/videotoy/icon.png" alt="" width="64" height="64" loading="lazy"></a>
-        <div class="cat-body">
-          <h2><a href="videotoy.html" style="text-decoration:none">Videotoy</a></h2>
-          <div class="cat-meta"><span class="tag" style="background:#7C5CFF22;color:#14121F">Shader tool</span><span class="tag" style="background:#F1EFF6;color:#6B6780">GLSL · WGSL · HLSL</span><span class="tag" style="background:#F1EFF6;color:#6B6780">Deterministic</span><span class="tag" style="background:#F1EFF6;color:#6B6780">Video export</span></div>
-          <p>Turn Shadertoy-style shaders into video and animated images, frame by frame.</p>
-          <div class="cat-actions">
-            <a class="btn btn-acc btn-sm" href="https://github.com/MetaGLSL3/Arpe/releases/download/videotoy-v2.4.1/Videotoy-Setup-2.4.1.exe" download><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12m0 0l-5-5m5 5l5-5M4 20h16"/></svg> Download · 34.5 MB</a>
-            <a class="btn btn-line btn-sm" href="videotoy.html">About Videotoy</a>
-            <span class="ver">v2.4.1</span>
-          </div>
-        </div>
-      </article>
-      <article class="card cat-card reveal" data-cats="utility" style="--c:#FF8A3D;--on:#14121F;--accent:#FF8A3D;--accent-ink:#14121F">
-        <a class="cat-top" href="video-converter.html" tabindex="-1" aria-hidden="true"><img class="shotbg" src="../assets/img/plugins/video-converter/poster.jpg" alt="" width="960" height="646" loading="lazy"><img class="badge" src="../assets/img/plugins/video-converter/icon.png" alt="" width="64" height="64" loading="lazy"></a>
-        <div class="cat-body">
-          <h2><a href="video-converter.html" style="text-decoration:none">Video Converter for Shaders</a></h2>
-          <div class="cat-meta"><span class="tag" style="background:#FF8A3D22;color:#14121F">Shader tool</span><span class="tag" style="background:#F1EFF6;color:#6B6780">H.264 + AAC</span><span class="tag" style="background:#F1EFF6;color:#6B6780">Up to 8K</span><span class="tag" style="background:#F1EFF6;color:#6B6780">Batch export</span></div>
-          <p>Export Shadertoy shaders to frame-perfect H.264 video, up to 8K, with sound.</p>
-          <div class="cat-actions">
-            <a class="btn btn-acc btn-sm" href="https://github.com/MetaGLSL3/Arpe/releases/download/video-converter-v3.0.0/Vcfs.exe" download><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12m0 0l-5-5m5 5l5-5M4 20h16"/></svg> Download · 27.6 MB</a>
-            <a class="btn btn-line btn-sm" href="video-converter.html">About Video Converter for Shaders</a>
-            <span class="ver">v3.0.0</span>
-          </div>
-        </div>
-      </article>
-    </div>
-    <p class="center" style="margin-top:28px;font-size:.92rem;color:#6B6780">Windows may show a security prompt the first time you run an installer — this is expected. <a href="../install.html#smartscreen" style="text-decoration:underline">Here is what to do</a>.</p>
-  </div>
-</section>
-
-<section class="section alt" style="padding:56px 0">
-  <div class="wrap center">
-    <h2 style="font-size:clamp(1.6rem,3vw,2.2rem)">Looking for more?</h2>
-    <p class="lead">Every download is on one page, with versions and checksums.</p>
-    <div class="cta-row" style="justify-content:center"><a class="btn btn-line" href="../downloads.html">All downloads</a></div>
-  </div>
-</section>
-
+<section class="end dark"><div class="wrap"><h2>Looking for more?</h2><p class="big">Every program is on one page, with its version, size and checksum.</p><div class="acts"><a class="btn btn-primary" href="../downloads.html">Go to downloads</a></div></div></section>
 </main>
+
 <footer class="site-footer">
   <div class="wrap">
-    <div class="footer-grid">
-      <div class="footer-brand"><img src="../assets/img/logo.svg" alt="Arpe by MetaGLSL" width="170" height="48"><p>Free software for Windows.</p></div>
-      <div><p class="fh">Plugins</p><ul><li><a href="../audio-plugins/arpevst-pro.html">ArpeVST</a></li><li><a href="../audio-plugins/arpesynth-pro.html">ArpeSynth</a></li><li><a href="../audio-plugins/arpeprothet-pro.html">ArpeProthet</a></li><li><a href="../audio-plugins/arpesid-pro.html">ArpeSID</a></li><li><a href="../audio-plugins/arpetechdrums-pro.html">ArpeTechDrums</a></li><li><a href="../audio-plugins/arpeseqlfo-pro.html">ArpeSeqLFO</a></li><li><a href="../audio-plugins/arpedubstep-pro.html">ArpeDubstep</a></li><li><a href="../audio-plugins/arpemaster-pro.html">ArpeMaster</a></li><li><a href="../audio-plugins/arpepads-pro.html">ArpePADS</a></li><li><a href="../audio-plugins/arpewobble.html">ArpeWobble</a></li><li><a href="../audio-plugins/arpefm.html">ArpeFM</a></li><li><a href="../audio-plugins/arpemodular.html">ArpeModular</a></li><li><a href="../audio-plugins/arpetrance.html">ArpeTrance</a></li><li><a href="../audio-plugins/arperumble.html">ArpeRumble</a></li><li><a href="../audio-plugins/arpeacid.html">ArpeAcid</a></li><li><a href="../audio-plugins/arpewave.html">ArpeWave</a></li><li><a href="../audio-plugins/psyrevolution.html">PsyRevolution</a></li><li><a href="../audio-plugins/hybridsynth.html">HybridSynth</a></li><li><a href="../audio-plugins/arperiser.html">ArpeRiser</a></li><li><a href="../audio-plugins/arpestudio.html">ArpeStudio</a></li></ul></div>
-      <div><p class="fh">Help</p><ul><li><a href="../latest.html">Latest</a></li><li><a href="../downloads.html">Downloads</a></li><li><a href="../install.html">Install guide</a></li><li><a href="../contact.html">Contact</a></li></ul></div>
-      <div><p class="fh">Arpe</p><ul><li><a href="../about.html">About</a></li><li><a href="../legal.html">Legal</a></li><li><a href="../shader-tools/index.html">Shader &amp; Graphics Tools</a></li><li><a href="../games/index.html">Games</a></li><li><a href="../windows-utilities/index.html">Windows Utilities</a></li><li><a href="mailto:metaglsl@proton.me">metaglsl@proton.me</a></li></ul></div>
+    <div class="foot">
+      <div class="foot-audio"><h2><a href="../audio-plugins/index.html">Audio plugins</a></h2><ul><li><a href="../audio-plugins/arpevst-pro.html">ArpeVST</a></li><li><a href="../audio-plugins/arpesynth-pro.html">ArpeSynth</a></li><li><a href="../audio-plugins/arpeprothet-pro.html">ArpeProthet</a></li><li><a href="../audio-plugins/arpesid-pro.html">ArpeSID</a></li><li><a href="../audio-plugins/arpetechdrums-pro.html">ArpeTechDrums</a></li><li><a href="../audio-plugins/arpeseqlfo-pro.html">ArpeSeqLFO</a></li><li><a href="../audio-plugins/arpedubstep-pro.html">ArpeDubstep</a></li><li><a href="../audio-plugins/arpemaster-pro.html">ArpeMaster</a></li><li><a href="../audio-plugins/arpepads-pro.html">ArpePADS</a></li><li><a href="../audio-plugins/arpewobble.html">ArpeWobble</a></li><li><a href="../audio-plugins/arpefm.html">ArpeFM</a></li><li><a href="../audio-plugins/arpemodular.html">ArpeModular</a></li><li><a href="../audio-plugins/arpetrance.html">ArpeTrance</a></li><li><a href="../audio-plugins/arperumble.html">ArpeRumble</a></li><li><a href="../audio-plugins/arpeacid.html">ArpeAcid</a></li><li><a href="../audio-plugins/arpewave.html">ArpeWave</a></li><li><a href="../audio-plugins/psyrevolution.html">PsyRevolution</a></li><li><a href="../audio-plugins/hybridsynth.html">HybridSynth</a></li><li><a href="../audio-plugins/arperiser.html">ArpeRiser</a></li><li><a href="../audio-plugins/arpestudio.html">ArpeStudio</a></li></ul></div>
+      <div><h2><a href="../shader-tools/index.html">Shader tools</a></h2><ul><li><a href="../shader-tools/gladius.html">GLadius</a></li><li><a href="../shader-tools/sliders-gl.html">Sliders GL</a></li><li><a href="../shader-tools/petit-editeur-glsl.html">Le Petit Editeur GLSL</a></li><li><a href="../shader-tools/videotoy.html">Videotoy</a></li><li><a href="../shader-tools/video-converter.html">Video Converter for Shaders</a></li></ul></div>
+      <div><h2><a href="../windows-utilities/index.html">Windows utilities</a></h2><ul><li><a href="../windows-utilities/numiseuro.html">NumisEuro</a></li><li><a href="../windows-utilities/sophia-win11.html">Sophia for Windows 11</a></li><li><a href="../windows-utilities/markdown-editor.html">MarkDown Editor</a></li><li><a href="../windows-utilities/nothingearpc.html">NothingEarPC</a></li></ul><h2><a href="../games/index.html">Games</a></h2><ul><li><a href="../games/abuse.html">Abuse</a></li></ul></div>
+      <div><h2>Arpe</h2><ul><li><a href="../downloads.html">Downloads</a></li><li><a href="../latest.html">Latest</a></li><li><a href="../install.html">Install guide</a></li><li><a href="../about.html">About</a></li><li><a href="../contact.html">Contact</a></li><li><a href="../legal.html">Legal</a></li></ul></div>
     </div>
-    <div class="footer-bottom"><span>© 2026 Patrick JAILLET - MetaGLSL. All rights reserved.</span><span>VST is a trademark of Steinberg Media Technologies GmbH.</span></div>
+    <div class="foot-end"><span>© 2026 Patrick JAILLET - MetaGLSL. All rights reserved.</span><a href="mailto:metaglsl@proton.me">metaglsl@proton.me</a><span>VST is a trademark of Steinberg Media Technologies GmbH.</span></div>
   </div>
 </footer>
+
 <script src="../assets/js/main.js" defer></script>
 </body>
 </html>

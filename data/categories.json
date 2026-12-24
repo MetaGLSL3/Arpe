@@ -14,8 +14,8 @@
       "formats": "VST3 plugin and standalone application",
       "meta": "VST3 + standalone",
       "system": "Windows 10 / 11, 64-bit",
-      "title": "Free plugins.",
-      "lead": "Instruments, effects and a MIDI tool. All VST3 and standalone for Windows, all free.",
+      "title": "Audio plugins",
+      "lead": "Instruments, effects and a MIDI tool. Each one is a VST3 plugin and a standalone program, and each one is free.",
       "seo": "All the free Arpe plugins: synthesizers, a modular synth, a pad synth, two bass synths, a drum machine, a psytrance groovebox, a chord-to-music generator, a motion effect and a mastering chain. VST3 and standalone for Windows.",
       "filters": [
         [
@@ -49,7 +49,7 @@
       "published": true,
       "formats": "Windows application (installer)",
       "meta": "Windows app",
-      "title": "Shader tools.",
+      "title": "Shader tools",
       "lead": "Editors and converters for GLSL and Shadertoy shaders. All native Windows applications, all free.",
       "seo": "Free Windows tools for GLSL and Shadertoy shaders: shader editors, a video converter and an animation exporter.",
       "short": "Shader & Graphics Tools",
@@ -90,7 +90,7 @@
       "published": true,
       "formats": "Windows game (installer or portable)",
       "meta": "Windows game",
-      "title": "Free games.",
+      "title": "Games",
       "lead": "Native Windows ports of classic games, free to play.",
       "seo": "Free native Windows ports of classic games.",
       "short": "Games",

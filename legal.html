@@ -8,116 +8,98 @@
 <meta property="og:title" content="Legal — Arpe by MetaGLSL">
 <meta property="og:description" content="Legal notice, licences, third-party components, trademarks and privacy for Arpe by MetaGLSL and its free plugins.">
 <meta property="og:type" content="website">
-<meta property="og:image" content="https://metaglsl3.github.io/Arpe/assets/img/plugins/arpevst-pro/poster.jpg">
-<meta name="theme-color" content="#6C4CFF">
+<meta property="og:image" content="https://metaglsl3.github.io/Arpe/assets/img/og-portal.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#17120E">
 <script>document.documentElement.className+=" js"</script>
 <link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
 <link rel="preload" href="assets/fonts/inter-var.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="assets/fonts/poppins-700.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="assets/css/style.css">
-<link rel="stylesheet" href="assets/css/product.css">
-<link rel="stylesheet" href="assets/css/home.css">
-<link rel="stylesheet" href="assets/css/pages.css">
-
+<link rel="stylesheet" href="assets/css/site.css">
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
 <header class="site-header">
   <div class="wrap nav">
-    <a class="brand" href="index.html" aria-label="Arpe by MetaGLSL — home"><img src="assets/img/logo.svg" alt="Arpe by MetaGLSL" width="160" height="44"></a>
-    <button class="burger" aria-label="Menu" aria-expanded="false"><span></span></button>
-    <ul class="nav-links">
-      <li><a href="audio-plugins/index.html">Plugins</a></li>
-      <li><a href="latest.html">Latest</a></li>
-      <li><a href="install.html">Install</a></li>
-      <li><a href="about.html">About</a></li>
-      <li><a href="contact.html">Contact</a></li>
-      <li><a class="btn btn-primary btn-sm" href="downloads.html">Download</a></li>
-    </ul>
+    <a class="brand" href="index.html" aria-label="Arpe by MetaGLSL, home"><svg class="mark" viewBox="0 0 46 52" width="35" height="40" aria-hidden="true"><g fill="none" stroke-linecap="round" stroke-width="3.4" transform="translate(0 -2)"><path d="M2 8C14 8 24 28 36 28" stroke="#FF5C8A"/><path d="M2 20C14 20 24 8 36 8" stroke="#8F77FF"/><path d="M2 32C14 32 24 48 36 48" stroke="#2ED3C6"/><path d="M2 44C14 44 24 32 36 32" stroke="#FFB020"/><circle cx="40" cy="28" r="3.2" stroke="#FF5C8A"/><circle cx="40" cy="8" r="3.2" stroke="#8F77FF"/><circle cx="40" cy="48" r="3.2" stroke="#2ED3C6"/><circle cx="40" cy="32" r="3.2" stroke="#FFB020"/></g></svg><span><b>Arpe</b><small>by MetaGLSL</small></span></a>
+    <button class="burger" type="button" aria-label="Menu" aria-expanded="false" aria-controls="menu"><span></span></button>
+    <nav id="menu" class="menu" aria-label="Main"><ul>
+      <li><a href="audio-plugins/index.html">Audio plugins</a></li><li><a href="shader-tools/index.html">Shader tools</a></li><li><a href="windows-utilities/index.html">Utilities</a></li><li><a href="games/index.html">Games</a></li>
+      <li><a href="latest.html">Latest</a></li><li><a href="install.html">Install</a></li>
+      <li><a class="btn btn-primary btn-sm" href="downloads.html">Downloads</a></li>
+    </ul></nav>
   </div>
 </header>
+
 <main id="main">
-
-<section class="page-head">
-  <div class="wrap">
-    <span class="eyebrow">Legal</span>
-    <h1 style="font-size:clamp(2.4rem,5.5vw,4.2rem)">Legal notice and licences.</h1>
-    <div class="toc"><a href="#publisher">Publisher</a><a href="#licences">Licences</a><a href="#third">Third parties</a><a href="#trademarks">Trademarks</a><a href="#privacy">Privacy</a></div>
-  </div>
-</section>
-
-<section class="section scroll-mt" id="publisher" style="padding-top:16px">
-  <div class="wrap prose">
-    <h2>Publisher</h2>
+<section class="top"><div class="wrap"><nav class="crumbs" aria-label="Breadcrumb"><ol><li><a href="index.html">Home</a></li><li><span aria-current="page">Legal</span></li></ol></nav><h1>Legal notice and licences</h1><p class="lead">Who publishes this site, what you may do with each program, and how this site treats your data.</p></div></section>
+<div class="section"><div class="wrap side">
+<nav aria-label="On this page"><a href="#publisher">Publisher</a><a href="#licences">Licences</a><a href="#third">Third parties</a><a href="#trademarks">Trademarks</a><a href="#privacy">Privacy</a></nav>
+<div class="prose legal">
+<section id="publisher"><h2>Publisher</h2>
     <p>This website and the plugins presented on it are published by <b>Patrick JAILLET - MetaGLSL</b>.</p>
     <p>Contact: <a href="mailto:metaglsl@proton.me">metaglsl@proton.me</a></p>
-    <p>© 2026 Patrick JAILLET - MetaGLSL. All rights reserved. The names “Arpe”, “MetaGLSL” and the plugin names, logos, artwork and texts of this site are the property of their author.</p>
-  </div>
-</section>
-
-<section class="section alt scroll-mt" id="licences">
-  <div class="wrap prose">
-    <h2>Licences of the software</h2>
-    <p>Every program is free. The full licence text is installed with each program, in the <code>LICENSE</code> and <code>NOTICE</code> files of its installation folder.</p>
-    <table class="tbl">
-      <tr><th>Software</th><th>Copyright</th><th>Licence</th></tr>
-      <tr><td>ArpeVST</td><td>© 2026 Patrick JAILLET - MetaGLSL</td><td>Its own free licence (see below).</td></tr>
-      <tr><td>ArpeSynth</td><td>© 2026 Patrick JAILLET - MetaGLSL</td><td>Its own free licence (see below).</td></tr>
-      <tr><td>ArpeProthet</td><td>© 2026 Patrick JAILLET - MetaGLSL</td><td>Its own free licence (see below).</td></tr>
-      <tr><td>ArpeSID</td><td>© 2026 Patrick JAILLET - MetaGLSL</td><td>GNU General Public License, version 3 or later, with additional terms that keep the author’s attribution and forbid presenting a modified version as official.</td></tr>
-      <tr><td>ArpeTechDrums</td><td>© 2026 Patrick JAILLET - MetaGLSL</td><td>Its own free licence (see below).</td></tr>
-      <tr><td>ArpeSeqLFO</td><td>© 2026 Patrick JAILLET - MetaGLSL</td><td>Its own free licence (see below).</td></tr>
-      <tr><td>ArpeDubstep</td><td>© 2026 Patrick JAILLET - MetaGLSL</td><td>Its own free licence (see below).</td></tr>
-      <tr><td>ArpeMaster</td><td>© 2026 Patrick JAILLET - MetaGLSL</td><td>Its own free licence (see below).</td></tr>
-      <tr><td>ArpePADS</td><td>© 2026 Patrick JAILLET - MetaGLSL</td><td>Its own free licence (see below).</td></tr>
-      <tr><td>ArpeWobble</td><td>© 2026 Patrick JAILLET - MetaGLSL</td><td>Proprietary freeware licence (see below).</td></tr>
-      <tr><td>ArpeFM</td><td>© 2026 Patrick JAILLET - MetaGLSL</td><td>Proprietary freeware licence (see below).</td></tr>
-      <tr><td>ArpeModular</td><td>© 2026 Patrick JAILLET - MetaGLSL</td><td>Proprietary freeware licence (see below).</td></tr>
-      <tr><td>ArpeTrance</td><td>© 2026 Patrick JAILLET - MetaGLSL</td><td>Proprietary freeware licence (see below).</td></tr>
-      <tr><td>ArpeRumble</td><td>© 2026 Patrick JAILLET - MetaGLSL</td><td>Proprietary freeware licence (see below).</td></tr>
-      <tr><td>ArpeAcid</td><td>© 2026 Patrick JAILLET - MetaGLSL</td><td>Proprietary freeware licence (see below).</td></tr>
-      <tr><td>ArpeWave</td><td>© 2026 Patrick JAILLET - MetaGLSL</td><td>Proprietary freeware licence (see below).</td></tr>
-      <tr><td>PsyRevolution</td><td>© 2026 Patrick JAILLET - MetaGLSL</td><td>Proprietary freeware licence (see below).</td></tr>
-      <tr><td>HybridSynth</td><td>© 2026 Patrick JAILLET - MetaGLSL</td><td>Proprietary freeware licence (see below).</td></tr>
-      <tr><td>ArpeRiser</td><td>© 2026 Patrick JAILLET - MetaGLSL</td><td>Proprietary freeware licence (see below).</td></tr>
-      <tr><td>ArpeStudio</td><td>© 2026 Patrick JAILLET - MetaGLSL</td><td>Proprietary freeware licence (see below).</td></tr>
-      <tr><td>NumisEuro</td><td>© 2026 Patrick JAILLET - MetaGLSL</td><td>Proprietary freeware licence: free for personal, non-commercial use; no redistribution of the installer; no reverse engineering (see below).</td></tr>
-      <tr><td>Sophia for Windows 11</td><td>© 2026 Patrick JAILLET - MetaGLSL</td><td>MIT licence.</td></tr>
-      <tr><td>MarkDown Editor</td><td>© 2026 Patrick JAILLET - MetaGLSL</td><td>GNU General Public License, version 3.</td></tr>
-      <tr><td>NothingEarPC</td><td>© 2026 Patrick JAILLET - MetaGLSL</td><td>Proprietary freeware licence (see below).</td></tr>
-      <tr><td>GLadius</td><td>© 2026 Patrick JAILLET - MetaGLSL</td><td>Proprietary freeware licence (see below).</td></tr>
-      <tr><td>Sliders GL</td><td>© 2026 Patrick JAILLET - MetaGLSL</td><td>MIT licence.</td></tr>
-      <tr><td>Le Petit Editeur GLSL</td><td>© 2026 Patrick JAILLET - MetaGLSL</td><td>Proprietary freeware licence (see below).</td></tr>
-      <tr><td>Videotoy</td><td>© 2026 Patrick JAILLET - MetaGLSL</td><td>MIT licence.</td></tr>
-      <tr><td>Video Converter for Shaders</td><td>© 2026 Patrick JAILLET - MetaGLSL</td><td>Proprietary freeware licence (see below).</td></tr>
-      <tr><td>Abuse</td><td>© 2026 Patrick JAILLET - MetaGLSL</td><td>Several free licences, see below.</td></tr>
+    <p>© 2026 Patrick JAILLET - MetaGLSL. All rights reserved. The names “Arpe”, “MetaGLSL” and the plugin names, logos, artwork and texts of this site are the property of their author.</p></section>
+<section id="licences"><h2>Licences of the software</h2>
+    <p>Every program is free and is © 2026 Patrick JAILLET - MetaGLSL. The full licence text is installed with each program, in the <code>LICENSE</code> and <code>NOTICE</code> files of its installation folder.</p>
+    <div class="scroll" tabindex="0" role="region" aria-label="Table"><table class="table"><thead><tr><th>Software</th><th>Licence</th></tr></thead><tbody>
+      <tr><th scope="row">ArpeVST</th><td>Its own free licence (see below).</td></tr>
+      <tr><th scope="row">ArpeSynth</th><td>Its own free licence (see below).</td></tr>
+      <tr><th scope="row">ArpeProthet</th><td>Its own free licence (see below).</td></tr>
+      <tr><th scope="row">ArpeSID</th><td>GNU General Public License, version 3 or later, with additional terms that keep the author’s attribution and forbid presenting a modified version as official.</td></tr>
+      <tr><th scope="row">ArpeTechDrums</th><td>Its own free licence (see below).</td></tr>
+      <tr><th scope="row">ArpeSeqLFO</th><td>Its own free licence (see below).</td></tr>
+      <tr><th scope="row">ArpeDubstep</th><td>Its own free licence (see below).</td></tr>
+      <tr><th scope="row">ArpeMaster</th><td>Its own free licence (see below).</td></tr>
+      <tr><th scope="row">ArpePADS</th><td>Its own free licence (see below).</td></tr>
+      <tr><th scope="row">ArpeWobble</th><td>Proprietary freeware licence (see below).</td></tr>
+      <tr><th scope="row">ArpeFM</th><td>Proprietary freeware licence (see below).</td></tr>
+      <tr><th scope="row">ArpeModular</th><td>Proprietary freeware licence (see below).</td></tr>
+      <tr><th scope="row">ArpeTrance</th><td>Proprietary freeware licence (see below).</td></tr>
+      <tr><th scope="row">ArpeRumble</th><td>Proprietary freeware licence (see below).</td></tr>
+      <tr><th scope="row">ArpeAcid</th><td>Proprietary freeware licence (see below).</td></tr>
+      <tr><th scope="row">ArpeWave</th><td>Proprietary freeware licence (see below).</td></tr>
+      <tr><th scope="row">PsyRevolution</th><td>Proprietary freeware licence (see below).</td></tr>
+      <tr><th scope="row">HybridSynth</th><td>Proprietary freeware licence (see below).</td></tr>
+      <tr><th scope="row">ArpeRiser</th><td>Proprietary freeware licence (see below).</td></tr>
+      <tr><th scope="row">ArpeStudio</th><td>Proprietary freeware licence (see below).</td></tr>
+      <tr><th scope="row">NumisEuro</th><td>Proprietary freeware licence: free for personal, non-commercial use; no redistribution of the installer; no reverse engineering (see below).</td></tr>
+      <tr><th scope="row">Sophia for Windows 11</th><td>MIT licence.</td></tr>
+      <tr><th scope="row">MarkDown Editor</th><td>GNU General Public License, version 3.</td></tr>
+      <tr><th scope="row">NothingEarPC</th><td>Proprietary freeware licence (see below).</td></tr>
+      <tr><th scope="row">GLadius</th><td>Proprietary freeware licence (see below).</td></tr>
+      <tr><th scope="row">Sliders GL</th><td>MIT licence.</td></tr>
+      <tr><th scope="row">Le Petit Editeur GLSL</th><td>Proprietary freeware licence (see below).</td></tr>
+      <tr><th scope="row">Videotoy</th><td>MIT licence.</td></tr>
+      <tr><th scope="row">Video Converter for Shaders</th><td>Proprietary freeware licence (see below).</td></tr>
+      <tr><th scope="row">Abuse</th><td>Several free licences, see below.</td></tr>
       
-    </table>
-    <h3 style="margin-top:32px">ArpeSID — GNU General Public License</h3>
+    </tbody></table></div>
+    <h3>ArpeSID — GNU General Public License</h3>
     <p>ArpeSID is free software released under the GNU General Public License, version 3 or later. You may use, share and modify it under the terms of that licence, whose full text is installed with the plugin. The complete corresponding materials for each released version are provided on request: write to <a href="mailto:metaglsl@proton.me">metaglsl@proton.me</a>.</p>
 
-    <h3 style="margin-top:32px">NumisEuro — personal use licence</h3>
+    <h3>NumisEuro — personal use licence</h3>
     <p>NumisEuro is proprietary freeware. You may install and use it free of charge on your own computers for personal, non-commercial purposes. You may not redistribute, sell, rent or publish the program or its installer, reverse-engineer it, modify it, or remove its copyright notices. It runs fully offline and collects no data. It is provided “as is”, without warranty; remember to back up your collection. The full licence text is included with the program.</p>
 
-    <h3 style="margin-top:32px">MarkDown Editor — GNU General Public License</h3>
+    <h3>MarkDown Editor — GNU General Public License</h3>
     <p>MarkDown Editor is free software released under the GNU General Public License, version 3. You may use, share and modify it under the terms of that licence, whose full text is included with the program. The complete corresponding materials for each released version are provided on request: write to <a href="mailto:metaglsl@proton.me">metaglsl@proton.me</a>.</p>
 
-    <h3 style="margin-top:32px">Sophia for Windows 11, Sliders GL and Videotoy — MIT licence</h3>
+    <h3>Sophia for Windows 11, Sliders GL and Videotoy — MIT licence</h3>
     <p>These programs are released under the MIT licence: you may use, copy, modify and share them, provided the copyright and licence notice is kept. They are provided “as is”, without warranty of any kind. Sophia for Windows 11 reimplements tweaks from Sophia Script for Windows by Dmitry Nefedov, also released under the MIT licence.</p>
 
-    <h3 style="margin-top:32px">NothingEarPC, Le Petit Editeur GLSL and Video Converter for Shaders — proprietary freeware</h3>
+    <h3>NothingEarPC, Le Petit Editeur GLSL and Video Converter for Shaders — proprietary freeware</h3>
     <p>These programs are free to use. NothingEarPC may be used free of charge for personal and internal purposes; it may not be redistributed or modified. Le Petit Editeur GLSL is free for personal or professional use; its unmodified installer may be shared with credit to the author; it may not be reverse engineered or resold. Video Converter for Shaders is free to use; its LGPL libraries can be replaced using the relink kit offered on its page. All three are provided “as is”, without warranty. The full licence text is included with each program.</p>
 
-    <h3 style="margin-top:32px">GLadius — proprietary freeware</h3>
+    <h3>GLadius — proprietary freeware</h3>
     <p>GLadius is free for personal or professional use, and the shaders, projects, images and videos you create with it are yours. Without written permission you may not copy, redistribute, sell, modify or reverse engineer it, except where the law or a third-party licence gives you that right. FFmpeg is a separate program, under the LGPL version 3, that you may replace, modify and study. GLadius is provided “as is”, without warranty. The full licence text is included with the program.</p>
 
-    <h3 style="margin-top:32px">Abuse — free licences</h3>
+    <h3>Abuse — free licences</h3>
     <p>The game data of the Windows port is in the public domain, the game logic in the <code>lol</code> folder is released under the WTFPL, and the SDL2 port layer under the GNU General Public License, version 2 or later. The music and sound effects are © Bobby Prince and are distributed with his permission. Abuse was originally created by Crack dot Com in 1995.</p>
 
-    <h3 style="margin-top:32px">ArpeStudio — proprietary freeware licence</h3>
+    <h3>ArpeStudio — proprietary freeware licence</h3>
     <p>ArpeStudio may be installed and used free of charge, and its unmodified official installer may be shared free of charge with the licence. You may not sell, rent, charge for, include it in a paid product or bundle, modify, decompile, disassemble or reverse engineer the software, except where applicable law expressly permits it. Third-party components remain under their own licences. The software is provided “as is”, without warranty.</p>
 
-    <h3 style="margin-top:32px">In short — the free licence</h3>
+    <h3>In short — the free licence</h3>
     <p>The licence of ArpeVST, ArpeSynth, ArpeProthet, ArpeTechDrums, ArpeSeqLFO, ArpeMaster, ArpeDubstep and ArpePADS says, in plain words:</p>
     <ul>
       <li><b>You may use them free of charge</b>, including to produce music for any purpose. The music and MIDI data you create are yours.</li>
@@ -125,22 +107,16 @@
       <li><b>You may not sell, rent or charge</b> for them, include them in a paid product or bundle, or relicense them without written permission.</li>
       <li>They are provided <b>“as is”, without warranty</b> of any kind.</li>
     </ul>
-    <h3 style="margin-top:32px">ArpeWobble, ArpeFM, ArpeTrance, ArpeModular, ArpeRumble, ArpeAcid and ArpeWave — proprietary freeware licence</h3>
+    <h3>ArpeWobble, ArpeFM, ArpeTrance, ArpeModular, ArpeRumble, ArpeAcid and ArpeWave — proprietary freeware licence</h3>
     <p>ArpeWobble, ArpeFM, ArpeTrance, ArpeModular, ArpeRumble, ArpeAcid and ArpeWave are free to use, including to produce music for any purpose, and the music you create is yours. You may share the unmodified official installer free of charge, together with its licence. You may not sell it, include it in a paid product, modify it or reverse engineer it, except where the law expressly allows it. They are provided “as is”, without warranty.</p>
-    <h3 style="margin-top:32px">PsyRevolution — proprietary freeware licence</h3>
+    <h3>PsyRevolution — proprietary freeware licence</h3>
     <p>PsyRevolution is free to use, including to produce music for any purpose, and the music and MIDI data you create with it are yours. You may share the unmodified official installer free of charge, together with its licence. Without written permission, you may not sell, rent or charge for it, include it in a paid product or bundle, modify it, or decompile, disassemble or reverse engineer it, except where the law expressly allows it. The copyright notice, the licence and the third-party notices must be kept in every copy. Third-party components remain under their own licences. It is provided “as is”, without warranty.</p>
-    <h3 style="margin-top:32px">HybridSynth — proprietary freeware licence</h3>
+    <h3>HybridSynth — proprietary freeware licence</h3>
     <p>HybridSynth is built with JUCE. It is free to use, including to produce music for any purpose, and the music and MIDI data you create with it are yours. You may share the unmodified official installer free of charge, together with its licence. Without written permission, you may not sell, rent or charge for it, include it in a paid product or bundle, modify it, or decompile, disassemble or reverse engineer it, except where the law expressly allows it. The copyright notice, the licence and the third-party notices must be kept in every copy. Third-party components remain under their own licences. It is provided “as is”, without warranty.</p>
-    <p style="color:var(--muted);font-size:.95rem">This summary is for convenience. Only the licence text installed with each plugin is binding.</p>
-  </div>
-</section>
-
-<section class="section scroll-mt" id="third">
-  <div class="wrap prose">
-    <h2>Third-party components</h2>
+    <p class="fine">This summary is for convenience. Only the licence text installed with each plugin is binding.</p></section>
+<section id="third"><h2>Third-party components</h2>
     <p>The plugins are built with the following components, which remain under their own licences.</p>
-    <table class="tbl">
-      <tr><th>Component</th><th>Used in</th><th>Licence</th></tr>
+    <div class="scroll" tabindex="0" role="region" aria-label="Table"><table class="table"><thead><tr><th>Component</th><th>Used in</th><th>Licence</th></tr></thead><tbody>
       <tr><td>JUCE</td><td>All plugins except ArpeStudio, ArpePADS, ArpeWobble, ArpeFM, ArpeTrance, ArpeModular, ArpeRumble, ArpeAcid and ArpeWave</td><td>JUCE 9 licence (Starter tier) — ArpeSID uses the GNU Affero General Public License v3 option</td></tr>
       <tr><td>VST3 SDK, © Steinberg Media Technologies GmbH</td><td>All plugins</td><td>MIT License</td></tr>
       <tr><td>reSIDfp (libresidfp) — Dag Lem, Antti S. Lankila, Ken Händel, Leandro Nini</td><td>ArpeSID</td><td>GNU General Public License v2 or later</td></tr>
@@ -160,47 +136,38 @@
       <tr><td>ANGLE</td><td>Video Converter for Shaders</td><td>BSD 3-clause licence</td></tr>
       <tr><td>Sophia Script for Windows — Dmitry Nefedov</td><td>Sophia for Windows 11</td><td>MIT licence</td></tr>
       <tr><td>SDL2</td><td>Abuse</td><td>zlib licence</td></tr>
-    </table>
-    <p style="margin-top:20px">ArpeProthet includes factory sound data (programs and waves) that remains the property of its respective rights holders. It is provided for use with the plugin only, is not covered by the plugin’s licence, and may not be extracted, redistributed or reused on its own.</p>
-  </div>
-</section>
-
-<section class="section alt scroll-mt" id="trademarks">
-  <div class="wrap prose">
-    <h2>Trademarks</h2>
+    </tbody></table></div>
+    <p>ArpeProthet includes factory sound data (programs and waves) that remains the property of its respective rights holders. It is provided for use with the plugin only, is not covered by the plugin’s licence, and may not be extracted, redistributed or reused on its own.</p></section>
+<section id="trademarks"><h2>Trademarks</h2>
     <p>VST is a registered trademark of Steinberg Media Technologies GmbH. ASIO is a trademark of Steinberg Media Technologies GmbH, registered in Europe and other countries. Windows is a trademark of the Microsoft group of companies.</p>
     <p>NothingEarPC is an independent, unofficial project. It is not affiliated with, endorsed or sponsored by Nothing. “Nothing” and “Nothing Ear (2)” are trademarks of Nothing Technology Limited.</p>
     <p>Abuse was created by Crack dot Com. Shadertoy and Windows are trademarks of their respective owners; Shadertoy is mentioned only to say which shaders the programs can run.</p>
     <p>ArpeProthet is an independent work. It is not affiliated with Sequential, Dave Smith Instruments or Yamaha; “Prophet” is a trademark of its owner.</p>
     <p>All other product names, including the names of the sound chips and computers that inspired some of the plugins, belong to their respective owners. They are mentioned only to describe what a plugin does, and do not imply any endorsement or affiliation.</p>
-    <p>Photographs on this site are released into the public domain (CC0) by their authors and were obtained through Wikimedia Commons. Brand names visible on the equipment they show belong to their owners.</p>
-    <p>Photographs used for the software categories: computer code by Markus Spiske (CC0); a Sega Mega Drive console and controller by Evan-Amos (public domain); an arcade cabinet by GuiltyGearFan37 (CC0); an animation studio camera stand by Janericloebe (public domain); hand tools by VIVIANE6276 (CC0, from Pixabay). All were obtained through Wikimedia Commons.</p>
-  </div>
-</section>
-
-<section class="section scroll-mt" id="privacy">
-  <div class="wrap prose">
-    <h2>Privacy</h2>
+    <p>The photograph on the About page is released into the public domain (CC0) by its author and was obtained through Wikimedia Commons. Brand names visible on the equipment belong to their owners.</p>
+  </section>
+<section id="privacy"><h2>Privacy</h2>
     <p>This website does not use cookies, analytics or advertising trackers, and it does not ask you for any personal data. The programs themselves do not require an account. Most work fully offline; the shader tools only go online to load a shader from shadertoy.com when you ask them to.</p>
     <p>Installers are delivered by a third-party file host, which may record technical information such as your IP address when you download, under its own privacy policy.</p>
     <p>If you write to <a href="mailto:metaglsl@proton.me">metaglsl@proton.me</a>, your message and address are used only to answer you.</p>
-    <h2 style="margin-top:2em">No warranty</h2>
-    <p>The plugins and this website are provided as they are. To the maximum extent permitted by law, the author is not liable for any claim or damage arising from their use. Keep backups of your projects, and check your levels before you play anything loudly.</p>
-  </div>
-</section>
-
+    <h2>No warranty</h2>
+    <p>The plugins and this website are provided as they are. To the maximum extent permitted by law, the author is not liable for any claim or damage arising from their use. Keep backups of your projects, and check your levels before you play anything loudly.</p></section>
+</div>
+</div></div>
 </main>
+
 <footer class="site-footer">
   <div class="wrap">
-    <div class="footer-grid">
-      <div class="footer-brand"><img src="assets/img/logo.svg" alt="Arpe by MetaGLSL" width="170" height="48"><p>Free software for Windows.</p></div>
-      <div><p class="fh">Plugins</p><ul><li><a href="audio-plugins/arpevst-pro.html">ArpeVST</a></li><li><a href="audio-plugins/arpesynth-pro.html">ArpeSynth</a></li><li><a href="audio-plugins/arpeprothet-pro.html">ArpeProthet</a></li><li><a href="audio-plugins/arpesid-pro.html">ArpeSID</a></li><li><a href="audio-plugins/arpetechdrums-pro.html">ArpeTechDrums</a></li><li><a href="audio-plugins/arpeseqlfo-pro.html">ArpeSeqLFO</a></li><li><a href="audio-plugins/arpedubstep-pro.html">ArpeDubstep</a></li><li><a href="audio-plugins/arpemaster-pro.html">ArpeMaster</a></li><li><a href="audio-plugins/arpepads-pro.html">ArpePADS</a></li><li><a href="audio-plugins/arpewobble.html">ArpeWobble</a></li><li><a href="audio-plugins/arpefm.html">ArpeFM</a></li><li><a href="audio-plugins/arpemodular.html">ArpeModular</a></li><li><a href="audio-plugins/arpetrance.html">ArpeTrance</a></li><li><a href="audio-plugins/arperumble.html">ArpeRumble</a></li><li><a href="audio-plugins/arpeacid.html">ArpeAcid</a></li><li><a href="audio-plugins/arpewave.html">ArpeWave</a></li><li><a href="audio-plugins/psyrevolution.html">PsyRevolution</a></li><li><a href="audio-plugins/hybridsynth.html">HybridSynth</a></li><li><a href="audio-plugins/arperiser.html">ArpeRiser</a></li><li><a href="audio-plugins/arpestudio.html">ArpeStudio</a></li></ul></div>
-      <div><p class="fh">Help</p><ul><li><a href="latest.html">Latest</a></li><li><a href="downloads.html">Downloads</a></li><li><a href="install.html">Install guide</a></li><li><a href="contact.html">Contact</a></li></ul></div>
-      <div><p class="fh">Arpe</p><ul><li><a href="about.html">About</a></li><li><a href="legal.html">Legal</a></li><li><a href="shader-tools/index.html">Shader &amp; Graphics Tools</a></li><li><a href="games/index.html">Games</a></li><li><a href="windows-utilities/index.html">Windows Utilities</a></li><li><a href="mailto:metaglsl@proton.me">metaglsl@proton.me</a></li></ul></div>
+    <div class="foot">
+      <div class="foot-audio"><h2><a href="audio-plugins/index.html">Audio plugins</a></h2><ul><li><a href="audio-plugins/arpevst-pro.html">ArpeVST</a></li><li><a href="audio-plugins/arpesynth-pro.html">ArpeSynth</a></li><li><a href="audio-plugins/arpeprothet-pro.html">ArpeProthet</a></li><li><a href="audio-plugins/arpesid-pro.html">ArpeSID</a></li><li><a href="audio-plugins/arpetechdrums-pro.html">ArpeTechDrums</a></li><li><a href="audio-plugins/arpeseqlfo-pro.html">ArpeSeqLFO</a></li><li><a href="audio-plugins/arpedubstep-pro.html">ArpeDubstep</a></li><li><a href="audio-plugins/arpemaster-pro.html">ArpeMaster</a></li><li><a href="audio-plugins/arpepads-pro.html">ArpePADS</a></li><li><a href="audio-plugins/arpewobble.html">ArpeWobble</a></li><li><a href="audio-plugins/arpefm.html">ArpeFM</a></li><li><a href="audio-plugins/arpemodular.html">ArpeModular</a></li><li><a href="audio-plugins/arpetrance.html">ArpeTrance</a></li><li><a href="audio-plugins/arperumble.html">ArpeRumble</a></li><li><a href="audio-plugins/arpeacid.html">ArpeAcid</a></li><li><a href="audio-plugins/arpewave.html">ArpeWave</a></li><li><a href="audio-plugins/psyrevolution.html">PsyRevolution</a></li><li><a href="audio-plugins/hybridsynth.html">HybridSynth</a></li><li><a href="audio-plugins/arperiser.html">ArpeRiser</a></li><li><a href="audio-plugins/arpestudio.html">ArpeStudio</a></li></ul></div>
+      <div><h2><a href="shader-tools/index.html">Shader tools</a></h2><ul><li><a href="shader-tools/gladius.html">GLadius</a></li><li><a href="shader-tools/sliders-gl.html">Sliders GL</a></li><li><a href="shader-tools/petit-editeur-glsl.html">Le Petit Editeur GLSL</a></li><li><a href="shader-tools/videotoy.html">Videotoy</a></li><li><a href="shader-tools/video-converter.html">Video Converter for Shaders</a></li></ul></div>
+      <div><h2><a href="windows-utilities/index.html">Windows utilities</a></h2><ul><li><a href="windows-utilities/numiseuro.html">NumisEuro</a></li><li><a href="windows-utilities/sophia-win11.html">Sophia for Windows 11</a></li><li><a href="windows-utilities/markdown-editor.html">MarkDown Editor</a></li><li><a href="windows-utilities/nothingearpc.html">NothingEarPC</a></li></ul><h2><a href="games/index.html">Games</a></h2><ul><li><a href="games/abuse.html">Abuse</a></li></ul></div>
+      <div><h2>Arpe</h2><ul><li><a href="downloads.html">Downloads</a></li><li><a href="latest.html">Latest</a></li><li><a href="install.html">Install guide</a></li><li><a href="about.html">About</a></li><li><a href="contact.html">Contact</a></li><li><a href="legal.html">Legal</a></li></ul></div>
     </div>
-    <div class="footer-bottom"><span>© 2026 Patrick JAILLET - MetaGLSL. All rights reserved.</span><span>VST is a trademark of Steinberg Media Technologies GmbH.</span></div>
+    <div class="foot-end"><span>© 2026 Patrick JAILLET - MetaGLSL. All rights reserved.</span><a href="mailto:metaglsl@proton.me">metaglsl@proton.me</a><span>VST is a trademark of Steinberg Media Technologies GmbH.</span></div>
   </div>
 </footer>
+
 <script src="assets/js/main.js" defer></script>
 </body>
 </html>

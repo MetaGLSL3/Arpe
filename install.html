@@ -8,162 +8,108 @@
 <meta property="og:title" content="Install guide — Arpe by MetaGLSL">
 <meta property="og:description" content="How to install the free software on Windows, what to do about the Windows security prompt, and how to make audio plugins appear in your DAW.">
 <meta property="og:type" content="website">
-<meta property="og:image" content="https://metaglsl3.github.io/Arpe/assets/img/plugins/arpevst-pro/poster.jpg">
-<meta name="theme-color" content="#6C4CFF">
+<meta property="og:image" content="https://metaglsl3.github.io/Arpe/assets/img/og-portal.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#17120E">
 <script>document.documentElement.className+=" js"</script>
 <link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
 <link rel="preload" href="assets/fonts/inter-var.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="assets/fonts/poppins-700.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="assets/css/style.css">
-<link rel="stylesheet" href="assets/css/product.css">
-<link rel="stylesheet" href="assets/css/home.css">
-<link rel="stylesheet" href="assets/css/pages.css">
-
+<link rel="stylesheet" href="assets/css/site.css">
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
 <header class="site-header">
   <div class="wrap nav">
-    <a class="brand" href="index.html" aria-label="Arpe by MetaGLSL — home"><img src="assets/img/logo.svg" alt="Arpe by MetaGLSL" width="160" height="44"></a>
-    <button class="burger" aria-label="Menu" aria-expanded="false"><span></span></button>
-    <ul class="nav-links">
-      <li><a href="audio-plugins/index.html">Plugins</a></li>
-      <li><a href="latest.html">Latest</a></li>
-      <li><a href="install.html" aria-current="page">Install</a></li>
-      <li><a href="about.html">About</a></li>
-      <li><a href="contact.html">Contact</a></li>
-      <li><a class="btn btn-primary btn-sm" href="downloads.html">Download</a></li>
-    </ul>
+    <a class="brand" href="index.html" aria-label="Arpe by MetaGLSL, home"><svg class="mark" viewBox="0 0 46 52" width="35" height="40" aria-hidden="true"><g fill="none" stroke-linecap="round" stroke-width="3.4" transform="translate(0 -2)"><path d="M2 8C14 8 24 28 36 28" stroke="#FF5C8A"/><path d="M2 20C14 20 24 8 36 8" stroke="#8F77FF"/><path d="M2 32C14 32 24 48 36 48" stroke="#2ED3C6"/><path d="M2 44C14 44 24 32 36 32" stroke="#FFB020"/><circle cx="40" cy="28" r="3.2" stroke="#FF5C8A"/><circle cx="40" cy="8" r="3.2" stroke="#8F77FF"/><circle cx="40" cy="48" r="3.2" stroke="#2ED3C6"/><circle cx="40" cy="32" r="3.2" stroke="#FFB020"/></g></svg><span><b>Arpe</b><small>by MetaGLSL</small></span></a>
+    <button class="burger" type="button" aria-label="Menu" aria-expanded="false" aria-controls="menu"><span></span></button>
+    <nav id="menu" class="menu" aria-label="Main"><ul>
+      <li><a href="audio-plugins/index.html">Audio plugins</a></li><li><a href="shader-tools/index.html">Shader tools</a></li><li><a href="windows-utilities/index.html">Utilities</a></li><li><a href="games/index.html">Games</a></li>
+      <li><a href="latest.html">Latest</a></li><li><a href="install.html" aria-current="page">Install</a></li>
+      <li><a class="btn btn-primary btn-sm" href="downloads.html">Downloads</a></li>
+    </ul></nav>
   </div>
 </header>
+
 <main id="main">
+<section class="top"><div class="wrap"><nav class="crumbs" aria-label="Breadcrumb"><ol><li><a href="index.html">Home</a></li><li><span aria-current="page">Install guide</span></li></ol></nav><h1>Up and running in a minute</h1><p class="lead">Download, run the installer and, for audio plugins, rescan in your DAW. Here is everything, including the Windows security prompt.</p><nav class="toc" aria-label="On this page"><a href="#steps">Four steps</a><a href="#smartscreen">Windows security prompt</a><a href="#daw">Your DAW</a><a href="#where">Where things go</a><a href="#help">Troubleshooting</a></nav></div></section>
 
-<section class="page-head">
-  <div class="wrap">
-    <span class="eyebrow">Install guide</span>
-    <h1 style="font-size:clamp(2.4rem,5.5vw,4.2rem)">Up and running in a minute.</h1>
-    <p class="lead">Download, run the installer — and, for audio plugins, rescan in your DAW. Here is everything, including what to do about the Windows security prompt.</p>
-    <div class="toc"><a href="#steps">Quick start</a><a href="#smartscreen">Windows security prompt</a><a href="#daw">Your DAW</a><a href="#where">Where things go</a><a href="#help">Troubleshooting</a></div>
+<section class="section" id="steps"><div class="wrap">
+  <div class="sh"><h2>Four steps</h2></div>
+  <ol class="steps">
+    <li><b>Download</b>Pick a program on the <a href="downloads.html">downloads page</a> and save the installer.</li>
+    <li><b>Run it</b>Close your DAW, then double-click the installer. If Windows shows a security prompt, <a href="#smartscreen">follow these two clicks</a>.</li>
+    <li><b>Rescan</b>For audio plugins only: rescan in your DAW if the new one is not listed yet. <a href="#daw">Where to rescan</a></li>
+    <li><b>Play</b>Open the program from the Start menu, or add the plugin to a track: instruments on an instrument track, effects as an insert.</li>
+  </ol>
+</div></section>
+
+<section class="section sand" id="smartscreen"><div class="wrap">
+  <div class="sh"><h2>“Windows protected your PC”</h2><p>Windows shows this screen for any new program without a paid publisher certificate. The Arpe installers are not signed, so you will see it the first time you run one. Two clicks and you are through.</p></div>
+  <div class="mocks">
+    <figure><div class="win" role="img" aria-label="Illustration of the Windows security prompt with the More info link highlighted">
+      <p class="h4">Windows protected your PC</p><p>Windows prevented an unrecognised app from starting. Running this app might put your PC at risk.</p><p><span class="lnk pick">More info</span></p><div class="btns"><span class="b">Don’t run</span></div></div>
+      <figcaption>First, click <b>More info</b>.</figcaption></figure>
+    <figure><div class="win" role="img" aria-label="Illustration of the Windows security prompt with the Run anyway button highlighted">
+      <p class="h4">Windows protected your PC</p><p>App: ArpeVSTPro-2.2.0-Setup.exe<br>Publisher: Unknown publisher</p><div class="btns"><span class="b main pick">Run anyway</span><span class="b">Don’t run</span></div></div>
+      <figcaption>Then click <b>Run anyway</b> and accept the administrator prompt.</figcaption></figure>
   </div>
-</section>
+  <p class="fine">Illustrations. The wording on your PC may differ with your version of Windows and its language.</p>
+  <dl class="facts" style="margin-top:var(--s4)">
+    <div><dt>To be sure</dt><dd>Compare the SHA-256 checksum of your file with the one on the <a href="downloads.html#verify">downloads page</a>. If they match, the file is the one published here.</dd></div>
+    <div><dt>Administrator</dt><dd>The installer asks for permission because it puts the VST3 plugin in the shared VST3 folder and the program in Program Files. That is a standard Windows prompt.</dd></div>
+  </dl>
+</div></section>
 
-<section class="section scroll-mt" id="steps" style="padding-top:16px">
-  <div class="wrap">
-    <div class="center"><span class="eyebrow">Quick start</span><h2>Four steps.</h2></div>
-    <div class="steps">
-      <div class="step reveal"><h3>Download</h3><p>Pick a program on the <a href="downloads.html">downloads page</a> and save the installer.</p></div>
-      <div class="step reveal"><h3>Run it</h3><p>Close your DAW, then double-click the installer. If Windows shows a security prompt, <a href="#smartscreen">follow these two clicks</a>.</p></div>
-      <div class="step reveal"><h3>Rescan</h3><p>Audio plugins only: open your DAW and rescan plugins if the new one is not listed yet. <a href="#daw">Where to rescan</a>.</p></div>
-      <div class="step reveal"><h3>Play</h3><p>Open the program from the Start menu. For an audio plugin, add it to a track — instruments on an instrument track, effects as an insert — and make some noise.</p></div>
-    </div>
-  </div>
-</section>
+<section class="section" id="daw"><div class="wrap plain">
+  <div><h2>Make a plugin appear in your DAW</h2>
+    <p>The plugins are installed in <code>C:\Program Files\Common Files\VST3</code>, a folder every VST3 host scans by default. If one is not listed straight away, rescan.</p>
+    <ul class="rows" style="margin-top:var(--s3)"><li>Create an instrument track and choose the plugin by <b>MetaGLSL</b>.</li><li><b>ArpeSeqLFO</b> and <b>ArpeMaster</b> are effects: add them as an insert on an audio track or on the master.</li><li>Tempo-synced features follow the project tempo, and every control can be automated.</li><li><b>ArpeVST</b> also sends MIDI. Route its output to other tracks, or drag the result into your arrangement.</li></ul></div>
+  <div class="scroll" tabindex="0" role="region" aria-label="Where to rescan in each host"><table class="table"><thead><tr><th scope="col">Host</th><th scope="col">Where to rescan</th></tr></thead><tbody>
+    <tr><th scope="row">Ableton Live</th><td>Options → Preferences → Plug-Ins → enable VST3 System Folders → Rescan</td></tr>
+    <tr><th scope="row">FL Studio</th><td>Options → Manage plugins → Find installed plugins</td></tr>
+    <tr><th scope="row">Cubase, Nuendo</th><td>Studio → VST Plug-in Manager → Rescan</td></tr>
+    <tr><th scope="row">Reaper</th><td>Options → Preferences → Plug-ins → VST → Re-scan</td></tr>
+    <tr><th scope="row">Studio One</th><td>Options → Locations → VST Plug-ins → Reset blocklist and rescan</td></tr>
+    <tr><th scope="row">Bitwig Studio</th><td>Dashboard → Settings → Locations</td></tr></tbody></table></div>
+</div></section>
 
-<section class="section alt scroll-mt" id="smartscreen">
-  <div class="wrap">
-    <div class="center">
-      <span class="eyebrow">Windows security prompt</span>
-      <h2>“Windows protected your PC”? It is normal.</h2>
-      <p class="lead">Windows shows this screen for any new program that is not digitally signed with a paid publisher certificate. The Arpe installers are not signed, so you will see it the first time you run one. You can continue safely in two clicks.</p>
-    </div>
-    <div class="mocks">
-      <figure class="mock-wrap reveal">
-        <span class="tag-step">STEP 1</span>
-        <div class="win" role="img" aria-label="Illustration of the Windows security prompt with the More info link highlighted">
-          <p class="h4">Windows protected your PC</p>
-          <p>Windows prevented an unrecognised app from starting. Running this app might put your PC at risk.</p>
-          <p><span class="lnk pick">More info</span></p>
-          <div class="btns"><span class="b">Don’t run</span></div>
-        </div>
-        <figcaption>Click <b>More info</b>.</figcaption>
-      </figure>
-      <figure class="mock-wrap reveal">
-        <span class="tag-step">STEP 2</span>
-        <div class="win" role="img" aria-label="Illustration of the Windows security prompt with the Run anyway button highlighted">
-          <p class="h4">Windows protected your PC</p>
-          <p class="app">App: <span>ArpeVSTPro-2.2.0-Setup.exe</span><br>Publisher: <span>Unknown publisher</span></p>
-          <p>Windows prevented an unrecognised app from starting. Running this app might put your PC at risk.</p>
-          <div class="btns"><span class="b main pick">Run anyway</span><span class="b">Don’t run</span></div>
-        </div>
-        <figcaption>Click <b>Run anyway</b>, then accept the administrator prompt.</figcaption>
-      </figure>
-    </div>
-    <p class="center" style="color:var(--muted);font-size:.9rem;margin-top:14px">Illustrations — the wording on your PC may differ slightly depending on your version of Windows and its language.</p>
-    <div class="prose" style="margin-top:40px">
-      <div class="callout" style="--accent:#1FD18B;--accent-ink:#14121F"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l8 3v6c0 5-3.5 8-8 9-4.5-1-8-4-8-9V6z"/><path d="M9 12l2 2 4-4"/></svg><div><p><b>Want to be extra careful?</b> Check that your file is the one published here: compare its SHA-256 checksum with the one on the <a href="downloads.html#verify">downloads page</a>. If they match, the file is intact and unmodified.</p></div></div>
-      <p style="margin-top:20px">The installer also asks for <b>administrator permission</b>, because it installs the VST3 plugin in the shared VST3 folder and the standalone application in Program Files. That is a standard Windows prompt and also expected.</p>
-    </div>
-  </div>
-</section>
+<section class="section tight" id="where"><div class="wrap">
+  <div class="sh"><h2>Where things go</h2></div>
+  <dl class="facts one">
+    <div><dt>VST3 plugin</dt><dd><code>C:\Program Files\Common Files\VST3</code></dd></div>
+    <div><dt>Standalone</dt><dd><code>C:\Program Files\MetaGLSL\&lt;plugin name&gt;</code></dd></div>
+    <div><dt>Your presets</dt><dd>Your <code>Documents</code> folder, in a folder named after the plugin. They are kept if you uninstall.</dd></div>
+    <div><dt>To uninstall</dt><dd>Open Settings → Apps → Installed apps, choose the plugin and click Uninstall.</dd></div>
+  </dl>
+</div></section>
 
-<section class="section scroll-mt" id="daw">
-  <div class="wrap prose">
-    <span class="eyebrow">Your DAW</span>
-    <h2>Audio plugins: make them appear in your DAW.</h2>
-    <p>The VST3 plugins are installed in <code>C:\Program Files\Common Files\VST3</code>, a folder every VST3 host scans by default. If a plugin is not listed straight away, rescan:</p>
-    <table class="tbl">
-      <tr><th>Host</th><th>Where to rescan</th></tr>
-      <tr><td>Ableton Live</td><td>Options → Preferences → Plug-Ins → enable VST3 System Folders → Rescan</td></tr>
-      <tr><td>FL Studio</td><td>Options → Manage plugins → Find installed plugins</td></tr>
-      <tr><td>Cubase / Nuendo</td><td>Studio → VST Plug-in Manager → Rescan</td></tr>
-      <tr><td>Reaper</td><td>Options → Preferences → Plug-ins → VST → Re-scan</td></tr>
-      <tr><td>Studio One</td><td>Options → Locations → VST Plug-ins → Reset blocklist and rescan</td></tr>
-      <tr><td>Bitwig Studio</td><td>Dashboard → Settings → Locations</td></tr>
-    </table>
-    <p style="margin-top:20px">Then create an <b>instrument track</b> and choose the plugin by <b>MetaGLSL</b>. For <b>ArpeSeqLFO</b> and <b>ArpeMaster</b>, which are effects, add them as an insert on an audio track or on the master. Tempo-synced features follow the project tempo, and every control can be automated.</p>
-    <div class="callout" style="--accent:#FF5C8A;--accent-ink:#14121F;margin-top:24px"><div><p><b>Using ArpeVST?</b> It plays its own sounds and also sends MIDI. To play its six parts on your own instruments, route its MIDI output to other tracks, or drag the MIDI result straight into your arrangement. The plugin page explains how.</p></div></div>
-  </div>
-</section>
-
-<section class="section alt scroll-mt" id="where">
-  <div class="wrap prose">
-    <span class="eyebrow">Where things go</span>
-    <h2>What gets installed, and where.</h2>
-    <table class="tbl">
-      <tr><th>What</th><th>Where</th></tr>
-      <tr><td>VST3 plugin</td><td><code>C:\Program Files\Common Files\VST3</code></td></tr>
-      <tr><td>Standalone application</td><td><code>C:\Program Files\MetaGLSL\&lt;plugin name&gt;</code></td></tr>
-      <tr><td>Your presets and settings</td><td>Your <code>Documents</code> folder, in a folder named after the plugin. They are kept if you uninstall.</td></tr>
-    </table>
-    <h3 style="margin-top:32px">Uninstall</h3>
-    <p>Open <b>Settings → Apps → Installed apps</b>, choose the plugin and click <b>Uninstall</b>. Your own presets in Documents stay where they are.</p>
-  </div>
-</section>
-
-<section class="section scroll-mt" id="help">
-  <div class="wrap faq" style="max-width:860px">
-    <div class="center"><span class="eyebrow">Troubleshooting</span><h2>If something is off.</h2></div>
+<section class="section sand" id="help"><div class="wrap know">
+  <div><h2>If something is off</h2><p class="muted">Not in the list? Write to <a href="mailto:metaglsl@proton.me">metaglsl@proton.me</a> with the name of the program, your DAW and what you see.</p></div>
+  <div class="qa">
     <details><summary>My DAW does not list the plugin.</summary><p>Close and reopen the DAW, then rescan (see the table above). Check that the file for your plugin exists in <code>C:\Program Files\Common Files\VST3</code>, that your DAW is 64-bit and supports VST3, and that the plugin is not on the DAW’s blocklist.</p></details>
-    <details><summary>The installer does not start, or Windows blocks it.</summary><p>Follow the <a href="#smartscreen">two-click steps</a> above. If you still cannot run it, right-click the file, choose <b>Properties</b>, tick <b>Unblock</b> if you see it, and try again.</p></details>
-    <details><summary>I hear nothing in the standalone application.</summary><p>Open <b>Options</b> in the window menu and choose your audio device. For the effects (ArpeSeqLFO and ArpeMaster), the audio input is muted at start to prevent feedback: choose your devices and clear the mute option, and use headphones.</p></details>
+    <details><summary>The installer does not start, or Windows blocks it.</summary><p>Follow the <a href="#smartscreen">two clicks</a> above. If you still cannot run it, right-click the file, choose Properties, tick Unblock if you see it, and try again.</p></details>
+    <details><summary>I hear nothing in the standalone program.</summary><p>Open Options in the window menu and choose your audio device. For the effects (ArpeSeqLFO and ArpeMaster), the audio input is muted at start to prevent feedback: choose your devices and clear the mute option, and use headphones.</p></details>
     <details><summary>A visual panel is empty or says the visual engine is unavailable.</summary><p>Those views need OpenGL 3.2. Update your graphics driver. Without it the message is shown and everything else keeps working.</p></details>
-    <details><summary>The ArpeTechDrums download is very large.</summary><p>It includes the whole factory sound library — 1,200 sounds — and the presets, about 256 MB in total.</p></details>
-    <details><summary>Something else?</summary><p>Write to <a href="mailto:metaglsl@proton.me">metaglsl@proton.me</a> with the plugin name, your DAW and what you see.</p></details>
+    <details><summary>The ArpeTechDrums download is very large.</summary><p>It includes the whole factory sound library, 1,200 sounds, and the presets: about 256 MB in total.</p></details>
   </div>
-</section>
+</div></section>
 
-<section class="section" style="padding-top:0">
-  <div class="wrap">
-    <div class="final reveal">
-      <h2>Ready when you are.</h2>
-      <p>Free plugins, one click each.</p>
-      <a class="btn btn-primary" href="downloads.html"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12m0 0l-5-5m5 5l5-5M4 20h16"/></svg> Go to downloads</a>
-    </div>
-  </div>
-</section>
-
+<section class="end dark"><div class="wrap"><h2>Ready when you are.</h2><p class="big">Every installer is on one page.</p><div class="acts"><a class="btn btn-primary" href="downloads.html">Go to downloads</a></div></div></section>
 </main>
+
 <footer class="site-footer">
   <div class="wrap">
-    <div class="footer-grid">
-      <div class="footer-brand"><img src="assets/img/logo.svg" alt="Arpe by MetaGLSL" width="170" height="48"><p>Free software for Windows.</p></div>
-      <div><p class="fh">Plugins</p><ul><li><a href="audio-plugins/arpevst-pro.html">ArpeVST</a></li><li><a href="audio-plugins/arpesynth-pro.html">ArpeSynth</a></li><li><a href="audio-plugins/arpeprothet-pro.html">ArpeProthet</a></li><li><a href="audio-plugins/arpesid-pro.html">ArpeSID</a></li><li><a href="audio-plugins/arpetechdrums-pro.html">ArpeTechDrums</a></li><li><a href="audio-plugins/arpeseqlfo-pro.html">ArpeSeqLFO</a></li><li><a href="audio-plugins/arpedubstep-pro.html">ArpeDubstep</a></li><li><a href="audio-plugins/arpemaster-pro.html">ArpeMaster</a></li><li><a href="audio-plugins/arpepads-pro.html">ArpePADS</a></li><li><a href="audio-plugins/arpewobble.html">ArpeWobble</a></li><li><a href="audio-plugins/arpefm.html">ArpeFM</a></li><li><a href="audio-plugins/arpemodular.html">ArpeModular</a></li><li><a href="audio-plugins/arpetrance.html">ArpeTrance</a></li><li><a href="audio-plugins/arperumble.html">ArpeRumble</a></li><li><a href="audio-plugins/arpeacid.html">ArpeAcid</a></li><li><a href="audio-plugins/arpewave.html">ArpeWave</a></li><li><a href="audio-plugins/psyrevolution.html">PsyRevolution</a></li><li><a href="audio-plugins/hybridsynth.html">HybridSynth</a></li><li><a href="audio-plugins/arperiser.html">ArpeRiser</a></li><li><a href="audio-plugins/arpestudio.html">ArpeStudio</a></li></ul></div>
-      <div><p class="fh">Help</p><ul><li><a href="latest.html">Latest</a></li><li><a href="downloads.html">Downloads</a></li><li><a href="install.html">Install guide</a></li><li><a href="contact.html">Contact</a></li></ul></div>
-      <div><p class="fh">Arpe</p><ul><li><a href="about.html">About</a></li><li><a href="legal.html">Legal</a></li><li><a href="shader-tools/index.html">Shader &amp; Graphics Tools</a></li><li><a href="games/index.html">Games</a></li><li><a href="windows-utilities/index.html">Windows Utilities</a></li><li><a href="mailto:metaglsl@proton.me">metaglsl@proton.me</a></li></ul></div>
+    <div class="foot">
+      <div class="foot-audio"><h2><a href="audio-plugins/index.html">Audio plugins</a></h2><ul><li><a href="audio-plugins/arpevst-pro.html">ArpeVST</a></li><li><a href="audio-plugins/arpesynth-pro.html">ArpeSynth</a></li><li><a href="audio-plugins/arpeprothet-pro.html">ArpeProthet</a></li><li><a href="audio-plugins/arpesid-pro.html">ArpeSID</a></li><li><a href="audio-plugins/arpetechdrums-pro.html">ArpeTechDrums</a></li><li><a href="audio-plugins/arpeseqlfo-pro.html">ArpeSeqLFO</a></li><li><a href="audio-plugins/arpedubstep-pro.html">ArpeDubstep</a></li><li><a href="audio-plugins/arpemaster-pro.html">ArpeMaster</a></li><li><a href="audio-plugins/arpepads-pro.html">ArpePADS</a></li><li><a href="audio-plugins/arpewobble.html">ArpeWobble</a></li><li><a href="audio-plugins/arpefm.html">ArpeFM</a></li><li><a href="audio-plugins/arpemodular.html">ArpeModular</a></li><li><a href="audio-plugins/arpetrance.html">ArpeTrance</a></li><li><a href="audio-plugins/arperumble.html">ArpeRumble</a></li><li><a href="audio-plugins/arpeacid.html">ArpeAcid</a></li><li><a href="audio-plugins/arpewave.html">ArpeWave</a></li><li><a href="audio-plugins/psyrevolution.html">PsyRevolution</a></li><li><a href="audio-plugins/hybridsynth.html">HybridSynth</a></li><li><a href="audio-plugins/arperiser.html">ArpeRiser</a></li><li><a href="audio-plugins/arpestudio.html">ArpeStudio</a></li></ul></div>
+      <div><h2><a href="shader-tools/index.html">Shader tools</a></h2><ul><li><a href="shader-tools/gladius.html">GLadius</a></li><li><a href="shader-tools/sliders-gl.html">Sliders GL</a></li><li><a href="shader-tools/petit-editeur-glsl.html">Le Petit Editeur GLSL</a></li><li><a href="shader-tools/videotoy.html">Videotoy</a></li><li><a href="shader-tools/video-converter.html">Video Converter for Shaders</a></li></ul></div>
+      <div><h2><a href="windows-utilities/index.html">Windows utilities</a></h2><ul><li><a href="windows-utilities/numiseuro.html">NumisEuro</a></li><li><a href="windows-utilities/sophia-win11.html">Sophia for Windows 11</a></li><li><a href="windows-utilities/markdown-editor.html">MarkDown Editor</a></li><li><a href="windows-utilities/nothingearpc.html">NothingEarPC</a></li></ul><h2><a href="games/index.html">Games</a></h2><ul><li><a href="games/abuse.html">Abuse</a></li></ul></div>
+      <div><h2>Arpe</h2><ul><li><a href="downloads.html">Downloads</a></li><li><a href="latest.html">Latest</a></li><li><a href="install.html">Install guide</a></li><li><a href="about.html">About</a></li><li><a href="contact.html">Contact</a></li><li><a href="legal.html">Legal</a></li></ul></div>
     </div>
-    <div class="footer-bottom"><span>© 2026 Patrick JAILLET - MetaGLSL. All rights reserved.</span><span>VST is a trademark of Steinberg Media Technologies GmbH.</span></div>
+    <div class="foot-end"><span>© 2026 Patrick JAILLET - MetaGLSL. All rights reserved.</span><a href="mailto:metaglsl@proton.me">metaglsl@proton.me</a><span>VST is a trademark of Steinberg Media Technologies GmbH.</span></div>
   </div>
 </footer>
+
 <script src="assets/js/main.js" defer></script>
 </body>
 </html>

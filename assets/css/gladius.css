@@ -1,36 +1,22 @@
-/* GLadius product page — see DESIGN.md. Loaded after style.css, which gives the fonts, buttons, header and footer. */
+/* GLadius product page — see DESIGN.md. Loaded after site.css, which gives the colours, fonts, buttons, header and footer. */
 .gl{
-  --coal:#17120E; --coal-2:#211A14; --coal-line:#3A3026; --on-coal:#F6EEE1; --on-coal-2:#C6B8A5;
-  --paper:#F7F1E7; --sand:#ECE1D0; --rule:#D9CBB6; --ink:#1E1812; --muted:#665948;
-  --bronze:#C98A45; --bronze-text:#7A4A14; --amber:#F0B56B;
-  --accent:var(--bronze); --accent-ink:#17120E; --accent-soft:#33291F; --accent-text:var(--bronze-text);
-  --mono:"Cascadia Code","Cascadia Mono",Consolas,"SF Mono",Menlo,"DejaVu Sans Mono",monospace;
-  --s1:8px; --s2:16px; --s3:24px; --s4:40px; --s5:64px; --s6:clamp(72px,9vw,120px);
-  --r:12px;
+  --accent-soft:#33291F;
   background:var(--paper);color:var(--ink)
 }
 .gl h1,.gl h2,.gl h3{text-wrap:balance}
-.gl h2{font-size:clamp(1.9rem,3.6vw,2.9rem);margin-bottom:.45em}
+.gl main h2{font-size:clamp(1.9rem,3.6vw,2.9rem);margin-bottom:.45em}
 .gl h3{font-size:1.2rem;margin:0}
 .gl section{position:relative}
 .gl a:not(.btn){text-underline-offset:.2em}
 .gl-fine{font-size:.9rem;color:var(--muted);margin:var(--s2) 0 0}
 .gl-head{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,1fr);gap:var(--s2) var(--s5);align-items:end;margin-bottom:var(--s4)}
-.gl-head h2{margin:0}
+.gl main .gl-head h2{margin:0}
 .gl-head p{margin:0;color:var(--muted);max-width:56ch}
 .gl-list{margin:var(--s3) 0 0;padding:0;list-style:none}
 .gl-list li{padding:12px 0;border-top:1px solid var(--rule)}
 .gl-list li:last-child{border-bottom:1px solid var(--rule)}
 .gl .shot{display:block;width:100%;padding:0;border:0;background:none;cursor:zoom-in;border-radius:var(--r)}
 .gl .shot img{width:100%;height:auto;border-radius:var(--r)}
-
-/* Header, dark on this page */
-.gl .site-header{background:rgba(23,18,14,.95);border-bottom-color:rgba(255,255,255,.09);color:var(--on-coal)}
-.gl .brand img{filter:brightness(0) invert(1)}
-.gl .burger span,.gl .burger span::before,.gl .burger span::after{background:var(--on-coal)}
-.gl .nav-links .btn{color:var(--accent-ink)}
-@media (max-width:860px){.gl .nav-links{background:var(--coal);border-bottom-color:var(--coal-line)}}
-.gl .site-footer{background:var(--coal);margin-top:0;border-top:1px solid var(--coal-line)}
 
 /* Hero */
 .gl-hero{background:var(--coal);color:var(--on-coal);min-height:min(760px,calc(100svh - 72px));display:flex;align-items:center;overflow:hidden;padding:var(--s5) 0 190px}
@@ -138,7 +124,7 @@
 .gl-end{background:var(--coal) url(../img/plugins/gladius/make-processing.webp) center/cover;color:var(--on-coal);padding:clamp(96px,13vw,170px) 0}
 .gl-end::before{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(18,14,10,.95),rgba(18,14,10,.8) 55%,rgba(18,14,10,.35))}
 .gl-end .wrap{position:relative}
-.gl-end h2{font-size:clamp(2.2rem,5vw,4rem);max-width:12em}
+.gl main .gl-end h2{font-size:clamp(2.2rem,5vw,4rem);max-width:12em}
 .gl-end p{font-size:1.15rem;color:#E9DECD}
 .gl-end .gl-fine{font-size:.9rem;color:var(--on-coal-2);max-width:58ch;margin-top:var(--s3)}
 .sum{font-size:.9rem;color:var(--on-coal-2);max-width:60ch}

@@ -8,482 +8,158 @@
 <meta property="og:title" content="Downloads — Arpe by MetaGLSL">
 <meta property="og:description" content="Download the free software for Windows: installers with versions, sizes and checksums.">
 <meta property="og:type" content="website">
-<meta property="og:image" content="https://metaglsl3.github.io/Arpe/assets/img/plugins/arpevst-pro/poster.jpg">
-<meta name="theme-color" content="#6C4CFF">
+<meta property="og:image" content="https://metaglsl3.github.io/Arpe/assets/img/og-portal.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#17120E">
 <script>document.documentElement.className+=" js"</script>
 <link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
 <link rel="preload" href="assets/fonts/inter-var.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="assets/fonts/poppins-700.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="assets/css/style.css">
-<link rel="stylesheet" href="assets/css/product.css">
-<link rel="stylesheet" href="assets/css/home.css">
-<link rel="stylesheet" href="assets/css/pages.css">
-
+<link rel="stylesheet" href="assets/css/site.css">
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
 <header class="site-header">
   <div class="wrap nav">
-    <a class="brand" href="index.html" aria-label="Arpe by MetaGLSL — home"><img src="assets/img/logo.svg" alt="Arpe by MetaGLSL" width="160" height="44"></a>
-    <button class="burger" aria-label="Menu" aria-expanded="false"><span></span></button>
-    <ul class="nav-links">
-      <li><a href="audio-plugins/index.html">Plugins</a></li>
-      <li><a href="latest.html">Latest</a></li>
-      <li><a href="install.html">Install</a></li>
-      <li><a href="about.html">About</a></li>
-      <li><a href="contact.html">Contact</a></li>
-      <li><a class="btn btn-primary btn-sm" href="downloads.html">Download</a></li>
-    </ul>
+    <a class="brand" href="index.html" aria-label="Arpe by MetaGLSL, home"><svg class="mark" viewBox="0 0 46 52" width="35" height="40" aria-hidden="true"><g fill="none" stroke-linecap="round" stroke-width="3.4" transform="translate(0 -2)"><path d="M2 8C14 8 24 28 36 28" stroke="#FF5C8A"/><path d="M2 20C14 20 24 8 36 8" stroke="#8F77FF"/><path d="M2 32C14 32 24 48 36 48" stroke="#2ED3C6"/><path d="M2 44C14 44 24 32 36 32" stroke="#FFB020"/><circle cx="40" cy="28" r="3.2" stroke="#FF5C8A"/><circle cx="40" cy="8" r="3.2" stroke="#8F77FF"/><circle cx="40" cy="48" r="3.2" stroke="#2ED3C6"/><circle cx="40" cy="32" r="3.2" stroke="#FFB020"/></g></svg><span><b>Arpe</b><small>by MetaGLSL</small></span></a>
+    <button class="burger" type="button" aria-label="Menu" aria-expanded="false" aria-controls="menu"><span></span></button>
+    <nav id="menu" class="menu" aria-label="Main"><ul>
+      <li><a href="audio-plugins/index.html">Audio plugins</a></li><li><a href="shader-tools/index.html">Shader tools</a></li><li><a href="windows-utilities/index.html">Utilities</a></li><li><a href="games/index.html">Games</a></li>
+      <li><a href="latest.html">Latest</a></li><li><a href="install.html">Install</a></li>
+      <li><a class="btn btn-primary btn-sm" href="downloads.html" aria-current="page">Downloads</a></li>
+    </ul></nav>
   </div>
 </header>
+
 <main id="main">
+<section class="top"><div class="wrap"><nav class="crumbs" aria-label="Breadcrumb"><ol><li><a href="index.html">Home</a></li><li><span aria-current="page">Downloads</span></li></ol></nav><h1>Downloads</h1><p class="lead">30 programs for 64-bit Windows, all free. Audio plugins install a VST3 plugin and a standalone program.</p><div class="tools needs-js"><div class="filters" role="group" aria-label="Category"><button type="button" data-filter="all" aria-pressed="true">All</button><button type="button" data-filter="audio-plugins" aria-pressed="false">Audio Plugins</button><button type="button" data-filter="shader-tools" aria-pressed="false">Shader &amp; Graphics Tools</button><button type="button" data-filter="games" aria-pressed="false">Games</button><button type="button" data-filter="windows-utilities" aria-pressed="false">Windows Utilities</button></div><div class="find"><label for="find">Search by name or by what it does</label><input id="find" type="search" autocomplete="off" spellcheck="false" data-find="downloads"></div></div></div></section>
 
-<section class="page-head">
-  <div class="wrap">
-    <span class="eyebrow">Downloads</span>
-    <h1 style="font-size:clamp(2.4rem,5.5vw,4.2rem)">Get the software.</h1>
-    <p class="lead">Free installers for Windows. Audio plugins add a VST3 plugin and a standalone application.</p>
-    <div class="toc"><a href="#list">All downloads</a><a href="#verify">Verify a download</a><a href="install.html">Install guide</a></div>
-  </div>
-</section>
+<section class="section" id="list"><div class="wrap">
+  <div class="notice" style="margin-bottom:var(--s5)"><p><b>Windows may show a security prompt the first time.</b> The files are not digitally signed, so Windows does not know the publisher yet. It takes two clicks to continue: <a href="install.html#smartscreen">here is what to do</a>.</p></div>
+  <p class="vh count" role="status"></p>
+  <div data-group><h2 class="dl-cat">Audio Plugins</h2><article class="dl-row" data-cats="audio-plugins" data-text="ArpeVST Instrument Give it a chord progression. It plays everything else — voices, arpeggio, solo, bass, comping and drums. MIDI generator 6 parts 12 solo styles"><img src="assets/img/plugins/arpevst-pro/icon.png" alt="" width="56" height="56" loading="lazy">
+  <div><h3><a href="audio-plugins/arpevst-pro.html">ArpeVST</a></h3><p>Turns a chord progression into a whole band.</p></div>
+  <p class="ver"><b>2.2.0</b>10.6 MB</p>
+  <a class="btn btn-ghost btn-sm" href="https://github.com/MetaGLSL3/Arpe/releases/download/arpevst-v2.2.0/ArpeVSTPro-2.2.0-Setup.exe" download aria-label="Download ArpeVST"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4v11M7 11l5 5 5-5M5 20h14"/></svg> Download</a><details><summary>Checksum (SHA-256)</summary><code>c2a95c8bf25049b830c0bb209284bcf9b389788c882a14184f24ebfceb80ddd3</code></details></article><article class="dl-row" data-cats="audio-plugins" data-text="ArpeSynth Instrument A wavetable synth with an arpeggiator and 5,000 factory sounds, ready to play. Wavetable 5,000 presets Arpeggiator"><img src="assets/img/plugins/arpesynth-pro/icon.png" alt="" width="56" height="56" loading="lazy">
+  <div><h3><a href="audio-plugins/arpesynth-pro.html">ArpeSynth</a></h3><p>A generous wavetable synth with 5,000 sounds.</p></div>
+  <p class="ver"><b>1.0.1</b>10.6 MB</p>
+  <a class="btn btn-ghost btn-sm" href="https://github.com/MetaGLSL3/Arpe/releases/download/arpesynth-v1.0.1/ArpeSynthVSTPro-1.0.1-Setup.exe" download aria-label="Download ArpeSynth"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4v11M7 11l5 5 5-5M5 20h14"/></svg> Download</a><details><summary>Checksum (SHA-256)</summary><code>6398b060485d44b247e938498c0103369f518ace1d4531f8c0b83edf5de5d45a</code></details></article><article class="dl-row" data-cats="audio-plugins" data-text="ArpeProthet Instrument An 8-voice vector synthesizer with a joystick that can move on its own. Vector synth 8 voices Arpeggiator"><img src="assets/img/plugins/arpeprothet-pro/icon.png" alt="" width="56" height="56" loading="lazy">
+  <div><h3><a href="audio-plugins/arpeprothet-pro.html">ArpeProthet</a></h3><p>Vector synthesis with a joystick and 8 voices.</p></div>
+  <p class="ver"><b>1.0.1</b>10 MB</p>
+  <a class="btn btn-ghost btn-sm" href="https://github.com/MetaGLSL3/Arpe/releases/download/arpeprothet-v1.0.1/ArpeProthetVSTPro-1.0.1-Setup.exe" download aria-label="Download ArpeProthet"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4v11M7 11l5 5 5-5M5 20h14"/></svg> Download</a><details><summary>Checksum (SHA-256)</summary><code>6304837f2979ded155103e92765d56d65e3510d76737a45a82afc622d4072b8f</code></details></article><article class="dl-row" data-cats="audio-plugins" data-text="ArpeSID Instrument The classic 8-bit sound chip, emulated cycle by cycle, with 5,200 presets and a chip arpeggiator. Chip synth 5,200 presets 10 demo songs"><img src="assets/img/plugins/arpesid-pro/icon.png" alt="" width="56" height="56" loading="lazy">
+  <div><h3><a href="audio-plugins/arpesid-pro.html">ArpeSID</a></h3><p>The Commodore 64 sound chip, cycle by cycle.</p></div>
+  <p class="ver"><b>1.0.0</b>10.2 MB</p>
+  <a class="btn btn-ghost btn-sm" href="https://github.com/MetaGLSL3/Arpe/releases/download/arpesid-v1.0.0/ArpeSIDVSTPro-1.0.0-Setup.exe" download aria-label="Download ArpeSID"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4v11M7 11l5 5 5-5M5 20h14"/></svg> Download</a><details><summary>Checksum (SHA-256)</summary><code>acdbb267990c083dccfb27fab8cab8e819242fc33e9d4f063f105df10af5a62f</code></details></article><article class="dl-row" data-cats="audio-plugins" data-text="ArpeTechDrums Instrument A 16-pad drum machine for techno and trance with 1,200 sounds, a sequencer and song mode. Drum machine 1,200 sounds 20 styles"><img src="assets/img/plugins/arpetechdrums-pro/icon.png" alt="" width="56" height="56" loading="lazy">
+  <div><h3><a href="audio-plugins/arpetechdrums-pro.html">ArpeTechDrums</a></h3><p>16 pads and 1,200 sounds for techno and trance.</p></div>
+  <p class="ver"><b>1.0.1</b>256 MB</p>
+  <a class="btn btn-ghost btn-sm" href="https://github.com/MetaGLSL3/Arpe/releases/download/arpetechdrums-v1.0.1/ArpeTechDrumsVSTPro-1.0.1-Setup.exe" download aria-label="Download ArpeTechDrums"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4v11M7 11l5 5 5-5M5 20h14"/></svg> Download</a><details><summary>Checksum (SHA-256)</summary><code>f4d4710cf522a8b1a35e7ad17d1583084124f5be67c55bb422e26e9309bb9472</code></details></article><article class="dl-row" data-cats="audio-plugins" data-text="ArpeSeqLFO Effect Three tempo-synced lanes that move your delay, filter and stereo position in small steps. Modulation 3 lanes 16 presets"><img src="assets/img/plugins/arpeseqlfo-pro/icon.png" alt="" width="56" height="56" loading="lazy">
+  <div><h3><a href="audio-plugins/arpeseqlfo-pro.html">ArpeSeqLFO</a></h3><p>Three lanes of tempo-synced motion.</p></div>
+  <p class="ver"><b>1.0.0</b>9.5 MB</p>
+  <a class="btn btn-ghost btn-sm" href="https://github.com/MetaGLSL3/Arpe/releases/download/arpeseqlfo-v1.0.0/ArpeSeqLFOVSTPro-1.0.0-Setup.exe" download aria-label="Download ArpeSeqLFO"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4v11M7 11l5 5 5-5M5 20h14"/></svg> Download</a><details><summary>Checksum (SHA-256)</summary><code>376a970b7114543d330a7cfe2b13bf7b0b87fe23ce3353b8bbb9e18e933935c5</code></details></article><article class="dl-row" data-cats="audio-plugins" data-text="ArpeDubstep Instrument A neurofunk and dubstep bass synth with a pure mono sub, a wavetable body and one AGGRO knob. Bass synth 24 presets AGGRO macro"><img src="assets/img/plugins/arpedubstep-pro/icon.png" alt="" width="56" height="56" loading="lazy">
+  <div><h3><a href="audio-plugins/arpedubstep-pro.html">ArpeDubstep</a></h3><p>Neurofunk and dubstep bass with one AGGRO knob.</p></div>
+  <p class="ver"><b>1.0.1</b>8.8 MB</p>
+  <a class="btn btn-ghost btn-sm" href="https://github.com/MetaGLSL3/Arpe/releases/download/arpedubstep-v1.0.1/ArpeDubstepVSTPro-1.0.1-Setup.exe" download aria-label="Download ArpeDubstep"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4v11M7 11l5 5 5-5M5 20h14"/></svg> Download</a><details><summary>Checksum (SHA-256)</summary><code>0430aeae39f478f69c0f3e6bdb842cee07703adf3b44d6f8d3f2159dc351166e</code></details></article><article class="dl-row" data-cats="audio-plugins" data-text="ArpeMaster Effect A complete mastering chain with a true-peak limiter, loudness meters and a reference track. Mastering 9 stages Loudness meters"><img src="assets/img/plugins/arpemaster-pro/icon.png" alt="" width="56" height="56" loading="lazy">
+  <div><h3><a href="audio-plugins/arpemaster-pro.html">ArpeMaster</a></h3><p>A complete mastering chain in one plugin.</p></div>
+  <p class="ver"><b>1.2.0</b>9.7 MB</p>
+  <a class="btn btn-ghost btn-sm" href="https://github.com/MetaGLSL3/Arpe/releases/download/arpemaster-v1.2.0/ArpeMasterVSTPro-1.2.0-Setup.exe" download aria-label="Download ArpeMaster"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4v11M7 11l5 5 5-5M5 20h14"/></svg> Download</a><details><summary>Checksum (SHA-256)</summary><code>3ac0477a41a53db820e032043e13c1765120bdd699f090ad559312f4a092b1df</code></details></article><article class="dl-row" data-cats="audio-plugins" data-text="ArpePADS Instrument A pad synth that blends wavetables with grains, with an arpeggiator, a step sequencer and wide ambient effects. Pad synth 64 presets Granular"><img src="assets/img/plugins/arpepads-pro/icon.png" alt="" width="56" height="56" loading="lazy">
+  <div><h3><a href="audio-plugins/arpepads-pro.html">ArpePADS</a></h3><p>Wavetables and grains for slow, wide pads.</p></div>
+  <p class="ver"><b>1.0.0</b>5.1 MB</p>
+  <a class="btn btn-ghost btn-sm" href="https://github.com/MetaGLSL3/Arpe/releases/download/arpepads-v1.0.0/ArpePADSVSTPro-1.0.0-Setup.exe" download aria-label="Download ArpePADS"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4v11M7 11l5 5 5-5M5 20h14"/></svg> Download</a><details><summary>Checksum (SHA-256)</summary><code>1e7591873caab7e4a240689fc7f21c7a683334e7f437c0ca9ba9d35afc0e09d5</code></details></article><article class="dl-row" data-cats="audio-plugins" data-text="ArpeWobble Instrument A dubstep bass synth that talks, with a vowel filter and a rhythm chosen step by step. Bass synth 192 presets Wobble"><img src="assets/img/plugins/arpewobble/icon.png" alt="" width="56" height="56" loading="lazy">
+  <div><h3><a href="audio-plugins/arpewobble.html">ArpeWobble</a></h3><p>A dubstep bass that talks, step by step.</p></div>
+  <p class="ver"><b>1.0.0</b>3.8 MB</p>
+  <a class="btn btn-ghost btn-sm" href="https://github.com/MetaGLSL3/Arpe/releases/download/arpewobble-v1.0.0/ArpeWobble-1.0.0-Setup.exe" download aria-label="Download ArpeWobble"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4v11M7 11l5 5 5-5M5 20h14"/></svg> Download</a><details><summary>Checksum (SHA-256)</summary><code>9b4b9343c41337d5752acf2c783108cc4fba6f5df7159ff054f61918e49dd69f</code></details></article><article class="dl-row" data-cats="audio-plugins" data-text="ArpeFM Instrument A six-operator FM synth with 32 algorithms, an arpeggiator and 256 presets. FM synth 256 presets Arpeggiator"><img src="assets/img/plugins/arpefm/icon.png" alt="" width="56" height="56" loading="lazy">
+  <div><h3><a href="audio-plugins/arpefm.html">ArpeFM</a></h3><p>Six operators, 32 algorithms and an arpeggiator.</p></div>
+  <p class="ver"><b>1.0.0</b>4.4 MB</p>
+  <a class="btn btn-ghost btn-sm" href="https://github.com/MetaGLSL3/Arpe/releases/download/arpefm-v1.0.0/ArpeFM-1.0.0-Setup.exe" download aria-label="Download ArpeFM"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4v11M7 11l5 5 5-5M5 20h14"/></svg> Download</a><details><summary>Checksum (SHA-256)</summary><code>ce20e666e273d5dc4bca51c8d78b4d22ed1f70e5c077b5c3801a7bc793e75051</code></details></article><article class="dl-row" data-cats="audio-plugins" data-text="ArpeModular Instrument A modular synth with 24 slots, 96 virtual cables, 8 macros and 200 presets. Modular synth 200 presets Cables"><img src="assets/img/plugins/arpemodular/icon.png" alt="" width="56" height="56" loading="lazy">
+  <div><h3><a href="audio-plugins/arpemodular.html">ArpeModular</a></h3><p>Patch modules with cables, play the result.</p></div>
+  <p class="ver"><b>1.0.0</b>3.8 MB</p>
+  <a class="btn btn-ghost btn-sm" href="https://github.com/MetaGLSL3/Arpe/releases/download/arpemodular-v1.0.0/ArpeModular-1.0.0-Setup.exe" download aria-label="Download ArpeModular"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4v11M7 11l5 5 5-5M5 20h14"/></svg> Download</a><details><summary>Checksum (SHA-256)</summary><code>48cd067a6872e90aa230c3a56535c28998b731c1c890f5c34ed1473ca8a445b5</code></details></article><article class="dl-row" data-cats="audio-plugins" data-text="ArpeTrance Instrument A trance synth with three supersaw layers, a 32-step gate, an arpeggiator and 512 presets. Trance synth 512 presets Trance gate"><img src="assets/img/plugins/arpetrance/icon.png" alt="" width="56" height="56" loading="lazy">
+  <div><h3><a href="audio-plugins/arpetrance.html">ArpeTrance</a></h3><p>Supersaws, a 32-step gate and a build-up knob.</p></div>
+  <p class="ver"><b>1.0.1</b>3.7 MB</p>
+  <a class="btn btn-ghost btn-sm" href="https://github.com/MetaGLSL3/Arpe/releases/download/arpetrance-v1.0.1/ArpeTrance-1.0.1-Setup.exe" download aria-label="Download ArpeTrance"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4v11M7 11l5 5 5-5M5 20h14"/></svg> Download</a><details><summary>Checksum (SHA-256)</summary><code>e558774bbe2725976a15e3569801b2f018fba39a771d7064fd5c0f1b958342c3</code></details></article><article class="dl-row" data-cats="audio-plugins" data-text="ArpeRumble Instrument A techno kick and rumble generator with a step sequencer, ducking and a mono low end. Kick and rumble 128 presets Sequencer"><img src="assets/img/plugins/arperumble/icon.png" alt="" width="56" height="56" loading="lazy">
+  <div><h3><a href="audio-plugins/arperumble.html">ArpeRumble</a></h3><p>Techno kick and rumble with a step sequencer.</p></div>
+  <p class="ver"><b>1.0.0</b>5.7 MB</p>
+  <a class="btn btn-ghost btn-sm" href="https://github.com/MetaGLSL3/Arpe/releases/download/arperumble-v1.0.0/ArpeRumble-1.0.0-Setup.exe" download aria-label="Download ArpeRumble"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4v11M7 11l5 5 5-5M5 20h14"/></svg> Download</a><details><summary>Checksum (SHA-256)</summary><code>e1f40fa7f1befb21fdfc0224998089a3a10a8a54ce2cbf427f06c6bcae417699</code></details></article><article class="dl-row" data-cats="audio-plugins" data-text="ArpeAcid Instrument A monophonic acid bass synth with a resonant filter, accent and slide, and a 16-step sequencer. Acid bass 128 presets Sequencer"><img src="assets/img/plugins/arpeacid/icon.png" alt="" width="56" height="56" loading="lazy">
+  <div><h3><a href="audio-plugins/arpeacid.html">ArpeAcid</a></h3><p>Acid bass with accent, slide and 16 steps.</p></div>
+  <p class="ver"><b>1.0.0</b>31.8 MB</p>
+  <a class="btn btn-ghost btn-sm" href="https://github.com/MetaGLSL3/Arpe/releases/download/arpeacid-v1.0.0/ArpeAcid-1.0.0-Setup.exe" download aria-label="Download ArpeAcid"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4v11M7 11l5 5 5-5M5 20h14"/></svg> Download</a><details><summary>Checksum (SHA-256)</summary><code>64a8a250a89084cb23a20ec836ba14b127bc5f723018ff62e9a380534fbcde0b</code></details></article><article class="dl-row" data-cats="audio-plugins" data-text="ArpeWave Instrument A wavetable synth with additive, granular and sampler engines, a table editor and 384 presets. Wavetable synth 384 presets 4 engines"><img src="assets/img/plugins/arpewave/icon.png" alt="" width="56" height="56" loading="lazy">
+  <div><h3><a href="audio-plugins/arpewave.html">ArpeWave</a></h3><p>Wavetable, additive, granular and sampler engines.</p></div>
+  <p class="ver"><b>1.1.0</b>47.8 MB</p>
+  <a class="btn btn-ghost btn-sm" href="https://github.com/MetaGLSL3/Arpe/releases/download/arpewave-v1.1.0/ArpeWave-1.1.0-Setup.exe" download aria-label="Download ArpeWave"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4v11M7 11l5 5 5-5M5 20h14"/></svg> Download</a><details><summary>Checksum (SHA-256)</summary><code>45efdf7b4fabfffd140f51b5294e46e8d0a63c076961ea32c97e7c86900e0a5d</code></details></article><article class="dl-row" data-cats="audio-plugins" data-text="PsyRevolution Instrument A psytrance groovebox with a tuned kick, a rolling bass, an acid line and a stereo trance gate, locked to your tempo. Psytrance 64 presets Trance gate"><img src="assets/img/plugins/psyrevolution/icon.png" alt="" width="56" height="56" loading="lazy">
+  <div><h3><a href="audio-plugins/psyrevolution.html">PsyRevolution</a></h3><p>Psytrance kick, rolling bass, acid line and gate.</p></div>
+  <p class="ver"><b>1.0.0</b>30.6 MB</p>
+  <a class="btn btn-ghost btn-sm" href="https://github.com/MetaGLSL3/Arpe/releases/download/psyrevolution-v1.0.0/PsyRevolution-1.0.0-Setup.exe" download aria-label="Download PsyRevolution"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4v11M7 11l5 5 5-5M5 20h14"/></svg> Download</a><details><summary>Checksum (SHA-256)</summary><code>d5ff7059cfc6393f63c43731c60c7ab3c18662105e565753ffe4b341d02b637e</code></details></article><article class="dl-row" data-cats="audio-plugins" data-text="HybridSynth Instrument A polyphonic hybrid synth with three oscillators for wavetables, samples, granular clouds, SFZ multi-samples and spectral resynthesis, a table editor, an arpeggiator, a clip sequencer, MIDI output, ten effects, MPE and 256 presets. Wavetable synth Multi-sample and spectral Arpeggiator 256 presets"><img src="assets/img/plugins/hybridsynth/icon.png" alt="" width="56" height="56" loading="lazy">
+  <div><h3><a href="audio-plugins/hybridsynth.html">HybridSynth</a></h3><p>Wavetables, samples, grains and partials in one synth.</p></div>
+  <p class="ver"><b>2.0.0</b>292.9 MB</p>
+  <a class="btn btn-ghost btn-sm" href="https://github.com/MetaGLSL3/Arpe/releases/download/hybridsynth-v2.0.0/HybridSynth-2.0.0-Setup.exe" download aria-label="Download HybridSynth"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4v11M7 11l5 5 5-5M5 20h14"/></svg> Download</a><details><summary>Checksum (SHA-256)</summary><code>aaea12af6c7ac03ec9e3d19a8a304949c7e8a6663979c4e7449e05df5c1dd898</code></details></article><article class="dl-row" data-cats="audio-plugins" data-text="ArpeRiser Instrument A transition instrument that builds risers, downlifters, impacts and sweeps from pure synthesis. Risers 256 presets Impact"><img src="assets/img/plugins/arperiser/icon.png" alt="" width="56" height="56" loading="lazy">
+  <div><h3><a href="audio-plugins/arperiser.html">ArpeRiser</a></h3><p>Risers, downlifters and impacts from pure synthesis.</p></div>
+  <p class="ver"><b>1.0.1</b>3.7 MB</p>
+  <a class="btn btn-ghost btn-sm" href="https://github.com/MetaGLSL3/Arpe/releases/download/arperiser-v1.0.1/ArpeRiser-1.0.1-Setup.exe" download aria-label="Download ArpeRiser"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4v11M7 11l5 5 5-5M5 20h14"/></svg> Download</a><details><summary>Checksum (SHA-256)</summary><code>1e47bc7afbccfad341cbfbfe3317a141745b8ad0260fa9bd8026a45f62a976da</code></details></article><article class="dl-row" data-cats="audio-plugins" data-text="ArpeStudio Instrument A four-part electronic instrument that turns a key and scale into a playable arrangement of drums, acid bass and chord stabs. Four-part generator 16-step sequencer MIDI export"><img src="assets/img/plugins/arpestudio/icon.png" alt="" width="56" height="56" loading="lazy">
+  <div><h3><a href="audio-plugins/arpestudio.html">ArpeStudio</a></h3><p>Drums, acid bass and chord stabs from a key and scale.</p></div>
+  <p class="ver"><b>1.0.0</b>6.7 MB</p>
+  <a class="btn btn-ghost btn-sm" href="https://github.com/MetaGLSL3/Arpe/releases/download/arpestudio-v1.0.0/ArpeStudio-1.0.0-Setup.exe" download aria-label="Download ArpeStudio"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4v11M7 11l5 5 5-5M5 20h14"/></svg> Download</a><details><summary>Checksum (SHA-256)</summary><code>6b9e00faca0ef7f9975640a98d0624149bf81a95780a9ff85dbdfab06a7c4822</code></details></article></div><div data-group><h2 class="dl-cat">Shader &amp; Graphics Tools</h2><article class="dl-row" data-cats="shader-tools" data-text="GLadius Shader tool A live-coding editor for shaders, p5.js, PixiJS, Processing, py5 and raylib, with automatic sliders and video export. GLSL · WGSL p5.js · Processing MP4 export"><img src="assets/img/plugins/gladius/icon.png" alt="" width="56" height="56" loading="lazy">
+  <div><h3><a href="shader-tools/gladius.html">GLadius</a></h3><p>Shaders and creative coding, with video export.</p></div>
+  <p class="ver"><b>0.3.1</b>100.4 MB</p>
+  <a class="btn btn-ghost btn-sm" href="https://github.com/MetaGLSL3/Arpe/releases/download/gladius-v0.3.1/GLadius-0.3.1-setup.exe" download aria-label="Download GLadius"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4v11M7 11l5 5 5-5M5 20h14"/></svg> Download</a><details><summary>Checksum (SHA-256)</summary><code>a06cf7422ed9bfb13a12966ced9bf77f51098fb67f50c3a8c36583b12c12f857</code></details></article><article class="dl-row" data-cats="shader-tools" data-text="Sliders GL Shader tool A Shadertoy-compatible GLSL editor with a Blender-style interface and precise uniform sliders. GLSL Shadertoy import Offline"><img src="assets/img/plugins/sliders-gl/icon.png" alt="" width="56" height="56" loading="lazy">
+  <div><h3><a href="shader-tools/sliders-gl.html">Sliders GL</a></h3><p>A Shadertoy-compatible editor with precise sliders.</p></div>
+  <p class="ver"><b>1.0.1</b>7.5 MB</p>
+  <a class="btn btn-ghost btn-sm" href="https://github.com/MetaGLSL3/Arpe/releases/download/sliders-gl-v1.0.1/Sliders.GL_1.0.1_x64-setup.exe" download aria-label="Download Sliders GL"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4v11M7 11l5 5 5-5M5 20h14"/></svg> Download</a><details><summary>Checksum (SHA-256)</summary><code>23747efd116dd4a7672c11c284a76200794ecf054141a21a1c30704f0fcaa273</code></details></article><article class="dl-row" data-cats="shader-tools" data-text="Le Petit Editeur GLSL Shader tool A live-coding shader editor: multi-pass, Shadertoy compatible, automatic sliders and video export. Multi-pass Code golfing MP4 export"><img src="assets/img/plugins/petit-editeur-glsl/icon.png" alt="" width="56" height="56" loading="lazy">
+  <div><h3><a href="shader-tools/petit-editeur-glsl.html">Le Petit Editeur GLSL</a></h3><p>Live-coding, multi-pass shaders and video export.</p></div>
+  <p class="ver"><b>0.1.18</b>158.5 MB</p>
+  <a class="btn btn-ghost btn-sm" href="https://github.com/MetaGLSL3/Arpe/releases/download/petit-editeur-glsl-v0.1.18/PetitEditeurGLSL-Setup-0.1.18.exe" download aria-label="Download Le Petit Editeur GLSL"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4v11M7 11l5 5 5-5M5 20h14"/></svg> Download</a><details><summary>Checksum (SHA-256)</summary><code>47b4d25b40437f067edda61de9592133bf7e3fc8dd88143a5b664624d9c4ee6e</code></details></article><article class="dl-row" data-cats="shader-tools" data-text="Videotoy Shader tool Turn Shadertoy-style shaders into video and animated images, frame by frame. GLSL · WGSL · HLSL Deterministic Video export"><img src="assets/img/plugins/videotoy/icon.png" alt="" width="56" height="56" loading="lazy">
+  <div><h3><a href="shader-tools/videotoy.html">Videotoy</a></h3><p>Turn shaders into video, frame by frame.</p></div>
+  <p class="ver"><b>2.4.1</b>34.5 MB</p>
+  <a class="btn btn-ghost btn-sm" href="https://github.com/MetaGLSL3/Arpe/releases/download/videotoy-v2.4.1/Videotoy-Setup-2.4.1.exe" download aria-label="Download Videotoy"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4v11M7 11l5 5 5-5M5 20h14"/></svg> Download</a><details><summary>Checksum (SHA-256)</summary><code>c1ce0705b856aea52d7d8cd6f8e25822c5a8816fe0ea2bf0b993c153b85f99e7</code></details></article><article class="dl-row" data-cats="shader-tools" data-text="Video Converter for Shaders Shader tool Export Shadertoy shaders to frame-perfect H.264 video, up to 8K, with sound. H.264 + AAC Up to 8K Batch export"><img src="assets/img/plugins/video-converter/icon.png" alt="" width="56" height="56" loading="lazy">
+  <div><h3><a href="shader-tools/video-converter.html">Video Converter for Shaders</a></h3><p>Export Shadertoy shaders to MP4, up to 8K. <a href="https://github.com/MetaGLSL3/Arpe/releases/download/video-converter-v3.0.0/Vcfs-relink-kit-3.0.0.zip" download>Relink kit for the LGPL libraries (zip)</a></p></div>
+  <p class="ver"><b>3.0.0</b>27.6 MB</p>
+  <a class="btn btn-ghost btn-sm" href="https://github.com/MetaGLSL3/Arpe/releases/download/video-converter-v3.0.0/Vcfs.exe" download aria-label="Download Video Converter for Shaders"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4v11M7 11l5 5 5-5M5 20h14"/></svg> Download</a><details><summary>Checksum (SHA-256)</summary><code>03b294440009230251243fcfa2a6a37adc46b2bfbabcec97fbb863bed80c547d</code></details></article></div><div data-group><h2 class="dl-cat">Games</h2><article class="dl-row" data-cats="games" data-text="Abuse Game A native Windows 11 port of the 1995 run-and-gun classic, with a level editor and network play. Classic Level editor Multiplayer"><img src="assets/img/plugins/abuse/icon.png" alt="" width="56" height="56" loading="lazy">
+  <div><h3><a href="games/abuse.html">Abuse</a></h3><p>The 1995 run-and-gun classic, native on Windows 11. <a href="https://github.com/MetaGLSL3/Arpe/releases/download/abuse-v0.9.0/abuse-0.9.0-win64.zip" download>Portable version (zip)</a></p></div>
+  <p class="ver"><b>0.9.0</b>6.7 MB</p>
+  <a class="btn btn-ghost btn-sm" href="https://github.com/MetaGLSL3/Arpe/releases/download/abuse-v0.9.0/abuse-0.9.0-setup.exe" download aria-label="Download Abuse"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4v11M7 11l5 5 5-5M5 20h14"/></svg> Download</a><details><summary>Checksum (SHA-256)</summary><code>b7b0d4636ca89d45a07e1b85b1dcacbc8f0f7761a609e8e1aa1d0842fe9af89e</code></details></article></div><div data-group><h2 class="dl-cat">Windows Utilities</h2><article class="dl-row" data-cats="windows-utilities" data-text="NumisEuro Utility A fully offline manager for your euro coin collection: photos, completeness matrix, wishlist and dashboard. Coin collection Offline 4 languages"><img src="assets/img/plugins/numiseuro/icon.png" alt="" width="56" height="56" loading="lazy">
+  <div><h3><a href="windows-utilities/numiseuro.html">NumisEuro</a></h3><p>Keep track of your euro coin collection, offline. <a href="https://github.com/MetaGLSL3/Arpe/releases/download/numiseuro-v5.0.0/NumisEuro-5.0.0-portable.zip" download>Portable version (zip)</a></p></div>
+  <p class="ver"><b>5.0.0</b>3 MB</p>
+  <a class="btn btn-ghost btn-sm" href="https://github.com/MetaGLSL3/Arpe/releases/download/numiseuro-v5.0.0/NumisEuro-5.0.0-setup.exe" download aria-label="Download NumisEuro"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4v11M7 11l5 5 5-5M5 20h14"/></svg> Download</a><details><summary>Checksum (SHA-256)</summary><code>0aedc907c264deaf431266b01ba08290924d8d2136515b67de9f906d2f1a35ee</code></details></article><article class="dl-row" data-cats="windows-utilities" data-text="Sophia for Windows 11 Utility A native Windows 11 app to tune privacy, interface, gaming and security with 97 reversible tweaks. 97 tweaks Reversible Offline"><img src="assets/img/plugins/sophia-win11/icon.png" alt="" width="56" height="56" loading="lazy">
+  <div><h3><a href="windows-utilities/sophia-win11.html">Sophia for Windows 11</a></h3><p>97 reversible tweaks for Windows 11.</p></div>
+  <p class="ver"><b>1.2.0.0</b>76.1 MB</p>
+  <a class="btn btn-ghost btn-sm" href="https://github.com/MetaGLSL3/Arpe/releases/download/sophia-win11-v1.2.0.0/SophiaWin11-Setup.exe" download aria-label="Download Sophia for Windows 11"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4v11M7 11l5 5 5-5M5 20h14"/></svg> Download</a><details><summary>Checksum (SHA-256)</summary><code>6a7237750d14ab1434d33bb9ce14d58aa82463bf98e1eb8e827dfe323570e93d</code></details></article><article class="dl-row" data-cats="windows-utilities" data-text="MarkDown Editor Utility A fast, native Markdown editor and viewer with a clean rendered view. Portable, offline, no telemetry. Portable Light and dark Offline"><img src="assets/img/plugins/markdown-editor/icon.png" alt="" width="56" height="56" loading="lazy">
+  <div><h3><a href="windows-utilities/markdown-editor.html">MarkDown Editor</a></h3><p>Read and write Markdown files. Nothing to install.</p></div>
+  <p class="ver"><b>0.9.0</b>69.7 MB</p>
+  <a class="btn btn-ghost btn-sm" href="https://github.com/MetaGLSL3/Arpe/releases/download/markdown-editor-v0.9.0/MarkDownEditor-portable-win-x64.zip" download aria-label="Download MarkDown Editor"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4v11M7 11l5 5 5-5M5 20h14"/></svg> Download</a><details><summary>Checksum (SHA-256)</summary><code>e2c2ee39b394b208de2ca03a953cfb33e7efe0cf83e4c5aada98e0c6dff54db0</code></details></article><article class="dl-row" data-cats="windows-utilities" data-text="NothingEarPC Utility Control your Nothing Ear (2) from Windows 11: noise control, equalizer, gestures and battery. Noise control Equalizer Unofficial"><img src="assets/img/plugins/nothingearpc/icon.png" alt="" width="56" height="56" loading="lazy">
+  <div><h3><a href="windows-utilities/nothingearpc.html">NothingEarPC</a></h3><p>Control your Nothing Ear (2) from your PC. <a href="https://github.com/MetaGLSL3/Arpe/releases/download/nothingearpc-v0.2.0/NothingEarPC-0.2.0-portable-win64.zip" download>Portable version (zip)</a></p></div>
+  <p class="ver"><b>0.2.0</b>37.4 MB</p>
+  <a class="btn btn-ghost btn-sm" href="https://github.com/MetaGLSL3/Arpe/releases/download/nothingearpc-v0.2.0/NothingEarPC-0.2.0-setup-win64.exe" download aria-label="Download NothingEarPC"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4v11M7 11l5 5 5-5M5 20h14"/></svg> Download</a><details><summary>Checksum (SHA-256)</summary><code>d5308c71b73451b17d63118a5bf330eab923ac8deec0e50a8d6b91f5c083e238</code></details></article></div>
+  <p class="none" hidden>Nothing matches. Try another word, or choose All.</p>
+</div></section>
 
-<section class="section" style="padding-top:16px" id="list">
-  <div class="wrap" style="max-width:980px">
-    <div class="callout reveal" style="--accent:#6C4CFF"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l9 16H3z"/><path d="M12 10v4M12 17h.01"/></svg><div><p><b>Windows may show a security prompt the first time you run an installer.</b> This is expected: the installers are not digitally signed, so Windows does not recognise the publisher yet.</p><p>It takes two clicks to continue — <a href="install.html#smartscreen"><b>here is exactly what to do</b></a>.</p></div></div>
-    <div class="dl-list">
-<h2 class="dl-cat" style="margin:36px 0 12px">Audio Plugins</h2>
-      <article class="dl-row reveal" style="--c:#FF5C8A;--on:#fff;--accent-text:#14121F">
-        <img class="ico" src="assets/img/plugins/arpevst-pro/icon.png" alt="" width="72" height="72" loading="lazy">
-        <div>
-          <h2><a href="audio-plugins/arpevst-pro.html">ArpeVST</a></h2>
-          <p>Give it a chord progression. It plays everything else — voices, arpeggio, solo, bass, comping and drums.</p>
-          <div class="dl-meta"><span><b>v2.2.0</b></span><span>10.6 MB</span><span>Instrument</span><span>VST3 + standalone</span></div>
-          <details><summary>Checksum (SHA-256)</summary><div class="hash">c2a95c8bf25049b830c0bb209284bcf9b389788c882a14184f24ebfceb80ddd3</div></details>
-        </div>
-        <div class="dl-act">
-          <a class="btn btn-acc" href="https://github.com/MetaGLSL3/Arpe/releases/download/arpevst-v2.2.0/ArpeVSTPro-2.2.0-Setup.exe" download><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12m0 0l-5-5m5 5l5-5M4 20h16"/></svg> Download</a>
-          <a class="btn btn-line btn-sm" href="audio-plugins/arpevst-pro.html">Details</a>
-        </div>
-      </article>
-      <article class="dl-row reveal" style="--c:#2ED3C6;--on:#14121F;--accent-text:#14121F">
-        <img class="ico" src="assets/img/plugins/arpesynth-pro/icon.png" alt="" width="72" height="72" loading="lazy">
-        <div>
-          <h2><a href="audio-plugins/arpesynth-pro.html">ArpeSynth</a></h2>
-          <p>A wavetable synth with an arpeggiator and 5,000 factory sounds, ready to play.</p>
-          <div class="dl-meta"><span><b>v1.0.1</b></span><span>10.6 MB</span><span>Instrument</span><span>VST3 + standalone</span></div>
-          <details><summary>Checksum (SHA-256)</summary><div class="hash">6398b060485d44b247e938498c0103369f518ace1d4531f8c0b83edf5de5d45a</div></details>
-        </div>
-        <div class="dl-act">
-          <a class="btn btn-acc" href="https://github.com/MetaGLSL3/Arpe/releases/download/arpesynth-v1.0.1/ArpeSynthVSTPro-1.0.1-Setup.exe" download><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12m0 0l-5-5m5 5l5-5M4 20h16"/></svg> Download</a>
-          <a class="btn btn-line btn-sm" href="audio-plugins/arpesynth-pro.html">Details</a>
-        </div>
-      </article>
-      <article class="dl-row reveal" style="--c:#FFB020;--on:#14121F;--accent-text:#14121F">
-        <img class="ico" src="assets/img/plugins/arpeprothet-pro/icon.png" alt="" width="72" height="72" loading="lazy">
-        <div>
-          <h2><a href="audio-plugins/arpeprothet-pro.html">ArpeProthet</a></h2>
-          <p>An 8-voice vector synthesizer with a joystick that can move on its own.</p>
-          <div class="dl-meta"><span><b>v1.0.1</b></span><span>10 MB</span><span>Instrument</span><span>VST3 + standalone</span></div>
-          <details><summary>Checksum (SHA-256)</summary><div class="hash">6304837f2979ded155103e92765d56d65e3510d76737a45a82afc622d4072b8f</div></details>
-        </div>
-        <div class="dl-act">
-          <a class="btn btn-acc" href="https://github.com/MetaGLSL3/Arpe/releases/download/arpeprothet-v1.0.1/ArpeProthetVSTPro-1.0.1-Setup.exe" download><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12m0 0l-5-5m5 5l5-5M4 20h16"/></svg> Download</a>
-          <a class="btn btn-line btn-sm" href="audio-plugins/arpeprothet-pro.html">Details</a>
-        </div>
-      </article>
-      <article class="dl-row reveal" style="--c:#3C78EC;--on:#fff;--accent-text:#14121F">
-        <img class="ico" src="assets/img/plugins/arpesid-pro/icon.png" alt="" width="72" height="72" loading="lazy">
-        <div>
-          <h2><a href="audio-plugins/arpesid-pro.html">ArpeSID</a></h2>
-          <p>The classic 8-bit sound chip, emulated cycle by cycle, with 5,200 presets and a chip arpeggiator.</p>
-          <div class="dl-meta"><span><b>v1.0.0</b></span><span>10.2 MB</span><span>Instrument</span><span>VST3 + standalone</span></div>
-          <details><summary>Checksum (SHA-256)</summary><div class="hash">acdbb267990c083dccfb27fab8cab8e819242fc33e9d4f063f105df10af5a62f</div></details>
-        </div>
-        <div class="dl-act">
-          <a class="btn btn-acc" href="https://github.com/MetaGLSL3/Arpe/releases/download/arpesid-v1.0.0/ArpeSIDVSTPro-1.0.0-Setup.exe" download><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12m0 0l-5-5m5 5l5-5M4 20h16"/></svg> Download</a>
-          <a class="btn btn-line btn-sm" href="audio-plugins/arpesid-pro.html">Details</a>
-        </div>
-      </article>
-      <article class="dl-row reveal" style="--c:#EF5A1F;--on:#fff;--accent-text:#14121F">
-        <img class="ico" src="assets/img/plugins/arpetechdrums-pro/icon.png" alt="" width="72" height="72" loading="lazy">
-        <div>
-          <h2><a href="audio-plugins/arpetechdrums-pro.html">ArpeTechDrums</a></h2>
-          <p>A 16-pad drum machine for techno and trance with 1,200 sounds, a sequencer and song mode.</p>
-          <div class="dl-meta"><span><b>v1.0.1</b></span><span>256 MB · includes the full sound library</span><span>Instrument</span><span>VST3 + standalone</span></div>
-          <details><summary>Checksum (SHA-256)</summary><div class="hash">f4d4710cf522a8b1a35e7ad17d1583084124f5be67c55bb422e26e9309bb9472</div></details>
-        </div>
-        <div class="dl-act">
-          <a class="btn btn-acc" href="https://github.com/MetaGLSL3/Arpe/releases/download/arpetechdrums-v1.0.1/ArpeTechDrumsVSTPro-1.0.1-Setup.exe" download><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12m0 0l-5-5m5 5l5-5M4 20h16"/></svg> Download</a>
-          <a class="btn btn-line btn-sm" href="audio-plugins/arpetechdrums-pro.html">Details</a>
-        </div>
-      </article>
-      <article class="dl-row reveal" style="--c:#A24CFF;--on:#fff;--accent-text:#14121F">
-        <img class="ico" src="assets/img/plugins/arpeseqlfo-pro/icon.png" alt="" width="72" height="72" loading="lazy">
-        <div>
-          <h2><a href="audio-plugins/arpeseqlfo-pro.html">ArpeSeqLFO</a></h2>
-          <p>Three tempo-synced lanes that move your delay, filter and stereo position in small steps.</p>
-          <div class="dl-meta"><span><b>v1.0.0</b></span><span>9.5 MB</span><span>Effect</span><span>VST3 + standalone</span></div>
-          <details><summary>Checksum (SHA-256)</summary><div class="hash">376a970b7114543d330a7cfe2b13bf7b0b87fe23ce3353b8bbb9e18e933935c5</div></details>
-        </div>
-        <div class="dl-act">
-          <a class="btn btn-acc" href="https://github.com/MetaGLSL3/Arpe/releases/download/arpeseqlfo-v1.0.0/ArpeSeqLFOVSTPro-1.0.0-Setup.exe" download><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12m0 0l-5-5m5 5l5-5M4 20h16"/></svg> Download</a>
-          <a class="btn btn-line btn-sm" href="audio-plugins/arpeseqlfo-pro.html">Details</a>
-        </div>
-      </article>
-      <article class="dl-row reveal" style="--c:#B6F000;--on:#14121F;--accent-text:#14121F">
-        <img class="ico" src="assets/img/plugins/arpedubstep-pro/icon.png" alt="" width="72" height="72" loading="lazy">
-        <div>
-          <h2><a href="audio-plugins/arpedubstep-pro.html">ArpeDubstep</a></h2>
-          <p>A neurofunk and dubstep bass synth with a pure mono sub, a wavetable body and one AGGRO knob.</p>
-          <div class="dl-meta"><span><b>v1.0.1</b></span><span>8.8 MB</span><span>Instrument</span><span>VST3 + standalone</span></div>
-          <details><summary>Checksum (SHA-256)</summary><div class="hash">0430aeae39f478f69c0f3e6bdb842cee07703adf3b44d6f8d3f2159dc351166e</div></details>
-        </div>
-        <div class="dl-act">
-          <a class="btn btn-acc" href="https://github.com/MetaGLSL3/Arpe/releases/download/arpedubstep-v1.0.1/ArpeDubstepVSTPro-1.0.1-Setup.exe" download><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12m0 0l-5-5m5 5l5-5M4 20h16"/></svg> Download</a>
-          <a class="btn btn-line btn-sm" href="audio-plugins/arpedubstep-pro.html">Details</a>
-        </div>
-      </article>
-      <article class="dl-row reveal" style="--c:#1FD18B;--on:#14121F;--accent-text:#14121F">
-        <img class="ico" src="assets/img/plugins/arpemaster-pro/icon.png" alt="" width="72" height="72" loading="lazy">
-        <div>
-          <h2><a href="audio-plugins/arpemaster-pro.html">ArpeMaster</a></h2>
-          <p>A complete mastering chain with a true-peak limiter, loudness meters and a reference track.</p>
-          <div class="dl-meta"><span><b>v1.2.0</b></span><span>9.7 MB</span><span>Effect</span><span>VST3 + standalone</span></div>
-          <details><summary>Checksum (SHA-256)</summary><div class="hash">3ac0477a41a53db820e032043e13c1765120bdd699f090ad559312f4a092b1df</div></details>
-        </div>
-        <div class="dl-act">
-          <a class="btn btn-acc" href="https://github.com/MetaGLSL3/Arpe/releases/download/arpemaster-v1.2.0/ArpeMasterVSTPro-1.2.0-Setup.exe" download><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12m0 0l-5-5m5 5l5-5M4 20h16"/></svg> Download</a>
-          <a class="btn btn-line btn-sm" href="audio-plugins/arpemaster-pro.html">Details</a>
-        </div>
-      </article>
-      <article class="dl-row reveal" style="--c:#38B4FF;--on:#14121F;--accent-text:#14121F">
-        <img class="ico" src="assets/img/plugins/arpepads-pro/icon.png" alt="" width="72" height="72" loading="lazy">
-        <div>
-          <h2><a href="audio-plugins/arpepads-pro.html">ArpePADS</a></h2>
-          <p>A pad synth that blends wavetables with grains, with an arpeggiator, a step sequencer and wide ambient effects.</p>
-          <div class="dl-meta"><span><b>v1.0.0</b></span><span>5.1 MB</span><span>Instrument</span><span>VST3 + standalone</span></div>
-          <details><summary>Checksum (SHA-256)</summary><div class="hash">1e7591873caab7e4a240689fc7f21c7a683334e7f437c0ca9ba9d35afc0e09d5</div></details>
-        </div>
-        <div class="dl-act">
-          <a class="btn btn-acc" href="https://github.com/MetaGLSL3/Arpe/releases/download/arpepads-v1.0.0/ArpePADSVSTPro-1.0.0-Setup.exe" download><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12m0 0l-5-5m5 5l5-5M4 20h16"/></svg> Download</a>
-          <a class="btn btn-line btn-sm" href="audio-plugins/arpepads-pro.html">Details</a>
-        </div>
-      </article>
-      <article class="dl-row reveal" style="--c:#B6FF00;--on:#14121F;--accent-text:#14121F">
-        <img class="ico" src="assets/img/plugins/arpewobble/icon.png" alt="" width="72" height="72" loading="lazy">
-        <div>
-          <h2><a href="audio-plugins/arpewobble.html">ArpeWobble</a></h2>
-          <p>A dubstep bass synth that talks, with a vowel filter and a rhythm chosen step by step.</p>
-          <div class="dl-meta"><span><b>v1.0.0</b></span><span>3.8 MB</span><span>Instrument</span><span>VST3 + standalone</span></div>
-          <details><summary>Checksum (SHA-256)</summary><div class="hash">9b4b9343c41337d5752acf2c783108cc4fba6f5df7159ff054f61918e49dd69f</div></details>
-        </div>
-        <div class="dl-act">
-          <a class="btn btn-acc" href="https://github.com/MetaGLSL3/Arpe/releases/download/arpewobble-v1.0.0/ArpeWobble-1.0.0-Setup.exe" download><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12m0 0l-5-5m5 5l5-5M4 20h16"/></svg> Download</a>
-          <a class="btn btn-line btn-sm" href="audio-plugins/arpewobble.html">Details</a>
-        </div>
-      </article>
-      <article class="dl-row reveal" style="--c:#6FA8FF;--on:#14121F;--accent-text:#14121F">
-        <img class="ico" src="assets/img/plugins/arpefm/icon.png" alt="" width="72" height="72" loading="lazy">
-        <div>
-          <h2><a href="audio-plugins/arpefm.html">ArpeFM</a></h2>
-          <p>A six-operator FM synth with 32 algorithms, an arpeggiator and 256 presets.</p>
-          <div class="dl-meta"><span><b>v1.0.0</b></span><span>4.4 MB</span><span>Instrument</span><span>VST3 + standalone</span></div>
-          <details><summary>Checksum (SHA-256)</summary><div class="hash">ce20e666e273d5dc4bca51c8d78b4d22ed1f70e5c077b5c3801a7bc793e75051</div></details>
-        </div>
-        <div class="dl-act">
-          <a class="btn btn-acc" href="https://github.com/MetaGLSL3/Arpe/releases/download/arpefm-v1.0.0/ArpeFM-1.0.0-Setup.exe" download><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12m0 0l-5-5m5 5l5-5M4 20h16"/></svg> Download</a>
-          <a class="btn btn-line btn-sm" href="audio-plugins/arpefm.html">Details</a>
-        </div>
-      </article>
-      <article class="dl-row reveal" style="--c:#D9824F;--on:#14121F;--accent-text:#14121F">
-        <img class="ico" src="assets/img/plugins/arpemodular/icon.png" alt="" width="72" height="72" loading="lazy">
-        <div>
-          <h2><a href="audio-plugins/arpemodular.html">ArpeModular</a></h2>
-          <p>A modular synth with 24 slots, 96 virtual cables, 8 macros and 200 presets.</p>
-          <div class="dl-meta"><span><b>v1.0.0</b></span><span>3.8 MB</span><span>Instrument</span><span>VST3 + standalone</span></div>
-          <details><summary>Checksum (SHA-256)</summary><div class="hash">48cd067a6872e90aa230c3a56535c28998b731c1c890f5c34ed1473ca8a445b5</div></details>
-        </div>
-        <div class="dl-act">
-          <a class="btn btn-acc" href="https://github.com/MetaGLSL3/Arpe/releases/download/arpemodular-v1.0.0/ArpeModular-1.0.0-Setup.exe" download><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12m0 0l-5-5m5 5l5-5M4 20h16"/></svg> Download</a>
-          <a class="btn btn-line btn-sm" href="audio-plugins/arpemodular.html">Details</a>
-        </div>
-      </article>
-      <article class="dl-row reveal" style="--c:#6FA8FF;--on:#14121F;--accent-text:#14121F">
-        <img class="ico" src="assets/img/plugins/arpetrance/icon.png" alt="" width="72" height="72" loading="lazy">
-        <div>
-          <h2><a href="audio-plugins/arpetrance.html">ArpeTrance</a></h2>
-          <p>A trance synth with three supersaw layers, a 32-step gate, an arpeggiator and 512 presets.</p>
-          <div class="dl-meta"><span><b>v1.0.1</b></span><span>3.7 MB</span><span>Instrument</span><span>VST3 + standalone</span></div>
-          <details><summary>Checksum (SHA-256)</summary><div class="hash">e558774bbe2725976a15e3569801b2f018fba39a771d7064fd5c0f1b958342c3</div></details>
-        </div>
-        <div class="dl-act">
-          <a class="btn btn-acc" href="https://github.com/MetaGLSL3/Arpe/releases/download/arpetrance-v1.0.1/ArpeTrance-1.0.1-Setup.exe" download><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12m0 0l-5-5m5 5l5-5M4 20h16"/></svg> Download</a>
-          <a class="btn btn-line btn-sm" href="audio-plugins/arpetrance.html">Details</a>
-        </div>
-      </article>
-      <article class="dl-row reveal" style="--c:#F2A93B;--on:#14121F;--accent-text:#14121F">
-        <img class="ico" src="assets/img/plugins/arperumble/icon.png" alt="" width="72" height="72" loading="lazy">
-        <div>
-          <h2><a href="audio-plugins/arperumble.html">ArpeRumble</a></h2>
-          <p>A techno kick and rumble generator with a step sequencer, ducking and a mono low end.</p>
-          <div class="dl-meta"><span><b>v1.0.0</b></span><span>5.7 MB</span><span>Instrument</span><span>VST3 + standalone</span></div>
-          <details><summary>Checksum (SHA-256)</summary><div class="hash">e1f40fa7f1befb21fdfc0224998089a3a10a8a54ce2cbf427f06c6bcae417699</div></details>
-        </div>
-        <div class="dl-act">
-          <a class="btn btn-acc" href="https://github.com/MetaGLSL3/Arpe/releases/download/arperumble-v1.0.0/ArpeRumble-1.0.0-Setup.exe" download><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12m0 0l-5-5m5 5l5-5M4 20h16"/></svg> Download</a>
-          <a class="btn btn-line btn-sm" href="audio-plugins/arperumble.html">Details</a>
-        </div>
-      </article>
-      <article class="dl-row reveal" style="--c:#3FD0F0;--on:#14121F;--accent-text:#14121F">
-        <img class="ico" src="assets/img/plugins/arpeacid/icon.png" alt="" width="72" height="72" loading="lazy">
-        <div>
-          <h2><a href="audio-plugins/arpeacid.html">ArpeAcid</a></h2>
-          <p>A monophonic acid bass synth with a resonant filter, accent and slide, and a 16-step sequencer.</p>
-          <div class="dl-meta"><span><b>v1.0.0</b></span><span>31.8 MB</span><span>Instrument</span><span>VST3 + standalone</span></div>
-          <details><summary>Checksum (SHA-256)</summary><div class="hash">64a8a250a89084cb23a20ec836ba14b127bc5f723018ff62e9a380534fbcde0b</div></details>
-        </div>
-        <div class="dl-act">
-          <a class="btn btn-acc" href="https://github.com/MetaGLSL3/Arpe/releases/download/arpeacid-v1.0.0/ArpeAcid-1.0.0-Setup.exe" download><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12m0 0l-5-5m5 5l5-5M4 20h16"/></svg> Download</a>
-          <a class="btn btn-line btn-sm" href="audio-plugins/arpeacid.html">Details</a>
-        </div>
-      </article>
-      <article class="dl-row reveal" style="--c:#E64CC0;--on:#fff;--accent-text:#14121F">
-        <img class="ico" src="assets/img/plugins/arpewave/icon.png" alt="" width="72" height="72" loading="lazy">
-        <div>
-          <h2><a href="audio-plugins/arpewave.html">ArpeWave</a></h2>
-          <p>A wavetable synth with additive, granular and sampler engines, a table editor and 384 presets.</p>
-          <div class="dl-meta"><span><b>v1.1.0</b></span><span>47.8 MB</span><span>Instrument</span><span>VST3 + standalone</span></div>
-          <details><summary>Checksum (SHA-256)</summary><div class="hash">45efdf7b4fabfffd140f51b5294e46e8d0a63c076961ea32c97e7c86900e0a5d</div></details>
-        </div>
-        <div class="dl-act">
-          <a class="btn btn-acc" href="https://github.com/MetaGLSL3/Arpe/releases/download/arpewave-v1.1.0/ArpeWave-1.1.0-Setup.exe" download><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12m0 0l-5-5m5 5l5-5M4 20h16"/></svg> Download</a>
-          <a class="btn btn-line btn-sm" href="audio-plugins/arpewave.html">Details</a>
-        </div>
-      </article>
-      <article class="dl-row reveal" style="--c:#3D8FE0;--on:#14121F;--accent-text:#14121F">
-        <img class="ico" src="assets/img/plugins/psyrevolution/icon.png" alt="" width="72" height="72" loading="lazy">
-        <div>
-          <h2><a href="audio-plugins/psyrevolution.html">PsyRevolution</a></h2>
-          <p>A psytrance groovebox with a tuned kick, a rolling bass, an acid line and a stereo trance gate, locked to your tempo.</p>
-          <div class="dl-meta"><span><b>v1.0.0</b></span><span>30.6 MB</span><span>Instrument</span><span>VST3 + standalone</span></div>
-          <details><summary>Checksum (SHA-256)</summary><div class="hash">d5ff7059cfc6393f63c43731c60c7ab3c18662105e565753ffe4b341d02b637e</div></details>
-        </div>
-        <div class="dl-act">
-          <a class="btn btn-acc" href="https://github.com/MetaGLSL3/Arpe/releases/download/psyrevolution-v1.0.0/PsyRevolution-1.0.0-Setup.exe" download><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12m0 0l-5-5m5 5l5-5M4 20h16"/></svg> Download</a>
-          <a class="btn btn-line btn-sm" href="audio-plugins/psyrevolution.html">Details</a>
-        </div>
-      </article>
-      <article class="dl-row reveal" style="--c:#70D6F0;--on:#14121F;--accent-text:#14121F">
-        <img class="ico" src="assets/img/plugins/hybridsynth/icon.png" alt="" width="72" height="72" loading="lazy">
-        <div>
-          <h2><a href="audio-plugins/hybridsynth.html">HybridSynth</a></h2>
-          <p>A polyphonic hybrid synth with three oscillators for wavetables, samples, granular clouds, SFZ multi-samples and spectral resynthesis, a table editor, an arpeggiator, a clip sequencer, MIDI output, ten effects, MPE and 256 presets.</p>
-          <div class="dl-meta"><span><b>v2.0.0</b></span><span>292.9 MB</span><span>Instrument</span><span>VST3 + standalone</span></div>
-          <details><summary>Checksum (SHA-256)</summary><div class="hash">aaea12af6c7ac03ec9e3d19a8a304949c7e8a6663979c4e7449e05df5c1dd898</div></details>
-        </div>
-        <div class="dl-act">
-          <a class="btn btn-acc" href="https://github.com/MetaGLSL3/Arpe/releases/download/hybridsynth-v2.0.0/HybridSynth-2.0.0-Setup.exe" download><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12m0 0l-5-5m5 5l5-5M4 20h16"/></svg> Download</a>
-          <a class="btn btn-line btn-sm" href="audio-plugins/hybridsynth.html">Details</a>
-        </div>
-      </article>
-      <article class="dl-row reveal" style="--c:#E0562E;--on:#14121F;--accent-text:#14121F">
-        <img class="ico" src="assets/img/plugins/arperiser/icon.png" alt="" width="72" height="72" loading="lazy">
-        <div>
-          <h2><a href="audio-plugins/arperiser.html">ArpeRiser</a></h2>
-          <p>A transition instrument that builds risers, downlifters, impacts and sweeps from pure synthesis.</p>
-          <div class="dl-meta"><span><b>v1.0.1</b></span><span>3.7 MB</span><span>Instrument</span><span>VST3 + standalone</span></div>
-          <details><summary>Checksum (SHA-256)</summary><div class="hash">1e47bc7afbccfad341cbfbfe3317a141745b8ad0260fa9bd8026a45f62a976da</div></details>
-        </div>
-        <div class="dl-act">
-          <a class="btn btn-acc" href="https://github.com/MetaGLSL3/Arpe/releases/download/arperiser-v1.0.1/ArpeRiser-1.0.1-Setup.exe" download><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12m0 0l-5-5m5 5l5-5M4 20h16"/></svg> Download</a>
-          <a class="btn btn-line btn-sm" href="audio-plugins/arperiser.html">Details</a>
-        </div>
-      </article>
-      <article class="dl-row reveal" style="--c:#FF9D1C;--on:#14121F;--accent-text:#14121F">
-        <img class="ico" src="assets/img/plugins/arpestudio/icon.png" alt="" width="72" height="72" loading="lazy">
-        <div>
-          <h2><a href="audio-plugins/arpestudio.html">ArpeStudio</a></h2>
-          <p>A four-part electronic instrument that turns a key and scale into a playable arrangement of drums, acid bass and chord stabs.</p>
-          <div class="dl-meta"><span><b>v1.0.0</b></span><span>6.7 MB</span><span>Instrument</span><span>VST3 + standalone</span></div>
-          <details><summary>Checksum (SHA-256)</summary><div class="hash">6b9e00faca0ef7f9975640a98d0624149bf81a95780a9ff85dbdfab06a7c4822</div></details>
-        </div>
-        <div class="dl-act">
-          <a class="btn btn-acc" href="https://github.com/MetaGLSL3/Arpe/releases/download/arpestudio-v1.0.0/ArpeStudio-1.0.0-Setup.exe" download><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12m0 0l-5-5m5 5l5-5M4 20h16"/></svg> Download</a>
-          <a class="btn btn-line btn-sm" href="audio-plugins/arpestudio.html">Details</a>
-        </div>
-      </article>
-<h2 class="dl-cat" style="margin:36px 0 12px">Windows Utilities</h2>
-      <article class="dl-row reveal" style="--c:#D9B35A;--on:#14121F;--accent-text:#14121F">
-        <img class="ico" src="assets/img/plugins/numiseuro/icon.png" alt="" width="72" height="72" loading="lazy">
-        <div>
-          <h2><a href="windows-utilities/numiseuro.html">NumisEuro</a></h2>
-          <p>A fully offline manager for your euro coin collection: photos, completeness matrix, wishlist and dashboard.</p>
-          <div class="dl-meta"><span><b>v5.0.0</b></span><span>3 MB</span><span>Utility</span><span>Windows app</span></div>
-          <details><summary>Checksum (SHA-256)</summary><div class="hash">0aedc907c264deaf431266b01ba08290924d8d2136515b67de9f906d2f1a35ee</div></details>
-        </div>
-        <div class="dl-act">
-          <a class="btn btn-acc" href="https://github.com/MetaGLSL3/Arpe/releases/download/numiseuro-v5.0.0/NumisEuro-5.0.0-setup.exe" download><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12m0 0l-5-5m5 5l5-5M4 20h16"/></svg> Download</a>
-          <a class="btn btn-line btn-sm" href="windows-utilities/numiseuro.html">Details</a>
-        </div>
-      </article>
-      <article class="dl-row reveal" style="--c:#D4AF37;--on:#14121F;--accent-text:#14121F">
-        <img class="ico" src="assets/img/plugins/sophia-win11/icon.png" alt="" width="72" height="72" loading="lazy">
-        <div>
-          <h2><a href="windows-utilities/sophia-win11.html">Sophia for Windows 11</a></h2>
-          <p>A native Windows 11 app to tune privacy, interface, gaming and security with 97 reversible tweaks.</p>
-          <div class="dl-meta"><span><b>v1.2.0.0</b></span><span>76.1 MB</span><span>Utility</span><span>Windows app</span></div>
-          <details><summary>Checksum (SHA-256)</summary><div class="hash">6a7237750d14ab1434d33bb9ce14d58aa82463bf98e1eb8e827dfe323570e93d</div></details>
-        </div>
-        <div class="dl-act">
-          <a class="btn btn-acc" href="https://github.com/MetaGLSL3/Arpe/releases/download/sophia-win11-v1.2.0.0/SophiaWin11-Setup.exe" download><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12m0 0l-5-5m5 5l5-5M4 20h16"/></svg> Download</a>
-          <a class="btn btn-line btn-sm" href="windows-utilities/sophia-win11.html">Details</a>
-        </div>
-      </article>
-      <article class="dl-row reveal" style="--c:#3B82F6;--on:#fff;--accent-text:#14121F">
-        <img class="ico" src="assets/img/plugins/markdown-editor/icon.png" alt="" width="72" height="72" loading="lazy">
-        <div>
-          <h2><a href="windows-utilities/markdown-editor.html">MarkDown Editor</a></h2>
-          <p>A fast, native Markdown editor and viewer with a clean rendered view. Portable, offline, no telemetry.</p>
-          <div class="dl-meta"><span><b>v0.9.0</b></span><span>69.7 MB</span><span>Utility</span><span>Windows app</span></div>
-          <details><summary>Checksum (SHA-256)</summary><div class="hash">e2c2ee39b394b208de2ca03a953cfb33e7efe0cf83e4c5aada98e0c6dff54db0</div></details>
-        </div>
-        <div class="dl-act">
-          <a class="btn btn-acc" href="https://github.com/MetaGLSL3/Arpe/releases/download/markdown-editor-v0.9.0/MarkDownEditor-portable-win-x64.zip" download><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12m0 0l-5-5m5 5l5-5M4 20h16"/></svg> Download</a>
-          <a class="btn btn-line btn-sm" href="windows-utilities/markdown-editor.html">Details</a>
-        </div>
-      </article>
-      <article class="dl-row reveal" style="--c:#E5E5E5;--on:#14121F;--accent-text:#14121F">
-        <img class="ico" src="assets/img/plugins/nothingearpc/icon.png" alt="" width="72" height="72" loading="lazy">
-        <div>
-          <h2><a href="windows-utilities/nothingearpc.html">NothingEarPC</a></h2>
-          <p>Control your Nothing Ear (2) from Windows 11: noise control, equalizer, gestures and battery.</p>
-          <div class="dl-meta"><span><b>v0.2.0</b></span><span>37.4 MB</span><span>Utility</span><span>Windows app</span></div>
-          <details><summary>Checksum (SHA-256)</summary><div class="hash">d5308c71b73451b17d63118a5bf330eab923ac8deec0e50a8d6b91f5c083e238</div></details>
-        </div>
-        <div class="dl-act">
-          <a class="btn btn-acc" href="https://github.com/MetaGLSL3/Arpe/releases/download/nothingearpc-v0.2.0/NothingEarPC-0.2.0-setup-win64.exe" download><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12m0 0l-5-5m5 5l5-5M4 20h16"/></svg> Download</a>
-          <a class="btn btn-line btn-sm" href="windows-utilities/nothingearpc.html">Details</a>
-        </div>
-      </article>
-<h2 class="dl-cat" style="margin:36px 0 12px">Shader &amp; Graphics Tools</h2>
-      <article class="dl-row reveal" style="--c:#C2813B;--on:#14121F;--accent-text:#14121F">
-        <img class="ico" src="assets/img/plugins/gladius/icon.png" alt="" width="72" height="72" loading="lazy">
-        <div>
-          <h2><a href="shader-tools/gladius.html">GLadius</a></h2>
-          <p>A live-coding editor for shaders, p5.js, PixiJS, Processing, py5 and raylib, with automatic sliders and video export.</p>
-          <div class="dl-meta"><span><b>v0.3.1</b></span><span>100.4 MB</span><span>Shader tool</span><span>Windows app</span></div>
-          <details><summary>Checksum (SHA-256)</summary><div class="hash">a06cf7422ed9bfb13a12966ced9bf77f51098fb67f50c3a8c36583b12c12f857</div></details>
-        </div>
-        <div class="dl-act">
-          <a class="btn btn-acc" href="https://github.com/MetaGLSL3/Arpe/releases/download/gladius-v0.3.1/GLadius-0.3.1-setup.exe" download><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12m0 0l-5-5m5 5l5-5M4 20h16"/></svg> Download</a>
-          <a class="btn btn-line btn-sm" href="shader-tools/gladius.html">Details</a>
-        </div>
-      </article>
-      <article class="dl-row reveal" style="--c:#2ED3C6;--on:#14121F;--accent-text:#14121F">
-        <img class="ico" src="assets/img/plugins/sliders-gl/icon.png" alt="" width="72" height="72" loading="lazy">
-        <div>
-          <h2><a href="shader-tools/sliders-gl.html">Sliders GL</a></h2>
-          <p>A Shadertoy-compatible GLSL editor with a Blender-style interface and precise uniform sliders.</p>
-          <div class="dl-meta"><span><b>v1.0.1</b></span><span>7.5 MB</span><span>Shader tool</span><span>Windows app</span></div>
-          <details><summary>Checksum (SHA-256)</summary><div class="hash">23747efd116dd4a7672c11c284a76200794ecf054141a21a1c30704f0fcaa273</div></details>
-        </div>
-        <div class="dl-act">
-          <a class="btn btn-acc" href="https://github.com/MetaGLSL3/Arpe/releases/download/sliders-gl-v1.0.1/Sliders.GL_1.0.1_x64-setup.exe" download><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12m0 0l-5-5m5 5l5-5M4 20h16"/></svg> Download</a>
-          <a class="btn btn-line btn-sm" href="shader-tools/sliders-gl.html">Details</a>
-        </div>
-      </article>
-      <article class="dl-row reveal" style="--c:#22C1B5;--on:#14121F;--accent-text:#14121F">
-        <img class="ico" src="assets/img/plugins/petit-editeur-glsl/icon.png" alt="" width="72" height="72" loading="lazy">
-        <div>
-          <h2><a href="shader-tools/petit-editeur-glsl.html">Le Petit Editeur GLSL</a></h2>
-          <p>A live-coding shader editor: multi-pass, Shadertoy compatible, automatic sliders and video export.</p>
-          <div class="dl-meta"><span><b>v0.1.18</b></span><span>158.5 MB</span><span>Shader tool</span><span>Windows app</span></div>
-          <details><summary>Checksum (SHA-256)</summary><div class="hash">47b4d25b40437f067edda61de9592133bf7e3fc8dd88143a5b664624d9c4ee6e</div></details>
-        </div>
-        <div class="dl-act">
-          <a class="btn btn-acc" href="https://github.com/MetaGLSL3/Arpe/releases/download/petit-editeur-glsl-v0.1.18/PetitEditeurGLSL-Setup-0.1.18.exe" download><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12m0 0l-5-5m5 5l5-5M4 20h16"/></svg> Download</a>
-          <a class="btn btn-line btn-sm" href="shader-tools/petit-editeur-glsl.html">Details</a>
-        </div>
-      </article>
-      <article class="dl-row reveal" style="--c:#7C5CFF;--on:#14121F;--accent-text:#14121F">
-        <img class="ico" src="assets/img/plugins/videotoy/icon.png" alt="" width="72" height="72" loading="lazy">
-        <div>
-          <h2><a href="shader-tools/videotoy.html">Videotoy</a></h2>
-          <p>Turn Shadertoy-style shaders into video and animated images, frame by frame.</p>
-          <div class="dl-meta"><span><b>v2.4.1</b></span><span>34.5 MB</span><span>Shader tool</span><span>Windows app</span></div>
-          <details><summary>Checksum (SHA-256)</summary><div class="hash">c1ce0705b856aea52d7d8cd6f8e25822c5a8816fe0ea2bf0b993c153b85f99e7</div></details>
-        </div>
-        <div class="dl-act">
-          <a class="btn btn-acc" href="https://github.com/MetaGLSL3/Arpe/releases/download/videotoy-v2.4.1/Videotoy-Setup-2.4.1.exe" download><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12m0 0l-5-5m5 5l5-5M4 20h16"/></svg> Download</a>
-          <a class="btn btn-line btn-sm" href="shader-tools/videotoy.html">Details</a>
-        </div>
-      </article>
-      <article class="dl-row reveal" style="--c:#FF8A3D;--on:#14121F;--accent-text:#14121F">
-        <img class="ico" src="assets/img/plugins/video-converter/icon.png" alt="" width="72" height="72" loading="lazy">
-        <div>
-          <h2><a href="shader-tools/video-converter.html">Video Converter for Shaders</a></h2>
-          <p>Export Shadertoy shaders to frame-perfect H.264 video, up to 8K, with sound.</p>
-          <div class="dl-meta"><span><b>v3.0.0</b></span><span>27.6 MB</span><span>Shader tool</span><span>Windows app</span></div>
-          <details><summary>Checksum (SHA-256)</summary><div class="hash">03b294440009230251243fcfa2a6a37adc46b2bfbabcec97fbb863bed80c547d</div></details>
-        </div>
-        <div class="dl-act">
-          <a class="btn btn-acc" href="https://github.com/MetaGLSL3/Arpe/releases/download/video-converter-v3.0.0/Vcfs.exe" download><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12m0 0l-5-5m5 5l5-5M4 20h16"/></svg> Download</a>
-          <a class="btn btn-line btn-sm" href="shader-tools/video-converter.html">Details</a>
-        </div>
-      </article>
-<h2 class="dl-cat" style="margin:36px 0 12px">Games</h2>
-      <article class="dl-row reveal" style="--c:#EF5A1F;--on:#14121F;--accent-text:#14121F">
-        <img class="ico" src="assets/img/plugins/abuse/icon.png" alt="" width="72" height="72" loading="lazy">
-        <div>
-          <h2><a href="games/abuse.html">Abuse</a></h2>
-          <p>A native Windows 11 port of the 1995 run-and-gun classic, with a level editor and network play.</p>
-          <div class="dl-meta"><span><b>v0.9.0</b></span><span>6.7 MB</span><span>Game</span><span>Windows game</span></div>
-          <details><summary>Checksum (SHA-256)</summary><div class="hash">b7b0d4636ca89d45a07e1b85b1dcacbc8f0f7761a609e8e1aa1d0842fe9af89e</div></details>
-        </div>
-        <div class="dl-act">
-          <a class="btn btn-acc" href="https://github.com/MetaGLSL3/Arpe/releases/download/abuse-v0.9.0/abuse-0.9.0-setup.exe" download><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12m0 0l-5-5m5 5l5-5M4 20h16"/></svg> Download</a>
-          <a class="btn btn-line btn-sm" href="games/abuse.html">Details</a>
-        </div>
-      </article>
-    </div>
-  </div>
-</section>
+<section class="section sand" id="verify"><div class="wrap plain">
+  <div><h2>Check your file</h2><p>Every download has a SHA-256 checksum, shown under its name on this page. If yours is the same, letter for letter, the file arrived intact and is the one published here.</p></div>
+  <div><p>Open PowerShell in the folder of the installer and run this, with the name of your file:</p>
+  <pre class="code" tabindex="0"><code>Get-FileHash .\ArpeVSTPro-2.2.0-Setup.exe -Algorithm SHA256</code></pre></div>
+</div></section>
 
-<section class="section alt">
-  <div class="wrap">
-    <div class="center"><span class="eyebrow">Before you download</span><h2>What you need.</h2></div>
-    <div class="features">
-      <div class="feature reveal"><div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 4h16v16H4zM4 9h16M9 4v16"/></svg></div><h3>Windows 10 or 11</h3><p>64-bit Windows. Audio plugins add both a VST3 plugin and a standalone application.</p></div>
-      <div class="feature reveal"><div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="6" width="18" height="12" rx="2"/><path d="M8 6v7M12 6v7M16 6v7"/></svg></div><h3>Audio plugins: a VST3 host — or none</h3><p>Use the plugins in any DAW that loads VST3, such as Ableton Live, FL Studio, Reaper, Cubase, Studio One or Bitwig. Or simply open the standalone app.</p></div>
-      <div class="feature reveal"><div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l2.2 5.6L20 9l-4.4 3.8L17 19l-5-3-5 3 1.4-6.2L4 9l5.8-.4z"/></svg></div><h3>Nothing else</h3><p>No account, no licence key, no internet connection needed to run the software.</p></div>
-    </div>
-  </div>
-</section>
-
-<section class="section scroll-mt" id="verify">
-  <div class="wrap prose">
-    <span class="eyebrow">Optional</span>
-    <h2>Verify your download.</h2>
-    <p>Each download has a SHA-256 checksum, shown under its download above. If you want to be sure the file arrived intact and is the one published here, compare it with the checksum of your downloaded file.</p>
-    <p>Open PowerShell in the folder that contains the installer and run:</p>
-    <pre class="code"><code>Get-FileHash .\ArpeVSTPro-2.2.0-Setup.exe -Algorithm SHA256</code></pre>
-    <p>Replace the file name with the one you downloaded. The value shown in the <b>Hash</b> column must match the checksum on this page, letter for letter.</p>
-    <div class="cta-row" style="margin-top:24px"><a class="btn btn-primary" href="install.html">Read the install guide</a></div>
-  </div>
-</section>
-
+<section class="section"><div class="wrap">
+  <div class="sh"><h2>What you need</h2></div>
+  <dl class="facts">
+    <div><dt>Windows</dt><dd>Windows 10 or 11, 64-bit. A few programs need Windows 11: their page says so.</dd></div>
+    <div><dt>For plugins</dt><dd>A DAW that loads VST3, such as Ableton Live, FL Studio, Reaper, Cubase, Studio One or Bitwig. Or none: open the standalone program.</dd></div>
+    <div><dt>Nothing else</dt><dd>No account, no licence key, and no internet connection to run the software.</dd></div>
+    <div><dt>First time?</dt><dd>The <a href="install.html">install guide</a> goes through it step by step.</dd></div>
+  </dl>
+</div></section>
 </main>
+
 <footer class="site-footer">
   <div class="wrap">
-    <div class="footer-grid">
-      <div class="footer-brand"><img src="assets/img/logo.svg" alt="Arpe by MetaGLSL" width="170" height="48"><p>Free software for Windows.</p></div>
-      <div><p class="fh">Plugins</p><ul><li><a href="audio-plugins/arpevst-pro.html">ArpeVST</a></li><li><a href="audio-plugins/arpesynth-pro.html">ArpeSynth</a></li><li><a href="audio-plugins/arpeprothet-pro.html">ArpeProthet</a></li><li><a href="audio-plugins/arpesid-pro.html">ArpeSID</a></li><li><a href="audio-plugins/arpetechdrums-pro.html">ArpeTechDrums</a></li><li><a href="audio-plugins/arpeseqlfo-pro.html">ArpeSeqLFO</a></li><li><a href="audio-plugins/arpedubstep-pro.html">ArpeDubstep</a></li><li><a href="audio-plugins/arpemaster-pro.html">ArpeMaster</a></li><li><a href="audio-plugins/arpepads-pro.html">ArpePADS</a></li><li><a href="audio-plugins/arpewobble.html">ArpeWobble</a></li><li><a href="audio-plugins/arpefm.html">ArpeFM</a></li><li><a href="audio-plugins/arpemodular.html">ArpeModular</a></li><li><a href="audio-plugins/arpetrance.html">ArpeTrance</a></li><li><a href="audio-plugins/arperumble.html">ArpeRumble</a></li><li><a href="audio-plugins/arpeacid.html">ArpeAcid</a></li><li><a href="audio-plugins/arpewave.html">ArpeWave</a></li><li><a href="audio-plugins/psyrevolution.html">PsyRevolution</a></li><li><a href="audio-plugins/hybridsynth.html">HybridSynth</a></li><li><a href="audio-plugins/arperiser.html">ArpeRiser</a></li><li><a href="audio-plugins/arpestudio.html">ArpeStudio</a></li></ul></div>
-      <div><p class="fh">Help</p><ul><li><a href="latest.html">Latest</a></li><li><a href="downloads.html">Downloads</a></li><li><a href="install.html">Install guide</a></li><li><a href="contact.html">Contact</a></li></ul></div>
-      <div><p class="fh">Arpe</p><ul><li><a href="about.html">About</a></li><li><a href="legal.html">Legal</a></li><li><a href="shader-tools/index.html">Shader &amp; Graphics Tools</a></li><li><a href="games/index.html">Games</a></li><li><a href="windows-utilities/index.html">Windows Utilities</a></li><li><a href="mailto:metaglsl@proton.me">metaglsl@proton.me</a></li></ul></div>
+    <div class="foot">
+      <div class="foot-audio"><h2><a href="audio-plugins/index.html">Audio plugins</a></h2><ul><li><a href="audio-plugins/arpevst-pro.html">ArpeVST</a></li><li><a href="audio-plugins/arpesynth-pro.html">ArpeSynth</a></li><li><a href="audio-plugins/arpeprothet-pro.html">ArpeProthet</a></li><li><a href="audio-plugins/arpesid-pro.html">ArpeSID</a></li><li><a href="audio-plugins/arpetechdrums-pro.html">ArpeTechDrums</a></li><li><a href="audio-plugins/arpeseqlfo-pro.html">ArpeSeqLFO</a></li><li><a href="audio-plugins/arpedubstep-pro.html">ArpeDubstep</a></li><li><a href="audio-plugins/arpemaster-pro.html">ArpeMaster</a></li><li><a href="audio-plugins/arpepads-pro.html">ArpePADS</a></li><li><a href="audio-plugins/arpewobble.html">ArpeWobble</a></li><li><a href="audio-plugins/arpefm.html">ArpeFM</a></li><li><a href="audio-plugins/arpemodular.html">ArpeModular</a></li><li><a href="audio-plugins/arpetrance.html">ArpeTrance</a></li><li><a href="audio-plugins/arperumble.html">ArpeRumble</a></li><li><a href="audio-plugins/arpeacid.html">ArpeAcid</a></li><li><a href="audio-plugins/arpewave.html">ArpeWave</a></li><li><a href="audio-plugins/psyrevolution.html">PsyRevolution</a></li><li><a href="audio-plugins/hybridsynth.html">HybridSynth</a></li><li><a href="audio-plugins/arperiser.html">ArpeRiser</a></li><li><a href="audio-plugins/arpestudio.html">ArpeStudio</a></li></ul></div>
+      <div><h2><a href="shader-tools/index.html">Shader tools</a></h2><ul><li><a href="shader-tools/gladius.html">GLadius</a></li><li><a href="shader-tools/sliders-gl.html">Sliders GL</a></li><li><a href="shader-tools/petit-editeur-glsl.html">Le Petit Editeur GLSL</a></li><li><a href="shader-tools/videotoy.html">Videotoy</a></li><li><a href="shader-tools/video-converter.html">Video Converter for Shaders</a></li></ul></div>
+      <div><h2><a href="windows-utilities/index.html">Windows utilities</a></h2><ul><li><a href="windows-utilities/numiseuro.html">NumisEuro</a></li><li><a href="windows-utilities/sophia-win11.html">Sophia for Windows 11</a></li><li><a href="windows-utilities/markdown-editor.html">MarkDown Editor</a></li><li><a href="windows-utilities/nothingearpc.html">NothingEarPC</a></li></ul><h2><a href="games/index.html">Games</a></h2><ul><li><a href="games/abuse.html">Abuse</a></li></ul></div>
+      <div><h2>Arpe</h2><ul><li><a href="downloads.html">Downloads</a></li><li><a href="latest.html">Latest</a></li><li><a href="install.html">Install guide</a></li><li><a href="about.html">About</a></li><li><a href="contact.html">Contact</a></li><li><a href="legal.html">Legal</a></li></ul></div>
     </div>
-    <div class="footer-bottom"><span>© 2026 Patrick JAILLET - MetaGLSL. All rights reserved.</span><span>VST is a trademark of Steinberg Media Technologies GmbH.</span></div>
+    <div class="foot-end"><span>© 2026 Patrick JAILLET - MetaGLSL. All rights reserved.</span><a href="mailto:metaglsl@proton.me">metaglsl@proton.me</a><span>VST is a trademark of Steinberg Media Technologies GmbH.</span></div>
   </div>
 </footer>
+
 <script src="assets/js/main.js" defer></script>
 </body>
 </html>

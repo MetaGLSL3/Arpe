@@ -5,208 +5,86 @@
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>ArpeRiser — Free riser, downlifter and impact transition synthesizer | Arpe by MetaGLSL</title>
 <meta name="description" content="ArpeRiser is a free transition instrument that builds risers, downlifters, impacts and sweeps from pure synthesis, with drawable curves, a gate, delay, reverb and 256 factory presets. VST3 and standalone for Windows.">
-<meta property="og:title" content="ArpeRiser — Free riser, downlifter and impact transition synthesizer">
+<meta property="og:title" content="ArpeRiser — Free riser, downlifter and impact transition synthesizer | Arpe by MetaGLSL">
 <meta property="og:description" content="A free riser, downlifter and impact synth with drawable curves and 256 presets. VST3 + standalone for Windows.">
 <meta property="og:type" content="website">
 <meta property="og:image" content="https://metaglsl3.github.io/Arpe/assets/img/plugins/arperiser/poster.jpg">
-<meta name="theme-color" content="#E0562E">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#311B12">
 <script>document.documentElement.className+=" js"</script>
 <link rel="icon" href="../assets/img/favicon.svg" type="image/svg+xml">
 <link rel="preload" href="../assets/fonts/inter-var.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="../assets/fonts/poppins-700.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="../assets/css/style.css">
-<link rel="stylesheet" href="../assets/css/product.css">
-<style>:root{--accent:#E0562E;--accent-ink:#14121F;--accent-text:#8F2D0F;--accent-soft:#FCE6DD}</style>
-<script type="application/ld+json">
-[{"@context": "https://schema.org", "@type": "SoftwareApplication", "name": "ArpeRiser", "applicationCategory": "MultimediaApplication", "operatingSystem": "Windows 10, Windows 11 (64-bit)", "softwareVersion": "1.0.1", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}, "author": {"@type": "Person", "name": "Patrick JAILLET - MetaGLSL"}}, {"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://metaglsl3.github.io/Arpe/"}, {"@type": "ListItem", "position": 2, "name": "Audio Plugins", "item": "https://metaglsl3.github.io/Arpe/audio-plugins/"}, {"@type": "ListItem", "position": 3, "name": "ArpeRiser"}]}]
-</script>
+<link rel="stylesheet" href="../assets/css/site.css">
+<style>:root{--accent:#E0562E;--accent-ink:#17120E;--accent-hi:#E77B5C;--bright:#E67B5C;--deep:#311B12;--deep-2:#3F2014;--deep-line:#5B2919;--accent-text:#8F2D0F}</style>
+<script type="application/ld+json">[{"@context": "https://schema.org", "@type": "SoftwareApplication", "name": "ArpeRiser", "applicationCategory": "MultimediaApplication", "operatingSystem": "Windows 10, Windows 11 (64-bit)", "softwareVersion": "1.0.1", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}, "author": {"@type": "Person", "name": "Patrick JAILLET - MetaGLSL"}}, {"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://metaglsl3.github.io/Arpe/"}, {"@type": "ListItem", "position": 2, "name": "Audio Plugins", "item": "https://metaglsl3.github.io/Arpe/audio-plugins/"}, {"@type": "ListItem", "position": 3, "name": "ArpeRiser"}]}]</script>
 </head>
-<body>
+<body class="product">
 <a class="skip" href="#main">Skip to content</a>
-
 <header class="site-header">
   <div class="wrap nav">
-    <a class="brand" href="../index.html" aria-label="Arpe by MetaGLSL — home"><img src="../assets/img/logo.svg" alt="Arpe by MetaGLSL" width="160" height="44"></a>
-    <button class="burger" aria-label="Menu" aria-expanded="false"><span></span></button>
-    <ul class="nav-links">
-      <li><a href="index.html" aria-current="page">Plugins</a></li>
-      <li><a href="../latest.html">Latest</a></li>
-      <li><a href="../install.html">Install</a></li>
-      <li><a href="../about.html">About</a></li>
-      <li><a href="../contact.html">Contact</a></li>
-      <li><a class="btn btn-primary btn-sm" href="../downloads.html">Download</a></li>
-    </ul>
+    <a class="brand" href="../index.html" aria-label="Arpe by MetaGLSL, home"><svg class="mark" viewBox="0 0 46 52" width="35" height="40" aria-hidden="true"><g fill="none" stroke-linecap="round" stroke-width="3.4" transform="translate(0 -2)"><path d="M2 8C14 8 24 28 36 28" stroke="#FF5C8A"/><path d="M2 20C14 20 24 8 36 8" stroke="#8F77FF"/><path d="M2 32C14 32 24 48 36 48" stroke="#2ED3C6"/><path d="M2 44C14 44 24 32 36 32" stroke="#FFB020"/><circle cx="40" cy="28" r="3.2" stroke="#FF5C8A"/><circle cx="40" cy="8" r="3.2" stroke="#8F77FF"/><circle cx="40" cy="48" r="3.2" stroke="#2ED3C6"/><circle cx="40" cy="32" r="3.2" stroke="#FFB020"/></g></svg><span><b>Arpe</b><small>by MetaGLSL</small></span></a>
+    <button class="burger" type="button" aria-label="Menu" aria-expanded="false" aria-controls="menu"><span></span></button>
+    <nav id="menu" class="menu" aria-label="Main"><ul>
+      <li><a href="../audio-plugins/index.html" aria-current="page">Audio plugins</a></li><li><a href="../shader-tools/index.html">Shader tools</a></li><li><a href="../windows-utilities/index.html">Utilities</a></li><li><a href="../games/index.html">Games</a></li>
+      <li><a href="../latest.html">Latest</a></li><li><a href="../install.html">Install</a></li>
+      <li><a class="btn btn-primary btn-sm" href="../downloads.html">Downloads</a></li>
+    </ul></nav>
   </div>
 </header>
 
 <main id="main">
-
-<section class="hero on-dark">
-  <div class="wrap hero-grid">
-    <div>
-      <div class="crumbs"><a href="../index.html">Home</a> &nbsp;/&nbsp; <a href="index.html">Plugins</a> &nbsp;/&nbsp; ArpeRiser</div>
-      <div class="hero-id">
-        <img src="../assets/img/plugins/arperiser/icon.png" alt="ArpeRiser icon" width="68" height="68">
-        <span class="tag">Transition instrument · Instrument</span>
-      </div>
-      <h1>ArpeRiser</h1>
-      <p class="lead">Press a key and a whole transition unfolds: noise, saws and a sub rise through curves you draw, then land on an impact. Every sound is synthesized.</p>
-      <a class="btn btn-primary" href="https://github.com/MetaGLSL3/Arpe/releases/download/arperiser-v1.0.1/ArpeRiser-1.0.1-Setup.exe" download>
-        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12m0 0l-5-5m5 5l5-5M4 20h16"/></svg>
-        Download free · v1.0.1 (3.7 MB)
-      </a>
-      <a class="btn btn-ghost" href="#features">Discover</a>
-      <div class="hero-meta"><span>100% free</span><span>VST3 + standalone</span><span>Windows 64-bit</span></div>
-    </div>
-    <div class="device reveal">
-      <img src="../assets/img/plugins/arperiser/main-window-800.webp" alt="ArpeRiser main window" width="800" height="500" style="width:100%;height:auto;display:block">
-    </div>
+<section class="ph" style="--n:10"><div class="wrap">
+  <nav class="crumbs" aria-label="Breadcrumb"><ol><li><a href="../index.html">Home</a></li><li><a href="index.html">Audio Plugins</a></li><li><span aria-current="page">ArpeRiser</span></li></ol></nav>
+  <h1>ArpeRiser</h1>
+  <div class="ph-info">
+    <img src="../assets/img/plugins/arperiser/icon.png" alt="" width="84" height="84">
+    <p class="lead">Press a key and a whole transition unfolds: noise, saws and a sub rise through curves you draw, then land on an impact. Every sound is synthesized.</p>
+    <div class="ph-get"><a class="btn btn-primary" href="https://github.com/MetaGLSL3/Arpe/releases/download/arperiser-v1.0.1/ArpeRiser-1.0.1-Setup.exe" download><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4v11M7 11l5 5 5-5M5 20h14"/></svg> Download for Windows</a><p>Free · version 1.0.1 · 3.7 MB</p></div>
   </div>
-</section>
+</div></section>
 
-<div class="wrap">
-  <div class="stats">
-    <div class="stat"><b>256</b><span>factory presets</span></div>
-    <div class="stat"><b>4</b><span>sources</span></div>
-    <div class="stat"><b>8</b><span>nodes per curve</span></div>
-    <div class="stat"><b>4</b><span>voices</span></div>
-  </div>
-</div>
+<div class="wrap pw"><div class="pw-frame" style="max-width:1280px"><button class="shot" type="button" data-full="../assets/img/plugins/arperiser/main-window-1600.webp" data-alt="ArpeRiser main window"><img src="../assets/img/plugins/arperiser/main-window-1600.webp" srcset="../assets/img/plugins/arperiser/main-window-800.webp 800w, ../assets/img/plugins/arperiser/main-window-1600.webp 1280w" sizes="(max-width:1180px) 92vw, 1132px" alt="ArpeRiser main window" width="1280" height="800" fetchpriority="high"></button></div></div>
 
-<section class="section" id="features">
-  <div class="wrap center">
-    <span class="eyebrow">Build the tension</span>
-    <h2>One note, one transition.</h2>
-    <p class="lead">Choose a length from one to thirty-two bars and draw how pitch, filter, volume and width move across it. The transition stays in time with your host, wherever you place the playhead.</p>
-    <div class="pill-row reveal"><span class="pill">Noise</span><span class="pill">Supersaw</span><span class="pill">Tone</span><span class="pill">Sub</span><span class="pill">4 drawable curves</span><span class="pill">Impact</span><span class="pill">Gate</span><span class="pill">Delay and reverb</span></div>
-  </div>
-</section>
+<section class="section" id="features"><div class="wrap">
+  <div class="sh"><h2>One note, one transition</h2><p>Choose a length from one to thirty-two bars and draw how pitch, filter, volume and width move across it. The transition stays in time with your host, wherever you place the playhead.</p></div>
+  <ul class="chain"><li>Noise</li><li>Supersaw</li><li>Tone</li><li>Sub</li><li>4 drawable curves</li><li>Impact</li><li>Gate</li><li>Delay and reverb</li></ul><ul class="specs"><li><b>256</b>factory presets</li><li><b>4</b>sources</li><li><b>8</b>nodes per curve</li><li><b>4</b>voices</li></ul>
+</div></section>
 
-<section class="section alt">
-  <div class="wrap band">
-    <div class="band-text reveal">
-      <span class="eyebrow">The instrument</span>
-      <h2>Everything on one panel.</h2>
-      <p>Sources on the left, the curve display in the middle, impact and effects on the right. A reactive keyboard sits at the bottom, so you can play from the screen.</p>
-      <ul>
-        <li>Pitch, filter, volume and width curves</li>
-        <li>Lengths from 1 to 32 bars</li>
-        <li>Presets, A/B comparison, undo and redo</li>
-      </ul>
-    </div>
-    <div class="reveal">
-      <button class="shot" data-full="../assets/img/plugins/arperiser/main-window-1600.webp" data-alt="The ArpeRiser main window"><img src="../assets/img/plugins/arperiser/main-window-800.webp" srcset="../assets/img/plugins/arperiser/main-window-800.webp 800w, ../assets/img/plugins/arperiser/main-window-1600.webp 1280w" sizes="(max-width:900px) 100vw, 640px" alt="The ArpeRiser main window" width="1280" height="800" loading="lazy"></button><span class="shot-cap">The main window · click to enlarge</span>
-    </div>
-  </div>
-</section>
+<section class="section sand"><div class="wrap"><div class="plain"><div><h2>Everything on one panel</h2><p>Sources on the left, the curve display in the middle, impact and effects on the right. A reactive keyboard sits at the bottom, so you can play from the screen.</p></div><div><ul class="rows"><li>Pitch, filter, volume and width curves</li><li>Lengths from 1 to 32 bars</li><li>Presets, A/B comparison, undo and redo</li></ul></div></div></div></section>
 
-<section class="section">
-  <div class="wrap band flip">
-    <div class="band-text reveal">
-      <span class="eyebrow">Impact</span>
-      <h2>Land the transition.</h2>
-      <p>Add a hit at the end or at the start of the transition and shape its level, decay and tone. A preview shows the decay as you turn the knobs.</p>
-      <ul>
-        <li>Hit at the end, at the start, or off</li>
-        <li>Adjustable decay and tone</li>
-        <li>Gate that speeds up or slows down over the transition</li>
-      </ul>
-    </div>
-    <div class="reveal">
-      <button class="shot" data-full="../assets/img/plugins/arperiser/impact-1600.webp" data-alt="The ArpeRiser impact page"><img src="../assets/img/plugins/arperiser/impact-800.webp" srcset="../assets/img/plugins/arperiser/impact-800.webp 800w, ../assets/img/plugins/arperiser/impact-1600.webp 1280w" sizes="(max-width:900px) 100vw, 640px" alt="The ArpeRiser impact page" width="1280" height="800" loading="lazy"></button><span class="shot-cap">The impact page</span>
-    </div>
-  </div>
-</section>
+<section class="section dark"><div class="wrap"><div class="split"><div><h2>Land the transition</h2><p>Add a hit at the end or at the start of the transition and shape its level, decay and tone. A preview shows the decay as you turn the knobs.</p><ul class="rows"><li>Hit at the end, at the start, or off</li><li>Adjustable decay and tone</li><li>Gate that speeds up or slows down over the transition</li></ul></div><div><button class="shot" type="button" data-full="../assets/img/plugins/arperiser/impact-1600.webp" data-alt="The ArpeRiser impact page"><img src="../assets/img/plugins/arperiser/impact-1600.webp" srcset="../assets/img/plugins/arperiser/impact-800.webp 800w, ../assets/img/plugins/arperiser/impact-1600.webp 1280w" sizes="(max-width:900px) 92vw, 670px" alt="The ArpeRiser impact page" width="1280" height="800" loading="lazy"></button></div></div></div></section>
 
-<section class="section alt">
-  <div class="wrap">
-    <div class="center">
-      <span class="eyebrow">Made for transitions</span>
-      <h2>Solid in any project.</h2>
-    </div>
-    <div class="features">
-      <div class="feature reveal"><div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 12c3 0 3-6 6-6s3 12 6 12 3-6 6-6"/></svg></div><h3>Stable at any position</h3><p>A transition belongs to its note, so jumping around in your project never breaks it.</p></div>
-      <div class="feature reveal"><div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M17 2l4 4-4 4M3 11V9a3 3 0 013-3h15M7 22l-4-4 4-4M21 13v2a3 3 0 01-3 3H3"/></svg></div><h3>Tempo locked</h3><p>The length follows the host tempo in bars.</p></div>
-      <div class="feature reveal"><div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l2.2 5.6L20 9l-4.4 3.8L17 19l-5-3-5 3 1.4-6.2L4 9l5.8-.4z"/></svg></div><h3>256 presets</h3><p>Risers, downlifters, impacts and sweeps, ready to play.</p></div>
-      <div class="feature reveal"><div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l9 5-9 5-9-5zM3 13l9 5 9-5"/></svg></div><h3>Compare and undo</h3><p>Switch between two settings, and step back through your last changes.</p></div>
-      <div class="feature reveal"><div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="6" width="18" height="12" rx="2"/><path d="M8 6v7M12 6v7M16 6v7"/></svg></div><h3>Play instantly</h3><p>Use the on-screen keyboard or your computer keys.</p></div>
-      <div class="feature reveal"><div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 4h16v16H4zM4 9h16M9 4v16"/></svg></div><h3>Clean output</h3><p>The sound is identical whatever the host block size, and offline renders match playback.</p></div>
-    </div>
-  </div>
-</section>
+<section class="section"><div class="wrap">
+  <div class="sh"><h2>Solid in any project</h2></div>
+  <dl class="facts"><div><dt>Stable at any position</dt><dd>A transition belongs to its note, so jumping around in your project never breaks it.</dd></div><div><dt>Tempo locked</dt><dd>The length follows the host tempo in bars.</dd></div><div><dt>256 presets</dt><dd>Risers, downlifters, impacts and sweeps, ready to play.</dd></div><div><dt>Compare and undo</dt><dd>Switch between two settings, and step back through your last changes.</dd></div><div><dt>Play instantly</dt><dd>Use the on-screen keyboard or your computer keys.</dd></div><div><dt>Clean output</dt><dd>The sound is identical whatever the host block size, and offline renders match playback.</dd></div></dl>
+</div></section>
 
-<section class="section">
-  <div class="wrap" style="max-width:860px">
-    <div class="center"><span class="eyebrow">Details</span><h2>Good to know.</h2></div>
-    <table class="spec reveal">
-      <tr><th>Version</th><td>1.0.1 — December 2026</td></tr>
-      <tr><th>Formats</th><td>VST3 plugin and standalone application</td></tr>
-      <tr><th>System</th><td>Windows 10 / 11, 64-bit</td></tr>
-      <tr><th>Sounds</th><td>256 factory presets</td></tr>
-      <tr><th>Sources</th><td>Noise, supersaw, tone, sub</td></tr>
-      <tr><th>Voices</th><td>Up to 4</td></tr>
-      <tr><th>Effects</th><td>Impact, gate, delay, reverb</td></tr>
-      <tr><th>Size</th><td>3.7 MB</td></tr>
-      <tr><th>Price</th><td>Free</td></tr>
-      <tr><th>Checksum (SHA-256)</th><td class="hash">1e47bc7afbccfad341cbfbfe3317a141745b8ad0260fa9bd8026a45f62a976da</td></tr>
-    </table>
-  </div>
-</section>
+<section class="section sand"><div class="wrap know">
+  <div><h2>Good to know</h2><table class="table"><tr><th scope="row">Version</th><td>1.0.1</td></tr><tr><th scope="row">Formats</th><td>VST3 plugin and standalone application</td></tr><tr><th scope="row">System</th><td>Windows 10 / 11, 64-bit</td></tr><tr><th scope="row">Sounds</th><td>256 factory presets</td></tr><tr><th scope="row">Sources</th><td>Noise, supersaw, tone, sub</td></tr><tr><th scope="row">Voices</th><td>Up to 4</td></tr><tr><th scope="row">Effects</th><td>Impact, gate, delay, reverb</td></tr><tr><th scope="row">Download</th><td>3.7 MB</td></tr><tr><th scope="row">Price</th><td>Free</td></tr><tr><th scope="row">Licence</th><td><a href="../legal.html#licences">Read the terms</a></td></tr></table></div>
+  <div class="qa"><h2>Questions</h2><details><summary>Which DAWs does it work with?</summary><p>Any DAW that loads VST3 instruments on Windows, such as Ableton Live, FL Studio, Reaper, Cubase, Studio One and Bitwig. A standalone version is included too.</p></details><details><summary>Where are the presets?</summary><p>In your Documents folder, under ArpeRiser, in a Presets folder. The installer copies the factory presets there for the account that runs it, and uninstalling keeps them.</p></details><details><summary>How do I choose my MIDI keyboard in the standalone application?</summary><p>Connect it before you start the application, then open File, Preferences and pick it as the MIDI input device.</p></details><details><summary>Does it use samples?</summary><p>No. Every sound is synthesized by the instrument.</p></details></div>
+</div></section>
 
-<section class="section" id="download" style="padding-top:0">
-  <div class="wrap">
-    <div class="dl reveal">
-      <div>
-        <h2>Get ArpeRiser. It's free.</h2>
-        <p>No account, no ads, no time limit. Download the installer, run it, and find ArpeRiser in your DAW’s plugin list.</p>
-      </div>
-      <div>
-        <a class="btn btn-primary" href="https://github.com/MetaGLSL3/Arpe/releases/download/arperiser-v1.0.1/ArpeRiser-1.0.1-Setup.exe" download>
-          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12m0 0l-5-5m5 5l5-5M4 20h16"/></svg>
-          Download for Windows · 3.7 MB
-        </a>
-        
-        <p class="note">Windows may show a security prompt for new software — it is expected. <a href="../install.html#smartscreen">Here is what to do</a>.</p>
-      </div>
-    </div>
-  </div>
-</section>
+<section class="section"><div class="wrap"><div class="sh"><h2>More audio plugins</h2><div><a class="go" href="index.html">All audio plugins <svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></div></div><div class="tiles"><article class="tile" style="--t:#47590A"><div class="tile-view"><img src="../assets/img/plugins/arpewobble/main-window-1600.webp" srcset="../assets/img/plugins/arpewobble/main-window-800.webp 800w, ../assets/img/plugins/arpewobble/main-window-1600.webp 1280w" sizes="(max-width:620px) 92vw, (max-width:980px) 45vw, 360px" alt="" width="1280" height="800" loading="lazy"></div><h3><a href="arpewobble.html">ArpeWobble</a></h3><p>A dubstep bass that talks, step by step.</p></article><article class="tile" style="--t:#313F56"><div class="tile-view"><img src="../assets/img/plugins/arpefm/main-window-1600.webp" srcset="../assets/img/plugins/arpefm/main-window-800.webp 800w, ../assets/img/plugins/arpefm/main-window-1600.webp 1280w" sizes="(max-width:620px) 92vw, (max-width:980px) 45vw, 360px" alt="" width="1280" height="800" loading="lazy"></div><h3><a href="arpefm.html">ArpeFM</a></h3><p>Six operators, 32 algorithms and an arpeggiator.</p></article><article class="tile" style="--t:#313F56"><div class="tile-view"><img src="../assets/img/plugins/arpetrance/main-window-1600.webp" srcset="../assets/img/plugins/arpetrance/main-window-800.webp 800w, ../assets/img/plugins/arpetrance/main-window-1600.webp 1280w" sizes="(max-width:620px) 92vw, (max-width:980px) 45vw, 360px" alt="" width="1280" height="800" loading="lazy"></div><h3><a href="arpetrance.html">ArpeTrance</a></h3><p>Supersaws, a 32-step gate and a build-up knob.</p></article></div></div></section>
 
-<section class="section" style="padding-top:0">
-  <div class="wrap faq" style="max-width:860px">
-    <h2 class="center">Questions</h2>
-    <details><summary>Which DAWs does it work with?</summary><p>Any DAW that loads VST3 instruments on Windows, such as Ableton Live, FL Studio, Reaper, Cubase, Studio One and Bitwig. A standalone version is included too.</p></details>
-    <details><summary>Where are the presets?</summary><p>In your Documents folder, under ArpeRiser, in a Presets folder. The installer copies the factory presets there for the account that runs it, and uninstalling keeps them.</p></details>
-    <details><summary>How do I choose my MIDI keyboard in the standalone application?</summary><p>Connect it before you start the application, then open File, Preferences and pick it as the MIDI input device.</p></details>
-    <details><summary>Does it use samples?</summary><p>No. Every sound is synthesized by the instrument.</p></details>
-  </div>
-</section>
-
-
-<section class="section alt">
-  <div class="wrap">
-    <div class="center"><span class="eyebrow">Also in Plugins</span><h2>They go well together.</h2></div>
-    <div class="grid grid-3" style="margin-top:40px">
-      <a class="card pcard reveal" href="arpewobble.html" style="--c:#B6FF00"><div class="pcard-top"><img src="../assets/img/plugins/arpewobble/poster.jpg" alt="" style="width:100%;height:100%;border-radius:0;object-fit:cover;box-shadow:none"></div><div class="pcard-body"><span class="tag">Instrument</span><h3>ArpeWobble</h3><p>A dubstep bass synth that talks, step by step.</p></div></a>
-      <a class="card pcard reveal" href="arpefm.html" style="--c:#6FA8FF"><div class="pcard-top"><img src="../assets/img/plugins/arpefm/poster.jpg" alt="" style="width:100%;height:100%;border-radius:0;object-fit:cover;box-shadow:none"></div><div class="pcard-body"><span class="tag">Instrument</span><h3>ArpeFM</h3><p>A six-operator FM synth with an arpeggiator.</p></div></a>
-      <a class="card pcard reveal" href="arpetrance.html" style="--c:#6FA8FF"><div class="pcard-top"><img src="../assets/img/plugins/arpetrance/poster.jpg" alt="" style="width:100%;height:100%;border-radius:0;object-fit:cover;box-shadow:none"></div><div class="pcard-body"><span class="tag">Instrument</span><h3>ArpeTrance</h3><p>A trance synth with supersaws, a gate and an arpeggiator.</p></div></a>
-    </div>
-  </div>
-</section>
-<section class="section"><div class="wrap center"><span class="eyebrow">More from Arpe</span><h2>Other categories.</h2><div class="cta-row" style="justify-content:center;margin-top:24px"><a class="btn btn-line" href="../shader-tools/index.html">Shader &amp; Graphics Tools</a><a class="btn btn-line" href="../games/index.html">Games</a><a class="btn btn-line" href="../windows-utilities/index.html">Windows Utilities</a></div></div></section>
-
-
+<section class="end dark" id="download"><div class="wrap">
+  <h2>Get ArpeRiser. It’s&nbsp;free.</h2>
+  <p class="big">No account, no ads, no time limit. Download the installer, run it, and find ArpeRiser in your DAW’s plugin list.</p>
+  <div class="acts"><a class="btn btn-primary" href="https://github.com/MetaGLSL3/Arpe/releases/download/arperiser-v1.0.1/ArpeRiser-1.0.1-Setup.exe" download><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4v11M7 11l5 5 5-5M5 20h14"/></svg> Download for Windows</a></div>
+  <p class="fine">Version 1.0.1 · 3.7 MB. Windows may show a security prompt, because the installer is not signed. <a href="../install.html#smartscreen">What to do</a></p>
+  <details class="sum"><summary>Check your download (SHA-256)</summary><p><code>1e47bc7afbccfad341cbfbfe3317a141745b8ad0260fa9bd8026a45f62a976da</code></p></details>
+</div></section>
 </main>
 
 <footer class="site-footer">
   <div class="wrap">
-    <div class="footer-grid">
-      <div class="footer-brand"><img src="../assets/img/logo.svg" alt="Arpe by MetaGLSL" width="170" height="48"><p>Free software for Windows.</p></div>
-      <div><p class="fh">Plugins</p><ul><li><a href="arpevst-pro.html">ArpeVST</a></li><li><a href="arpesynth-pro.html">ArpeSynth</a></li><li><a href="arpeprothet-pro.html">ArpeProthet</a></li><li><a href="arpesid-pro.html">ArpeSID</a></li><li><a href="arpetechdrums-pro.html">ArpeTechDrums</a></li><li><a href="arpeseqlfo-pro.html">ArpeSeqLFO</a></li><li><a href="arpemaster-pro.html">ArpeMaster</a></li><li><a href="arpedubstep-pro.html">ArpeDubstep</a></li><li><a href="arpepads-pro.html">ArpePADS</a></li><li><a href="arpewobble.html">ArpeWobble</a></li><li><a href="arpefm.html">ArpeFM</a></li><li><a href="arpetrance.html">ArpeTrance</a></li><li><a href="arpemodular.html">ArpeModular</a></li><li><a href="arperiser.html">ArpeRiser</a></li><li><a href="arpestudio.html">ArpeStudio</a></li><li><a href="arperumble.html">ArpeRumble</a></li><li><a href="arpeacid.html">ArpeAcid</a></li><li><a href="arpewave.html">ArpeWave</a></li><li><a href="psyrevolution.html">PsyRevolution</a></li><li><a href="hybridsynth.html">HybridSynth</a></li></ul></div>
-      <div><p class="fh">Help</p><ul><li><a href="../latest.html">Latest</a></li><li><a href="../downloads.html">Downloads</a></li><li><a href="../install.html">Install guide</a></li><li><a href="../contact.html">Contact</a></li></ul></div>
-      <div><p class="fh">Arpe</p><ul><li><a href="../about.html">About</a></li><li><a href="../legal.html">Legal</a></li><li><a href="mailto:metaglsl@proton.me">metaglsl@proton.me</a></li></ul></div>
+    <div class="foot">
+      <div class="foot-audio"><h2><a href="../audio-plugins/index.html">Audio plugins</a></h2><ul><li><a href="../audio-plugins/arpevst-pro.html">ArpeVST</a></li><li><a href="../audio-plugins/arpesynth-pro.html">ArpeSynth</a></li><li><a href="../audio-plugins/arpeprothet-pro.html">ArpeProthet</a></li><li><a href="../audio-plugins/arpesid-pro.html">ArpeSID</a></li><li><a href="../audio-plugins/arpetechdrums-pro.html">ArpeTechDrums</a></li><li><a href="../audio-plugins/arpeseqlfo-pro.html">ArpeSeqLFO</a></li><li><a href="../audio-plugins/arpedubstep-pro.html">ArpeDubstep</a></li><li><a href="../audio-plugins/arpemaster-pro.html">ArpeMaster</a></li><li><a href="../audio-plugins/arpepads-pro.html">ArpePADS</a></li><li><a href="../audio-plugins/arpewobble.html">ArpeWobble</a></li><li><a href="../audio-plugins/arpefm.html">ArpeFM</a></li><li><a href="../audio-plugins/arpemodular.html">ArpeModular</a></li><li><a href="../audio-plugins/arpetrance.html">ArpeTrance</a></li><li><a href="../audio-plugins/arperumble.html">ArpeRumble</a></li><li><a href="../audio-plugins/arpeacid.html">ArpeAcid</a></li><li><a href="../audio-plugins/arpewave.html">ArpeWave</a></li><li><a href="../audio-plugins/psyrevolution.html">PsyRevolution</a></li><li><a href="../audio-plugins/hybridsynth.html">HybridSynth</a></li><li><a href="../audio-plugins/arperiser.html">ArpeRiser</a></li><li><a href="../audio-plugins/arpestudio.html">ArpeStudio</a></li></ul></div>
+      <div><h2><a href="../shader-tools/index.html">Shader tools</a></h2><ul><li><a href="../shader-tools/gladius.html">GLadius</a></li><li><a href="../shader-tools/sliders-gl.html">Sliders GL</a></li><li><a href="../shader-tools/petit-editeur-glsl.html">Le Petit Editeur GLSL</a></li><li><a href="../shader-tools/videotoy.html">Videotoy</a></li><li><a href="../shader-tools/video-converter.html">Video Converter for Shaders</a></li></ul></div>
+      <div><h2><a href="../windows-utilities/index.html">Windows utilities</a></h2><ul><li><a href="../windows-utilities/numiseuro.html">NumisEuro</a></li><li><a href="../windows-utilities/sophia-win11.html">Sophia for Windows 11</a></li><li><a href="../windows-utilities/markdown-editor.html">MarkDown Editor</a></li><li><a href="../windows-utilities/nothingearpc.html">NothingEarPC</a></li></ul><h2><a href="../games/index.html">Games</a></h2><ul><li><a href="../games/abuse.html">Abuse</a></li></ul></div>
+      <div><h2>Arpe</h2><ul><li><a href="../downloads.html">Downloads</a></li><li><a href="../latest.html">Latest</a></li><li><a href="../install.html">Install guide</a></li><li><a href="../about.html">About</a></li><li><a href="../contact.html">Contact</a></li><li><a href="../legal.html">Legal</a></li></ul></div>
     </div>
-    <div class="footer-bottom"><span>© 2026 Patrick JAILLET - MetaGLSL. All rights reserved.</span><span>VST is a trademark of Steinberg Media Technologies GmbH.</span></div>
+    <div class="foot-end"><span>© 2026 Patrick JAILLET - MetaGLSL. All rights reserved.</span><a href="mailto:metaglsl@proton.me">metaglsl@proton.me</a><span>VST is a trademark of Steinberg Media Technologies GmbH.</span></div>
   </div>
 </footer>
 

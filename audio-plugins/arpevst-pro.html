@@ -5,255 +5,84 @@
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>ArpeVST — Free chord-to-music generator plugin | Arpe by MetaGLSL</title>
 <meta name="description" content="ArpeVST turns a chord progression into six musical parts: moving voices, arpeggio, improvised solo, bass, comping and drums. Free VST3 plugin and standalone app for Windows.">
-<meta property="og:title" content="ArpeVST — Free chord-to-music generator">
+<meta property="og:title" content="ArpeVST — Free chord-to-music generator plugin | Arpe by MetaGLSL">
 <meta property="og:description" content="Give it a chord progression, it plays everything else. Free VST3 + standalone for Windows.">
 <meta property="og:type" content="website">
 <meta property="og:image" content="https://metaglsl3.github.io/Arpe/assets/img/plugins/arpevst-pro/poster.jpg">
-<meta name="theme-color" content="#FF5C8A">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#351C1E">
 <script>document.documentElement.className+=" js"</script>
 <link rel="icon" href="../assets/img/favicon.svg" type="image/svg+xml">
 <link rel="preload" href="../assets/fonts/inter-var.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="../assets/fonts/poppins-700.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="../assets/css/style.css">
-<link rel="stylesheet" href="../assets/css/product.css">
-<style>:root{--accent:#FF5C8A;--accent-ink:#14121F;--accent-text:#C2255C;--accent-soft:#FFE8EF}</style>
-<script type="application/ld+json">
-{"@context":"https://schema.org","@type":"SoftwareApplication","name":"ArpeVST","applicationCategory":"MultimediaApplication","operatingSystem":"Windows 10, Windows 11 (64-bit)","softwareVersion":"2.2.0","offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"author":{"@type":"Person","name":"Patrick JAILLET - MetaGLSL"}}
-</script>
+<link rel="stylesheet" href="../assets/css/site.css">
+<style>:root{--accent:#FF5C8A;--accent-ink:#17120E;--accent-hi:#FF80A4;--bright:#FF6993;--deep:#351C1E;--deep-2:#452127;--deep-line:#662B38;--accent-text:#A81A4B}</style>
+<script type="application/ld+json">[{"@context": "https://schema.org", "@type": "SoftwareApplication", "name": "ArpeVST", "applicationCategory": "MultimediaApplication", "operatingSystem": "Windows 10, Windows 11 (64-bit)", "softwareVersion": "2.2.0", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}, "author": {"@type": "Person", "name": "Patrick JAILLET - MetaGLSL"}}, {"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://metaglsl3.github.io/Arpe/"}, {"@type": "ListItem", "position": 2, "name": "Audio Plugins", "item": "https://metaglsl3.github.io/Arpe/audio-plugins/"}, {"@type": "ListItem", "position": 3, "name": "ArpeVST"}]}]</script>
 </head>
-<body>
+<body class="product">
 <a class="skip" href="#main">Skip to content</a>
-
 <header class="site-header">
   <div class="wrap nav">
-    <a class="brand" href="../index.html" aria-label="Arpe by MetaGLSL — home"><img src="../assets/img/logo.svg" alt="Arpe by MetaGLSL" width="160" height="44"></a>
-    <button class="burger" aria-label="Menu" aria-expanded="false"><span></span></button>
-    <ul class="nav-links">
-      <li><a href="index.html" aria-current="page">Plugins</a></li>
-      <li><a href="../install.html">Install</a></li>
-      <li><a href="../about.html">About</a></li>
-      <li><a href="../contact.html">Contact</a></li>
-      <li><a class="btn btn-primary btn-sm" href="../downloads.html">Download</a></li>
-    </ul>
+    <a class="brand" href="../index.html" aria-label="Arpe by MetaGLSL, home"><svg class="mark" viewBox="0 0 46 52" width="35" height="40" aria-hidden="true"><g fill="none" stroke-linecap="round" stroke-width="3.4" transform="translate(0 -2)"><path d="M2 8C14 8 24 28 36 28" stroke="#FF5C8A"/><path d="M2 20C14 20 24 8 36 8" stroke="#8F77FF"/><path d="M2 32C14 32 24 48 36 48" stroke="#2ED3C6"/><path d="M2 44C14 44 24 32 36 32" stroke="#FFB020"/><circle cx="40" cy="28" r="3.2" stroke="#FF5C8A"/><circle cx="40" cy="8" r="3.2" stroke="#8F77FF"/><circle cx="40" cy="48" r="3.2" stroke="#2ED3C6"/><circle cx="40" cy="32" r="3.2" stroke="#FFB020"/></g></svg><span><b>Arpe</b><small>by MetaGLSL</small></span></a>
+    <button class="burger" type="button" aria-label="Menu" aria-expanded="false" aria-controls="menu"><span></span></button>
+    <nav id="menu" class="menu" aria-label="Main"><ul>
+      <li><a href="../audio-plugins/index.html" aria-current="page">Audio plugins</a></li><li><a href="../shader-tools/index.html">Shader tools</a></li><li><a href="../windows-utilities/index.html">Utilities</a></li><li><a href="../games/index.html">Games</a></li>
+      <li><a href="../latest.html">Latest</a></li><li><a href="../install.html">Install</a></li>
+      <li><a class="btn btn-primary btn-sm" href="../downloads.html">Downloads</a></li>
+    </ul></nav>
   </div>
 </header>
 
 <main id="main">
-
-<!-- HERO -->
-<section class="hero">
-  <div class="wrap hero-grid">
-    <div>
-      <div class="crumbs"><a href="../index.html">Home</a> &nbsp;/&nbsp; <a href="index.html">Plugins</a> &nbsp;/&nbsp; ArpeVST</div>
-      <div class="hero-id">
-        <img src="../assets/img/plugins/arpevst-pro/icon.png" alt="ArpeVST icon" width="68" height="68">
-        <span class="tag">MIDI generator · Instrument</span>
-      </div>
-      <h1>ArpeVST</h1>
-      <p class="lead">Give it a chord progression. It plays everything else — moving voices, arpeggio, a soloist who answers you, bass, comping and drums.</p>
-      <a class="btn btn-primary" href="https://github.com/MetaGLSL3/Arpe/releases/download/arpevst-v2.2.0/ArpeVSTPro-2.2.0-Setup.exe" download>
-        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12m0 0l-5-5m5 5l5-5M4 20h16"/></svg>
-        Download free · v2.2.0 (10.6 MB)
-      </a>
-      <a class="btn btn-ghost" href="#features">Discover</a>
-      <div class="hero-meta"><span>100% free</span><span>VST3 + standalone</span><span>Windows 64-bit</span></div>
-    </div>
-    <div class="device reveal">
-      <video autoplay muted loop playsinline preload="metadata" poster="../assets/img/plugins/arpevst-pro/poster.jpg" aria-label="ArpeVST in action">
-        <source src="../assets/video/arpevst-pro.webm" type="video/webm">
-        <source src="../assets/video/arpevst-pro.mp4" type="video/mp4">
-      </video>
-    </div>
+<section class="ph" style="--n:8"><div class="wrap">
+  <nav class="crumbs" aria-label="Breadcrumb"><ol><li><a href="../index.html">Home</a></li><li><a href="index.html">Audio Plugins</a></li><li><span aria-current="page">ArpeVST</span></li></ol></nav>
+  <h1>ArpeVST</h1>
+  <div class="ph-info">
+    <img src="../assets/img/plugins/arpevst-pro/icon.png" alt="" width="84" height="84">
+    <p class="lead">Give it a chord progression. It plays everything else: moving voices, arpeggio, a soloist who answers you, bass, comping and drums.</p>
+    <div class="ph-get"><a class="btn btn-primary" href="https://github.com/MetaGLSL3/Arpe/releases/download/arpevst-v2.2.0/ArpeVSTPro-2.2.0-Setup.exe" download><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4v11M7 11l5 5 5-5M5 20h14"/></svg> Download for Windows</a><p>Free · version 2.2.0 · 10.6 MB</p></div>
   </div>
-</section>
+</div></section>
 
-<div class="wrap">
-  <div class="stats">
-    <div class="stat"><b>6</b><span>musical parts, generated live</span></div>
-    <div class="stat"><b>12</b><span>soloist styles</span></div>
-    <div class="stat"><b>12</b><span>drum grooves</span></div>
-    <div class="stat"><b>100+</b><span>ready-made presets</span></div>
-  </div>
-</div>
+<div class="wrap pw"><div class="pw-frame" style="max-width:1040px"><video muted loop playsinline preload="none" poster="../assets/img/plugins/arpevst-pro/poster.jpg" width="960" height="620" aria-label="ArpeVST in action, without sound" data-auto="../assets/video/arpevst-pro.mp4"></video><button class="pause" type="button" hidden>Pause video</button></div></div>
 
-<!-- INTRO / PARTS -->
-<section class="section" id="features">
-  <div class="wrap center">
-    <span class="eyebrow">One progression, a whole band</span>
-    <h2>Write the chords. The band shows up.</h2>
-    <p class="lead">Type a progression, import a MIDI file, or simply play chords on your keyboard. ArpeVST turns them into six parts that fit together — and draws all of it in real time.</p>
-    <div class="parts reveal">
-      <div class="part" style="--pc:#FFB020"><b>Voices</b><span>every note glides to the next chord</span></div>
-      <div class="part" style="--pc:#2ED3C6"><b>Arp</b><span>arpeggiator over the moving voices</span></div>
-      <div class="part" style="--pc:#A24CFF"><b>Improv</b><span>a soloist in 12 styles</span></div>
-      <div class="part" style="--pc:#1FD18B"><b>Bass</b><span>walking, bossa, tumbao, funk…</span></div>
-      <div class="part" style="--pc:#4C8DFF"><b>Comp</b><span>jazz, Latin and pop voicings</span></div>
-      <div class="part" style="--pc:#FF6B2C"><b>Drums</b><span>12 grooves with fills</span></div>
-    </div>
-  </div>
-</section>
+<section class="section" id="features"><div class="wrap">
+  <div class="sh"><h2>Write the chords. The band shows up.</h2><p>Type a progression, import a MIDI file, or simply play chords on your keyboard. ArpeVST turns them into six parts that fit together, and draws all of it in real time.</p></div>
+  <ul class="parts"><li style="--c:#FFB020"><b>Voices</b>every note glides to the next chord</li><li style="--c:#2ED3C6"><b>Arp</b>arpeggiator over the moving voices</li><li style="--c:#C48BFF"><b>Improv</b>a soloist in 12 styles</li><li style="--c:#1FD18B"><b>Bass</b>walking, bossa, tumbao, funk…</li><li style="--c:#7FB0FF"><b>Comp</b>jazz, Latin and pop voicings</li><li style="--c:#FF8650"><b>Drums</b>12 grooves with fills</li></ul><ul class="specs"><li><b>6</b>musical parts, generated live</li><li><b>12</b>soloist styles</li><li><b>12</b>drum grooves</li><li><b>100+</b>ready-made presets</li></ul>
+</div></section>
 
-<!-- BAND 1: canvas -->
-<section class="section alt">
-  <div class="wrap band">
-    <div class="band-text reveal">
-      <span class="eyebrow">The canvas</span>
-      <h2>See your harmony move.</h2>
-      <p>Every note of a chord travels along its own path towards a note of the next chord. The central canvas draws those paths, the chord you are on, the next one coming, and the notes of every part as they play.</p>
-      <ul>
-        <li>Up to 8 independent voices with smooth voice leading</li>
-        <li>Choose the path of each voice, or let it decide</li>
-        <li>Notes you play are drawn in white and linked to the harmony</li>
-      </ul>
-    </div>
-    <div class="reveal">
-      <button class="shot" data-full="../assets/img/plugins/arpevst-pro/main-window-1600.webp" data-alt="The ArpeVST main window with the animated canvas"><img src="../assets/img/plugins/arpevst-pro/main-window-1600.webp" srcset="../assets/img/plugins/arpevst-pro/main-window-800.webp 800w, ../assets/img/plugins/arpevst-pro/main-window-1600.webp 1280w" sizes="(max-width:900px) 100vw, 600px" alt="The ArpeVST main window with the animated canvas" width="1280" height="800" loading="lazy"></button>
-      <span class="shot-cap">The main window — click to enlarge</span>
-    </div>
-  </div>
-</section>
+<section class="section dark"><div class="wrap"><div class="split"><div><h2>See your harmony move</h2><p>Every note of a chord travels along its own path towards a note of the next chord. The central canvas draws those paths, the chord you are on, the next one coming, and the notes of every part as they play.</p><ul class="rows"><li>Up to 8 independent voices with smooth voice leading</li><li>Choose the path of each voice, or let it decide</li><li>Notes you play are drawn in white and linked to the harmony</li></ul></div><div><button class="shot" type="button" data-full="../assets/img/plugins/arpevst-pro/canvas-1600.webp" data-alt="The real-time canvas with voice paths"><img src="../assets/img/plugins/arpevst-pro/canvas-1600.webp" srcset="../assets/img/plugins/arpevst-pro/canvas-800.webp 800w, ../assets/img/plugins/arpevst-pro/canvas-1600.webp 1600w" sizes="(max-width:900px) 92vw, 670px" alt="The real-time canvas with voice paths" width="1600" height="832" loading="lazy"></button></div></div><div class="split flip"><div><h2>An improviser that listens</h2><p>Pick one of twelve styles and the soloist plays phrases in question-and-answer pairs, reusing and developing motifs like a human player would. Switch on interaction and it listens to what you play, then answers, or trades bars with you.</p><ul class="rows"><li>Intensity, creativity, syncopation, leaps, tension, chromaticism</li><li>Phrase length, rests, feel ahead of or behind the beat, humanize</li><li>A safety setting keeps the solo musical, even when you push it</li></ul></div><div class="small" style="--mw:330px"><button class="shot" type="button" data-full="../assets/img/plugins/arpevst-pro/improv-panel-1600.webp" data-alt="The Improv panel of ArpeVST"><img src="../assets/img/plugins/arpevst-pro/improv-panel-1600.webp" srcset="../assets/img/plugins/arpevst-pro/improv-panel-800.webp 800w, ../assets/img/plugins/arpevst-pro/improv-panel-1600.webp 1600w" sizes="(max-width:900px) 92vw, 670px" alt="The Improv panel of ArpeVST" width="1600" height="3882" loading="lazy"></button></div></div><div class="strip"><div class="plain"><div><h2>Bass, comping and drums that follow you</h2><p>Each part has its own style and range, its own channel and, in your DAW, its own audio output. The mixer gives each one a strip with On, Mute, Solo, routing and volume.</p></div><div><ul class="rows"><li>Bass: walking, two-feel, root eighths, bossa, tumbao, funk or pedal, or let it follow the soloist</li><li>Comping: shell, rootless, drop 2, quartal and triad voicings with nine rhythmic patterns</li><li>Drums: 12 grooves, from swing and brushes to samba, lo-fi and ambient pulse, with fills every 4, 8 or 16 bars</li></ul></div></div><button class="shot" type="button" data-full="../assets/img/plugins/arpevst-pro/mixer-1600.webp" data-alt="The ArpeVST mixer: one strip per part"><img src="../assets/img/plugins/arpevst-pro/mixer-1600.webp" srcset="../assets/img/plugins/arpevst-pro/mixer-800.webp 800w, ../assets/img/plugins/arpevst-pro/mixer-1600.webp 1600w" sizes="(max-width:1180px) 92vw, 1132px" alt="The ArpeVST mixer: one strip per part" width="1600" height="290" loading="lazy"></button></div></div></section>
 
-<!-- BAND 2: improv -->
-<section class="section">
-  <div class="wrap band flip">
-    <div class="band-text reveal">
-      <span class="eyebrow">The soloist</span>
-      <h2>An improviser that listens.</h2>
-      <p>Pick one of twelve styles and the soloist plays phrases in question-and-answer pairs, reusing and developing motifs like a human player would. Switch on interaction and it listens to what you play, then answers — or trades bars with you.</p>
-      <ul>
-        <li>Intensity, creativity, syncopation, leaps, tension, chromaticism</li>
-        <li>Phrase length, rests, feel ahead of or behind the beat, humanize</li>
-        <li>A safety setting keeps the solo musical, even when you push it</li>
-      </ul>
-    </div>
-    <div class="reveal panel-narrow">
-      <button class="shot" data-full="../assets/img/plugins/arpevst-pro/improv-panel-1600.webp" data-alt="The Improv panel of ArpeVST"><img src="../assets/img/plugins/arpevst-pro/improv-panel-800.webp" alt="The Improv panel of ArpeVST" width="300" height="728" loading="lazy"></button>
-      <span class="shot-cap">The Improv panel</span>
-    </div>
-  </div>
-</section>
+<section class="section"><div class="wrap">
+  <div class="sh"><h2>From idea to finished arrangement</h2></div>
+  <dl class="facts"><div><dt>Inspire</dt><dd>One click randomises the settings within musical limits. Lock the sections you love, and everything can be undone.</dd></div><div><dt>Song mode</dt><dd>Build a whole structured song: intro, verses, choruses, bridge, solo and outro, in major, minor, dorian or mixolydian.</dd></div><div><dt>Drag to your DAW</dt><dd>Drag the result into your arrangement as a MIDI file with one track per part. <b>Capture</b> saves the last 64 bars you heard.</dd></div><div><dt>Your sounds</dt><dd>Built-in instruments for instant preview, or send each part on its own MIDI channel to the instruments you already own.</dd></div><div><dt>Play live</dt><dd>Feed it chords from your keyboard with live quantize, or take the lead and let the band follow. MIDI learn is built in.</dd></div><div><dt>Fast to work with</dt><dd>A/B comparison, undo and redo, a preset browser, a resizable window from 75% to 200%, and a tooltip on every control.</dd></div></dl>
+</div></section>
 
-<!-- BAND 3: band + mixer -->
-<section class="section alt">
-  <div class="wrap">
-    <div class="center">
-      <span class="eyebrow">The rhythm section</span>
-      <h2>Bass, comping and drums that follow you.</h2>
-      <p class="lead">Each part has its own style and range, its own channel and, in your DAW, its own audio output.</p>
-    </div>
-    <div class="features">
-      <div class="feature reveal"><div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M3 12c3 0 3-6 6-6s3 12 6 12 3-6 6-6"/></svg></div><h3>Bass</h3><p>Walking, two-feel, root eighths, bossa, tumbao, funk or pedal — or let it follow the soloist's style.</p></div>
-      <div class="feature reveal"><div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><rect x="3" y="6" width="18" height="12" rx="2"/><path d="M8 6v7M12 6v7M16 6v7"/></svg></div><h3>Comping</h3><p>Shell, rootless, drop 2, quartal and triad voicings with nine rhythmic patterns, from Charleston to offbeat skank.</p></div>
-      <div class="feature reveal"><div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="12" r="8"/><circle cx="12" cy="12" r="2.5"/></svg></div><h3>Drums</h3><p>Swing, brushes, bossa, samba, funk, pop, rock, half-time, shuffle, ballad, lo-fi and ambient pulse, with fills every 4, 8 or 16 bars.</p></div>
-    </div>
-    <div class="reveal" style="margin-top:40px">
-      <button class="shot" data-full="../assets/img/plugins/arpevst-pro/mixer-1600.webp" data-alt="The ArpeVST mixer: one strip per part"><img src="../assets/img/plugins/arpevst-pro/mixer-1600.webp" alt="The ArpeVST mixer: one strip per part" width="1380" height="250" loading="lazy"></button>
-      <span class="shot-cap">The mixer — one colour-coded strip per part, with On / Mute / Solo, routing and volume</span>
-    </div>
-  </div>
-</section>
+<section class="section sand"><div class="wrap know">
+  <div><h2>Good to know</h2><table class="table"><tr><th scope="row">Version</th><td>2.2.0</td></tr><tr><th scope="row">Formats</th><td>VST3 plugin and standalone application</td></tr><tr><th scope="row">System</th><td>Windows 10 / 11, 64-bit</td></tr><tr><th scope="row">Meters</th><td>2/4, 3/4, 4/4, 5/4, 6/8, 7/8, 9/8, 12/8</td></tr><tr><th scope="row">Download</th><td>10.6 MB</td></tr><tr><th scope="row">Price</th><td>Free</td></tr><tr><th scope="row">Licence</th><td><a href="../legal.html#licences">Read the terms</a></td></tr></table></div>
+  <div class="qa"><h2>Questions</h2><details><summary>Which DAWs does it work with?</summary><p>Any DAW that loads VST3 instruments on Windows, such as Ableton Live, FL Studio, Reaper, Cubase, Studio One and Bitwig. A standalone version is included too.</p></details><details><summary>Does it make sound by itself?</summary><p>Yes. Built-in instruments let you hear all six parts straight away. MIDI is always sent as well, so you can route each part to your own instruments.</p></details><details><summary>Can I use what it generates in my own music?</summary><p>Absolutely. The progressions, melodies, bass lines and drum patterns it creates are yours to use in any project.</p></details><details><summary>How do I get the result into my arrangement?</summary><p>Drag the <b>Drag</b> button of the header onto a track. You get a MIDI file with one track per part. <b>Export</b> saves the same file to disk.</p></details></div>
+</div></section>
 
-<!-- MORE FEATURES -->
-<section class="section">
-  <div class="wrap">
-    <div class="center">
-      <span class="eyebrow">Made for your workflow</span>
-      <h2>From idea to finished arrangement.</h2>
-    </div>
-    <div class="features">
-      <div class="feature reveal"><div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l2.2 5.6L20 9l-4.4 3.8L17 19l-5-3-5 3 1.4-6.2L4 9l5.8-.4z"/></svg></div><h3>Inspire</h3><p>One click randomises the settings within musical limits. Lock the sections you love, and everything can be undone.</p></div>
-      <div class="feature reveal"><div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 18V8l8-4 8 4v10M9 18v-5h6v5"/></svg></div><h3>Song mode</h3><p>Build a whole structured song — intro, verses, choruses, bridge, solo, outro — in major, minor, dorian or mixolydian.</p></div>
-      <div class="feature reveal"><div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v12m0 0l-5-5m5 5l5-5M4 20h16"/></svg></div><h3>Drag to your DAW</h3><p>Drag the result into your arrangement as a MIDI file with one track per part. <b>Capture</b> saves the last 64 bars you heard.</p></div>
-      <div class="feature reveal"><div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M5 12h14M12 5v14"/></svg></div><h3>Your sounds, your routing</h3><p>Built-in instruments for instant preview, or send each part on its own MIDI channel to the instruments you already own.</p></div>
-      <div class="feature reveal"><div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 12h4l3-8 4 16 3-8h4"/></svg></div><h3>Play live</h3><p>Feed it chords from your keyboard with live quantize, or take the lead and let the band follow. MIDI learn is built in.</p></div>
-      <div class="feature reveal"><div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 4h16v16H4zM4 9h16M9 4v16"/></svg></div><h3>Fast to work with</h3><p>A/B comparison, undo and redo, a preset browser, a resizable window from 75% to 200%, and a tooltip on every control.</p></div>
-    </div>
-  </div>
-</section>
+<section class="section"><div class="wrap"><div class="sh"><h2>More audio plugins</h2><div><a class="go" href="index.html">All audio plugins <svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></div></div><div class="tiles"><article class="tile" style="--t:#1E4C45"><div class="tile-view"><img src="../assets/img/plugins/arpesynth-pro/main-window-1600.webp" srcset="../assets/img/plugins/arpesynth-pro/main-window-800.webp 800w, ../assets/img/plugins/arpesynth-pro/main-window-1600.webp 1280w" sizes="(max-width:620px) 92vw, (max-width:980px) 45vw, 360px" alt="" width="1280" height="800" loading="lazy"></div><h3><a href="arpesynth-pro.html">ArpeSynth</a></h3><p>A generous wavetable synth with 5,000 sounds.</p></article><article class="tile" style="--t:#582813"><div class="tile-view"><img src="../assets/img/plugins/arpetechdrums-pro/main-window-1600.webp" srcset="../assets/img/plugins/arpetechdrums-pro/main-window-800.webp 800w, ../assets/img/plugins/arpetechdrums-pro/main-window-1600.webp 1280w" sizes="(max-width:620px) 92vw, (max-width:980px) 45vw, 360px" alt="" width="1280" height="800" loading="lazy"></div><h3><a href="arpetechdrums-pro.html">ArpeTechDrums</a></h3><p>16 pads and 1,200 sounds for techno and trance.</p></article><article class="tile" style="--t:#194B34"><div class="tile-view"><img src="../assets/img/plugins/arpemaster-pro/main-window-1600.webp" srcset="../assets/img/plugins/arpemaster-pro/main-window-800.webp 800w, ../assets/img/plugins/arpemaster-pro/main-window-1600.webp 1600w" sizes="(max-width:620px) 92vw, (max-width:980px) 45vw, 360px" alt="" width="1600" height="1000" loading="lazy"></div><h3><a href="arpemaster-pro.html">ArpeMaster</a></h3><p>A complete mastering chain in one plugin.</p></article></div></div></section>
 
-<!-- GALLERY -->
-<section class="section alt">
-  <div class="wrap">
-    <div class="center">
-      <span class="eyebrow">Screenshots</span>
-      <h2>A closer look.</h2>
-    </div>
-    <div class="gallery">
-      <div class="wide"><button class="shot" data-full="../assets/img/plugins/arpevst-pro/main-window-1600.webp" data-alt="Main window — harmony, canvas and progression editor"><img src="../assets/img/plugins/arpevst-pro/main-window-1600.webp" alt="Main window — harmony, canvas and progression editor" width="1280" height="800" loading="lazy"></button><span class="shot-cap">Harmony, canvas and progression editor</span></div>
-      <div class="wide" style="max-width:760px;margin-inline:auto"><button class="shot" data-full="../assets/img/plugins/arpevst-pro/canvas-1600.webp" data-alt="The real-time canvas with voice paths"><img src="../assets/img/plugins/arpevst-pro/canvas-800.webp" alt="The real-time canvas with voice paths" width="800" height="416" loading="lazy"></button><span class="shot-cap">The real-time canvas</span></div>
-    </div>
-  </div>
-</section>
-
-<!-- SPEC -->
-<section class="section">
-  <div class="wrap" style="max-width:860px">
-    <div class="center"><span class="eyebrow">Details</span><h2>Good to know.</h2></div>
-    <table class="spec reveal">
-      <tr><th>Version</th><td>2.2.0 — December 2026</td></tr>
-      <tr><th>Formats</th><td>VST3 plugin and standalone application</td></tr>
-      <tr><th>System</th><td>Windows 10 / 11, 64-bit</td></tr>
-      <tr><th>Meters</th><td>2/4, 3/4, 4/4, 5/4, 6/8, 7/8, 9/8, 12/8</td></tr>
-      <tr><th>Size</th><td>10.6 MB</td></tr>
-      <tr><th>Price</th><td>Free</td></tr>
-      <tr><th>Checksum (SHA-256)</th><td class="hash">c2a95c8bf25049b830c0bb209284bcf9b389788c882a14184f24ebfceb80ddd3</td></tr>
-    </table>
-  </div>
-</section>
-
-<!-- DOWNLOAD -->
-<section class="section" id="download" style="padding-top:0">
-  <div class="wrap">
-    <div class="dl reveal">
-      <div>
-        <h2>Get ArpeVST. It's free.</h2>
-        <p>No account, no ads, no time limit. Download the installer, run it, and find ArpeVST in your DAW's plugin list.</p>
-      </div>
-      <div>
-        <a class="btn btn-primary" href="https://github.com/MetaGLSL3/Arpe/releases/download/arpevst-v2.2.0/ArpeVSTPro-2.2.0-Setup.exe" download>
-          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12m0 0l-5-5m5 5l5-5M4 20h16"/></svg>
-          Download for Windows
-        </a>
-        <p class="note">Windows may show a security prompt for new software — it is expected. <a href="../install.html#smartscreen">Here is what to do</a>.</p>
-      </div>
-    </div>
-  </div>
-</section>
-
-<!-- FAQ -->
-<section class="section" style="padding-top:0">
-  <div class="wrap faq" style="max-width:860px">
-    <h2 class="center">Questions</h2>
-    <details><summary>Which DAWs does it work with?</summary><p>Any DAW that loads VST3 instruments on Windows, such as Ableton Live, FL Studio, Reaper, Cubase, Studio One and Bitwig. A standalone version is included too.</p></details>
-    <details><summary>Does it make sound by itself?</summary><p>Yes. Built-in instruments let you hear all six parts straight away. MIDI is always sent as well, so you can route each part to your own instruments.</p></details>
-    <details><summary>Can I use what it generates in my own music?</summary><p>Absolutely. The progressions, melodies, bass lines and drum patterns it creates are yours to use in any project.</p></details>
-    <details><summary>How do I get the result into my arrangement?</summary><p>Drag the <b>Drag</b> button of the header onto a track. You get a MIDI file with one track per part. <b>Export</b> saves the same file to disk.</p></details>
-  </div>
-</section>
-
-<!-- RELATED -->
-<section class="section alt">
-  <div class="wrap">
-    <div class="center"><span class="eyebrow">Also in Plugins</span><h2>They go well together.</h2></div>
-    <div class="grid grid-3" style="margin-top:40px">
-      <a class="card pcard reveal" href="arpesynth-pro.html" style="--c:#2ED3C6"><div class="pcard-top"><img src="../assets/img/plugins/arpesynth-pro/poster.jpg" alt="" style="width:100%;height:100%;border-radius:0;object-fit:cover;box-shadow:none"></div><div class="pcard-body"><span class="tag">Instrument</span><h3>ArpeSynth</h3><p>A generous wavetable synth with 5,000 sounds.</p></div></a>
-      <a class="card pcard reveal" href="arpetechdrums-pro.html" style="--c:#FF6B2C"><div class="pcard-top"><img src="../assets/img/plugins/arpetechdrums-pro/poster.jpg" alt="" style="width:100%;height:100%;border-radius:0;object-fit:cover;box-shadow:none"></div><div class="pcard-body"><span class="tag">Instrument</span><h3>ArpeTechDrums</h3><p>16 pads, 1,200 sounds, 100% techno and trance.</p></div></a>
-      <a class="card pcard reveal" href="arpemaster-pro.html" style="--c:#1FD18B"><div class="pcard-top"><img src="../assets/img/plugins/arpemaster-pro/poster.jpg" alt="" style="width:100%;height:100%;border-radius:0;object-fit:cover;box-shadow:none"></div><div class="pcard-body"><span class="tag">Effect</span><h3>ArpeMaster</h3><p>A complete mastering chain in one plugin.</p></div></a>
-    </div>
-  </div>
-</section>
-
+<section class="end dark" id="download"><div class="wrap">
+  <h2>Get ArpeVST. It’s&nbsp;free.</h2>
+  <p class="big">No account, no ads, no time limit. Download the installer, run it, and find ArpeVST in your DAW’s plugin list.</p>
+  <div class="acts"><a class="btn btn-primary" href="https://github.com/MetaGLSL3/Arpe/releases/download/arpevst-v2.2.0/ArpeVSTPro-2.2.0-Setup.exe" download><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4v11M7 11l5 5 5-5M5 20h14"/></svg> Download for Windows</a></div>
+  <p class="fine">Version 2.2.0 · 10.6 MB. Windows may show a security prompt, because the installer is not signed. <a href="../install.html#smartscreen">What to do</a></p>
+  <details class="sum"><summary>Check your download (SHA-256)</summary><p><code>c2a95c8bf25049b830c0bb209284bcf9b389788c882a14184f24ebfceb80ddd3</code></p></details>
+</div></section>
 </main>
 
 <footer class="site-footer">
   <div class="wrap">
-    <div class="footer-grid">
-      <div class="footer-brand"><img src="../assets/img/logo.svg" alt="Arpe by MetaGLSL" width="170" height="48"><p>Free plugins for electronic music makers.</p></div>
-      <div><p class="fh">Plugins</p><ul><li><a href="arpevst-pro.html">ArpeVST</a></li><li><a href="arpesynth-pro.html">ArpeSynth</a></li><li><a href="arpeprothet-pro.html">ArpeProthet</a></li><li><a href="arpesid-pro.html">ArpeSID</a></li><li><a href="arpetechdrums-pro.html">ArpeTechDrums</a></li><li><a href="arpeseqlfo-pro.html">ArpeSeqLFO</a></li><li><a href="arpemaster-pro.html">ArpeMaster</a></li></ul></div>
-      <div><p class="fh">Help</p><ul><li><a href="../downloads.html">Downloads</a></li><li><a href="../install.html">Install guide</a></li><li><a href="../contact.html">Contact</a></li></ul></div>
-      <div><p class="fh">Arpe</p><ul><li><a href="../about.html">About</a></li><li><a href="../legal.html">Legal</a></li><li><a href="mailto:metaglsl@proton.me">metaglsl@proton.me</a></li></ul></div>
+    <div class="foot">
+      <div class="foot-audio"><h2><a href="../audio-plugins/index.html">Audio plugins</a></h2><ul><li><a href="../audio-plugins/arpevst-pro.html">ArpeVST</a></li><li><a href="../audio-plugins/arpesynth-pro.html">ArpeSynth</a></li><li><a href="../audio-plugins/arpeprothet-pro.html">ArpeProthet</a></li><li><a href="../audio-plugins/arpesid-pro.html">ArpeSID</a></li><li><a href="../audio-plugins/arpetechdrums-pro.html">ArpeTechDrums</a></li><li><a href="../audio-plugins/arpeseqlfo-pro.html">ArpeSeqLFO</a></li><li><a href="../audio-plugins/arpedubstep-pro.html">ArpeDubstep</a></li><li><a href="../audio-plugins/arpemaster-pro.html">ArpeMaster</a></li><li><a href="../audio-plugins/arpepads-pro.html">ArpePADS</a></li><li><a href="../audio-plugins/arpewobble.html">ArpeWobble</a></li><li><a href="../audio-plugins/arpefm.html">ArpeFM</a></li><li><a href="../audio-plugins/arpemodular.html">ArpeModular</a></li><li><a href="../audio-plugins/arpetrance.html">ArpeTrance</a></li><li><a href="../audio-plugins/arperumble.html">ArpeRumble</a></li><li><a href="../audio-plugins/arpeacid.html">ArpeAcid</a></li><li><a href="../audio-plugins/arpewave.html">ArpeWave</a></li><li><a href="../audio-plugins/psyrevolution.html">PsyRevolution</a></li><li><a href="../audio-plugins/hybridsynth.html">HybridSynth</a></li><li><a href="../audio-plugins/arperiser.html">ArpeRiser</a></li><li><a href="../audio-plugins/arpestudio.html">ArpeStudio</a></li></ul></div>
+      <div><h2><a href="../shader-tools/index.html">Shader tools</a></h2><ul><li><a href="../shader-tools/gladius.html">GLadius</a></li><li><a href="../shader-tools/sliders-gl.html">Sliders GL</a></li><li><a href="../shader-tools/petit-editeur-glsl.html">Le Petit Editeur GLSL</a></li><li><a href="../shader-tools/videotoy.html">Videotoy</a></li><li><a href="../shader-tools/video-converter.html">Video Converter for Shaders</a></li></ul></div>
+      <div><h2><a href="../windows-utilities/index.html">Windows utilities</a></h2><ul><li><a href="../windows-utilities/numiseuro.html">NumisEuro</a></li><li><a href="../windows-utilities/sophia-win11.html">Sophia for Windows 11</a></li><li><a href="../windows-utilities/markdown-editor.html">MarkDown Editor</a></li><li><a href="../windows-utilities/nothingearpc.html">NothingEarPC</a></li></ul><h2><a href="../games/index.html">Games</a></h2><ul><li><a href="../games/abuse.html">Abuse</a></li></ul></div>
+      <div><h2>Arpe</h2><ul><li><a href="../downloads.html">Downloads</a></li><li><a href="../latest.html">Latest</a></li><li><a href="../install.html">Install guide</a></li><li><a href="../about.html">About</a></li><li><a href="../contact.html">Contact</a></li><li><a href="../legal.html">Legal</a></li></ul></div>
     </div>
-    <div class="footer-bottom"><span>© 2026 Patrick JAILLET - MetaGLSL. All rights reserved.</span><span>VST is a trademark of Steinberg Media Technologies GmbH.</span></div>
+    <div class="foot-end"><span>© 2026 Patrick JAILLET - MetaGLSL. All rights reserved.</span><a href="mailto:metaglsl@proton.me">metaglsl@proton.me</a><span>VST is a trademark of Steinberg Media Technologies GmbH.</span></div>
   </div>
 </footer>
 

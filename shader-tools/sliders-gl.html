@@ -5,187 +5,84 @@
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Sliders GL — Free Shadertoy-compatible GLSL editor for Windows | Arpe by MetaGLSL</title>
 <meta name="description" content="Sliders GL is a free GLSL shader editor with a Blender-style interface, precise uniform sliders, direct Shadertoy import and export to image, video, HTML and project ZIP.">
-<meta property="og:title" content="Sliders GL — Free Shadertoy-compatible GLSL editor for Windows">
+<meta property="og:title" content="Sliders GL — Free Shadertoy-compatible GLSL editor for Windows | Arpe by MetaGLSL">
 <meta property="og:description" content="A free Shadertoy-compatible GLSL editor with precise sliders and a Blender-style interface.">
 <meta property="og:type" content="website">
 <meta property="og:image" content="https://metaglsl3.github.io/Arpe/assets/img/plugins/sliders-gl/poster.jpg">
-<meta name="theme-color" content="#2ED3C6">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#1A2B26">
 <script>document.documentElement.className+=" js"</script>
 <link rel="icon" href="../assets/img/favicon.svg" type="image/svg+xml">
 <link rel="preload" href="../assets/fonts/inter-var.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="../assets/fonts/poppins-700.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="../assets/css/style.css">
-<link rel="stylesheet" href="../assets/css/product.css">
-<style>:root{--accent:#2ED3C6;--accent-ink:#14121F;--accent-text:#0A6B64;--accent-soft:#DDF7F4}</style>
-<script type="application/ld+json">
-[{"@context": "https://schema.org", "@type": "SoftwareApplication", "name": "Sliders GL", "applicationCategory": "DesignApplication", "operatingSystem": "Windows 10, Windows 11 (64-bit)", "softwareVersion": "1.0.1", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}, "author": {"@type": "Person", "name": "Patrick JAILLET - MetaGLSL"}}, {"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://metaglsl3.github.io/Arpe/"}, {"@type": "ListItem", "position": 2, "name": "Shader & Graphics Tools", "item": "https://metaglsl3.github.io/Arpe/shader-tools/"}, {"@type": "ListItem", "position": 3, "name": "Sliders GL"}]}]
-</script>
+<link rel="stylesheet" href="../assets/css/site.css">
+<style>:root{--accent:#2ED3C6;--accent-ink:#17120E;--accent-hi:#5CDDD3;--bright:#2ED3C6;--deep:#1A2B26;--deep-2:#1C3933;--deep-line:#1F544D;--accent-text:#0A6B64}</style>
+<script type="application/ld+json">[{"@context": "https://schema.org", "@type": "SoftwareApplication", "name": "Sliders GL", "applicationCategory": "DesignApplication", "operatingSystem": "Windows 10, Windows 11 (64-bit)", "softwareVersion": "1.0.1", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}, "author": {"@type": "Person", "name": "Patrick JAILLET - MetaGLSL"}}, {"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://metaglsl3.github.io/Arpe/"}, {"@type": "ListItem", "position": 2, "name": "Shader & Graphics Tools", "item": "https://metaglsl3.github.io/Arpe/shader-tools/"}, {"@type": "ListItem", "position": 3, "name": "Sliders GL"}]}]</script>
 </head>
-<body>
+<body class="product">
 <a class="skip" href="#main">Skip to content</a>
-
 <header class="site-header">
   <div class="wrap nav">
-    <a class="brand" href="../index.html" aria-label="Arpe by MetaGLSL — home"><img src="../assets/img/logo.svg" alt="Arpe by MetaGLSL" width="160" height="44"></a>
-    <button class="burger" aria-label="Menu" aria-expanded="false"><span></span></button>
-    <ul class="nav-links">
-      <li><a href="index.html" aria-current="page">Shader & Graphics Tools</a></li>
-      <li><a href="../latest.html">Latest</a></li>
-      <li><a href="../install.html">Install</a></li>
-      <li><a href="../about.html">About</a></li>
-      <li><a href="../contact.html">Contact</a></li>
-      <li><a class="btn btn-primary btn-sm" href="../downloads.html">Download</a></li>
-    </ul>
+    <a class="brand" href="../index.html" aria-label="Arpe by MetaGLSL, home"><svg class="mark" viewBox="0 0 46 52" width="35" height="40" aria-hidden="true"><g fill="none" stroke-linecap="round" stroke-width="3.4" transform="translate(0 -2)"><path d="M2 8C14 8 24 28 36 28" stroke="#FF5C8A"/><path d="M2 20C14 20 24 8 36 8" stroke="#8F77FF"/><path d="M2 32C14 32 24 48 36 48" stroke="#2ED3C6"/><path d="M2 44C14 44 24 32 36 32" stroke="#FFB020"/><circle cx="40" cy="28" r="3.2" stroke="#FF5C8A"/><circle cx="40" cy="8" r="3.2" stroke="#8F77FF"/><circle cx="40" cy="48" r="3.2" stroke="#2ED3C6"/><circle cx="40" cy="32" r="3.2" stroke="#FFB020"/></g></svg><span><b>Arpe</b><small>by MetaGLSL</small></span></a>
+    <button class="burger" type="button" aria-label="Menu" aria-expanded="false" aria-controls="menu"><span></span></button>
+    <nav id="menu" class="menu" aria-label="Main"><ul>
+      <li><a href="../audio-plugins/index.html">Audio plugins</a></li><li><a href="../shader-tools/index.html" aria-current="page">Shader tools</a></li><li><a href="../windows-utilities/index.html">Utilities</a></li><li><a href="../games/index.html">Games</a></li>
+      <li><a href="../latest.html">Latest</a></li><li><a href="../install.html">Install</a></li>
+      <li><a class="btn btn-primary btn-sm" href="../downloads.html">Downloads</a></li>
+    </ul></nav>
   </div>
 </header>
 
 <main id="main">
-
-<section class="hero on-dark">
-  <div class="wrap hero-grid">
-    <div>
-      <div class="crumbs"><a href="../index.html">Home</a> &nbsp;/&nbsp; <a href="index.html">Shader & Graphics Tools</a> &nbsp;/&nbsp; Sliders GL</div>
-      <div class="hero-id">
-        <img src="../assets/img/plugins/sliders-gl/icon.png" alt="Sliders GL icon" width="68" height="68">
-        <span class="tag">GLSL editor · Shader tool</span>
-      </div>
-      <h1>Sliders GL</h1>
-      <p class="lead">A shader editor built around sliders: tweak every uniform precisely, watch the result live, and bring shaders in straight from Shadertoy.</p>
-      <a class="btn btn-primary" href="https://github.com/MetaGLSL3/Arpe/releases/download/sliders-gl-v1.0.1/Sliders.GL_1.0.1_x64-setup.exe" download>
-        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12m0 0l-5-5m5 5l5-5M4 20h16"/></svg>
-        Download free · v1.0.1 (7.5 MB)
-      </a>
-      <a class="btn btn-ghost" href="#features">Discover</a>
-      <div class="hero-meta"><span>100% free</span><span>Offline</span><span>Windows 64-bit</span></div>
-    </div>
-    <div class="device reveal">
-      <img src="../assets/img/plugins/sliders-gl/main-window-800.webp" alt="Sliders GL main window" width="800" height="433" style="width:100%;height:auto;display:block">
-    </div>
+<section class="ph" style="--n:11"><div class="wrap">
+  <nav class="crumbs" aria-label="Breadcrumb"><ol><li><a href="../index.html">Home</a></li><li><a href="index.html">Shader &amp; Graphics Tools</a></li><li><span aria-current="page">Sliders GL</span></li></ol></nav>
+  <h1>Sliders GL</h1>
+  <div class="ph-info">
+    <img src="../assets/img/plugins/sliders-gl/icon.png" alt="" width="84" height="84">
+    <p class="lead">A shader editor built around sliders: tweak every uniform precisely, watch the result live, and bring shaders in straight from Shadertoy.</p>
+    <div class="ph-get"><a class="btn btn-primary" href="https://github.com/MetaGLSL3/Arpe/releases/download/sliders-gl-v1.0.1/Sliders.GL_1.0.1_x64-setup.exe" download><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4v11M7 11l5 5 5-5M5 20h14"/></svg> Download for Windows</a><p>Free · version 1.0.1 · 7.5 MB</p></div>
   </div>
-</section>
+</div></section>
 
-<div class="wrap">
-  <div class="stats">
-    <div class="stat"><b>4</b><span>export formats: image, video, HTML, project ZIP</span></div>
-    <div class="stat"><b>1</b><span>step to import a Shadertoy shader</span></div>
-    <div class="stat"><b>7.5</b><span>MB only, a light installer</span></div>
-    <div class="stat"><b>100%</b><span>offline once installed</span></div>
-  </div>
-</div>
+<div class="wrap pw"><div class="pw-frame" style="max-width:1600px"><button class="shot" type="button" data-full="../assets/img/plugins/sliders-gl/main-window-1600.webp" data-alt="Sliders GL main window"><img src="../assets/img/plugins/sliders-gl/main-window-1600.webp" srcset="../assets/img/plugins/sliders-gl/main-window-800.webp 800w, ../assets/img/plugins/sliders-gl/main-window-1600.webp 1600w" sizes="(max-width:1180px) 92vw, 1132px" alt="Sliders GL main window" width="1600" height="867" fetchpriority="high"></button></div></div>
 
-<section class="section" id="features">
-  <div class="wrap center">
-    <span class="eyebrow">Shaders, hands on</span>
-    <h2>Edit the code, then play with the numbers.</h2>
-    <p class="lead">Sliders GL pairs a Monaco code editor with a Blender-style interface, so the code, the preview and the controls all stay in view.</p>
-    <div class="pill-row reveal"><span class="pill">Monaco editor</span><span class="pill">Uniform sliders</span><span class="pill">Shadertoy import</span><span class="pill">Image export</span><span class="pill">Video export</span><span class="pill">HTML export</span><span class="pill">Project ZIP</span><span class="pill">Presets</span><span class="pill">Help center</span></div>
-  </div>
-</section>
+<section class="section" id="features"><div class="wrap">
+  <div class="sh"><h2>Edit the code, then play with the numbers</h2><p>Sliders GL pairs a Monaco code editor with a Blender-style interface, so the code, the preview and the controls all stay in view.</p></div>
+  <ul class="chain"><li>Monaco editor</li><li>Uniform sliders</li><li>Shadertoy import</li><li>Image export</li><li>Video export</li><li>HTML export</li><li>Project ZIP</li><li>Presets</li><li>Help center</li></ul>
+</div></section>
 
-<section class="section alt">
-  <div class="wrap band">
-    <div class="band-text reveal">
-      <span class="eyebrow">The workspace</span>
-      <h2>Code, preview and controls together.</h2>
-      <p>Write GLSL in a full-featured code editor, see it run in the preview, and tune every uniform with precise sliders. Paste a Shadertoy ID or URL to import a shader directly.</p>
-      <ul>
-        <li>Library and presets to start from</li>
-        <li>Export a frame as an image, a video, a standalone HTML page or a whole project ZIP</li>
-        <li>Built-in help center, and everything works offline</li>
-      </ul>
-    </div>
-    <div class="reveal">
-      <button class="shot" data-full="../assets/img/plugins/sliders-gl/main-window-1600.webp" data-alt="The Sliders GL workspace"><img src="../assets/img/plugins/sliders-gl/main-window-800.webp" srcset="../assets/img/plugins/sliders-gl/main-window-800.webp 800w, ../assets/img/plugins/sliders-gl/main-window-1600.webp 1600w" sizes="(max-width:900px) 100vw, 640px" alt="The Sliders GL workspace" width="1600" height="867" loading="lazy"></button><span class="shot-cap">The Sliders GL workspace — click to enlarge</span>
-    </div>
-  </div>
-</section>
+<section class="section sand"><div class="wrap"><div class="plain"><div><h2>Code, preview and controls together</h2><p>Write GLSL in a full-featured code editor, see it run in the preview, and tune every uniform with precise sliders. Paste a Shadertoy ID or URL to import a shader directly.</p></div><div><ul class="rows"><li>Library and presets to start from</li><li>Export a frame as an image, a video, a standalone HTML page or a whole project ZIP</li><li>Built-in help center, and everything works offline</li></ul></div></div></div></section>
 
-<section class="section">
-  <div class="wrap">
-    <div class="center">
-      <span class="eyebrow">Made for shader makers</span>
-      <h2>Useful from the first minute.</h2>
-    </div>
-    <div class="features">
-      <div class="feature reveal"><div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 4v16M12 4v16M19 4v16"/><circle cx="5" cy="9" r="2"/><circle cx="12" cy="15" r="2"/><circle cx="19" cy="8" r="2"/></svg></div><h3>Precise sliders</h3><p>Every uniform gets a slider you can set exactly.</p></div>
-      <div class="feature reveal"><div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v12m0 0l-5-5m5 5l5-5M4 20h16"/></svg></div><h3>Shadertoy import</h3><p>Bring a shader in by its ID or URL.</p></div>
-      <div class="feature reveal"><div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l9 5-9 5-9-5zM3 13l9 5 9-5"/></svg></div><h3>Familiar interface</h3><p>A Blender-style layout.</p></div>
-      <div class="feature reveal"><div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 20l4-1 11-11-3-3L5 16zM14 6l3 3"/></svg></div><h3>Real code editor</h3><p>The Monaco editor, the one behind many popular code editors.</p></div>
-      <div class="feature reveal"><div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 6a2 2 0 012-2h4l2 3h8a2 2 0 012 2v9a2 2 0 01-2 2H5a2 2 0 01-2-2z"/></svg></div><h3>Export anywhere</h3><p>Image, video, standalone HTML or a project ZIP.</p></div>
-      <div class="feature reveal"><div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l8 3v6c0 5-3.5 8-8 9-4.5-1-8-4-8-9V6z"/></svg></div><h3>Offline-first</h3><p>Install it once and keep working without a connection.</p></div>
-    </div>
-  </div>
-</section>
+<section class="section"><div class="wrap">
+  <div class="sh"><h2>Useful from the first minute</h2></div>
+  <dl class="facts"><div><dt>Precise sliders</dt><dd>Every uniform gets a slider you can set exactly.</dd></div><div><dt>Shadertoy import</dt><dd>Bring a shader in by its ID or URL.</dd></div><div><dt>Familiar interface</dt><dd>A Blender-style layout.</dd></div><div><dt>Real code editor</dt><dd>The Monaco editor, the one behind many popular code editors.</dd></div><div><dt>Export anywhere</dt><dd>Image, video, standalone HTML or a project ZIP.</dd></div><div><dt>Offline-first</dt><dd>Install it once and keep working without a connection.</dd></div></dl>
+</div></section>
 
-<section class="section">
-  <div class="wrap" style="max-width:860px">
-    <div class="center"><span class="eyebrow">Details</span><h2>Good to know.</h2></div>
-    <table class="spec reveal">
-      <tr><th>Version</th><td>1.0.1 — December 2026</td></tr>
-      <tr><th>Formats</th><td>Windows application (installer)</td></tr>
-      <tr><th>System</th><td>Windows 10 / 11, 64-bit</td></tr>
-      <tr><th>Type</th><td>GLSL shader editor</td></tr>
-      <tr><th>Licence</th><td>MIT licence</td></tr>
-      <tr><th>Size</th><td>7.5 MB</td></tr>
-      <tr><th>Price</th><td>Free</td></tr>
-      <tr><th>Checksum (SHA-256)</th><td class="hash">23747efd116dd4a7672c11c284a76200794ecf054141a21a1c30704f0fcaa273</td></tr>
-    </table>
-  </div>
-</section>
+<section class="section sand"><div class="wrap know">
+  <div><h2>Good to know</h2><table class="table"><tr><th scope="row">Version</th><td>1.0.1</td></tr><tr><th scope="row">Formats</th><td>Windows application (installer)</td></tr><tr><th scope="row">System</th><td>Windows 10 / 11, 64-bit</td></tr><tr><th scope="row">Type</th><td>GLSL shader editor</td></tr><tr><th scope="row">Licence</th><td>MIT licence</td></tr><tr><th scope="row">Download</th><td>7.5 MB</td></tr><tr><th scope="row">Price</th><td>Free</td></tr><tr><th scope="row">Licence</th><td><a href="../legal.html#licences">Read the terms</a></td></tr></table></div>
+  <div class="qa"><h2>Questions</h2><details><summary>Is it compatible with Shadertoy?</summary><p>Yes. It is designed to run Shadertoy-style shaders, and it can import a shader from its ID or URL.</p></details><details><summary>Does it need an internet connection?</summary><p>Only to import from Shadertoy. Everything else works offline.</p></details><details><summary>What can I export?</summary><p>A frame as an image, a video, a standalone HTML page, or the whole project as a ZIP file.</p></details><details><summary>Windows shows a warning when I run the installer.</summary><p>This is expected: the installer is not digitally signed. <a href="../install.html#smartscreen">Here is exactly what to do</a>.</p></details></div>
+</div></section>
 
-<section class="section" id="download" style="padding-top:0">
-  <div class="wrap">
-    <div class="dl reveal">
-      <div>
-        <h2>Get Sliders GL. It's free.</h2>
-        <p>No account, no ads, no time limit. Download the installer and run it.</p>
-      </div>
-      <div>
-        <a class="btn btn-primary" href="https://github.com/MetaGLSL3/Arpe/releases/download/sliders-gl-v1.0.1/Sliders.GL_1.0.1_x64-setup.exe" download>
-          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12m0 0l-5-5m5 5l5-5M4 20h16"/></svg>
-          Download for Windows · 7.5 MB
-        </a>
-        
-        <p class="note">Windows may show a security prompt for new software — it is expected. <a href="../install.html#smartscreen">Here is what to do</a>.</p>
-      </div>
-    </div>
-  </div>
-</section>
+<section class="section"><div class="wrap"><div class="sh"><h2>More shader tools</h2><div><a class="go" href="index.html">All shader &amp; graphics tools <svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></div></div><div class="tiles two"><article class="tile" style="--t:#1A4640"><div class="tile-view"><img src="../assets/img/plugins/petit-editeur-glsl/main-window-1600.webp" srcset="../assets/img/plugins/petit-editeur-glsl/main-window-800.webp 800w, ../assets/img/plugins/petit-editeur-glsl/main-window-1600.webp 1600w" sizes="(max-width:620px) 92vw, (max-width:980px) 45vw, 360px" alt="" width="1600" height="960" loading="lazy"></div><h3><a href="petit-editeur-glsl.html">Le Petit Editeur GLSL</a></h3><p>Live-coding, multi-pass shaders and video export.</p></article><article class="tile" style="--t:#352856"><div class="tile-view"><img src="../assets/img/plugins/videotoy/main-window-1600.webp" srcset="../assets/img/plugins/videotoy/main-window-800.webp 800w, ../assets/img/plugins/videotoy/main-window-1600.webp 1600w" sizes="(max-width:620px) 92vw, (max-width:980px) 45vw, 360px" alt="" width="1600" height="900" loading="lazy"></div><h3><a href="videotoy.html">Videotoy</a></h3><p>Turn shaders into video, frame by frame.</p></article></div></div></section>
 
-<section class="section" style="padding-top:0">
-  <div class="wrap faq" style="max-width:860px">
-    <h2 class="center">Questions</h2>
-    <details><summary>Is it compatible with Shadertoy?</summary><p>Yes. It is designed to run Shadertoy-style shaders, and it can import a shader from its ID or URL.</p></details>
-    <details><summary>Does it need an internet connection?</summary><p>Only to import from Shadertoy. Everything else works offline.</p></details>
-    <details><summary>What can I export?</summary><p>A frame as an image, a video, a standalone HTML page, or the whole project as a ZIP file.</p></details>
-    <details><summary>Windows shows a warning when I run the installer.</summary><p>This is expected: the installer is not digitally signed. <a href="../install.html#smartscreen">Here is exactly what to do</a>.</p></details>
-  </div>
-</section>
-
-
-<section class="section alt">
-  <div class="wrap">
-    <div class="center"><span class="eyebrow">Also in Shader &amp; Graphics Tools</span><h2>They go well together.</h2></div>
-    <div class="grid grid-3" style="margin-top:40px">
-      <a class="card pcard reveal" href="petit-editeur-glsl.html" style="--c:#22C1B5"><div class="pcard-top"><img src="../assets/img/plugins/petit-editeur-glsl/poster.jpg" alt="" style="width:100%;height:100%;border-radius:0;object-fit:cover;box-shadow:none"></div><div class="pcard-body"><span class="tag">Shader tool</span><h3>Le Petit Editeur GLSL</h3><p>Live-coding, multi-pass shaders with video export.</p></div></a>
-      <a class="card pcard reveal" href="videotoy.html" style="--c:#7C5CFF"><div class="pcard-top"><img src="../assets/img/plugins/videotoy/poster.jpg" alt="" style="width:100%;height:100%;border-radius:0;object-fit:cover;box-shadow:none"></div><div class="pcard-body"><span class="tag">Shader tool</span><h3>Videotoy</h3><p>Turn shaders into video, frame by frame.</p></div></a>
-    </div>
-  </div>
-</section>
-<section class="section"><div class="wrap center"><span class="eyebrow">More from Arpe</span><h2>Other categories.</h2><div class="cta-row" style="justify-content:center;margin-top:24px"><a class="btn btn-line" href="../audio-plugins/index.html">Audio Plugins</a><a class="btn btn-line" href="../games/index.html">Games</a><a class="btn btn-line" href="../windows-utilities/index.html">Windows Utilities</a></div></div></section>
-
-
+<section class="end dark" id="download"><div class="wrap">
+  <h2>Get Sliders GL. It’s&nbsp;free.</h2>
+  <p class="big">No account, no ads, no time limit. Download the installer and run it.</p>
+  <div class="acts"><a class="btn btn-primary" href="https://github.com/MetaGLSL3/Arpe/releases/download/sliders-gl-v1.0.1/Sliders.GL_1.0.1_x64-setup.exe" download><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4v11M7 11l5 5 5-5M5 20h14"/></svg> Download for Windows</a></div>
+  <p class="fine">Version 1.0.1 · 7.5 MB. Windows may show a security prompt, because the installer is not signed. <a href="../install.html#smartscreen">What to do</a></p>
+  <details class="sum"><summary>Check your download (SHA-256)</summary><p><code>23747efd116dd4a7672c11c284a76200794ecf054141a21a1c30704f0fcaa273</code></p></details>
+</div></section>
 </main>
 
 <footer class="site-footer">
   <div class="wrap">
-    <div class="footer-grid">
-      <div class="footer-brand"><img src="../assets/img/logo.svg" alt="Arpe by MetaGLSL" width="170" height="48"><p>Free software for Windows.</p></div>
-      <div><p class="fh">Plugins</p><ul><li><a href="../audio-plugins/arpevst-pro.html">ArpeVST</a></li><li><a href="../audio-plugins/arpesynth-pro.html">ArpeSynth</a></li><li><a href="../audio-plugins/arpeprothet-pro.html">ArpeProthet</a></li><li><a href="../audio-plugins/arpesid-pro.html">ArpeSID</a></li><li><a href="../audio-plugins/arpetechdrums-pro.html">ArpeTechDrums</a></li><li><a href="../audio-plugins/arpeseqlfo-pro.html">ArpeSeqLFO</a></li><li><a href="../audio-plugins/arpemaster-pro.html">ArpeMaster</a></li><li><a href="../audio-plugins/arpedubstep-pro.html">ArpeDubstep</a></li><li><a href="../audio-plugins/arpepads-pro.html">ArpePADS</a></li><li><a href="../audio-plugins/arpewobble.html">ArpeWobble</a></li><li><a href="../audio-plugins/arpefm.html">ArpeFM</a></li><li><a href="../audio-plugins/arpetrance.html">ArpeTrance</a></li><li><a href="../audio-plugins/arpemodular.html">ArpeModular</a></li><li><a href="../audio-plugins/arperiser.html">ArpeRiser</a></li><li><a href="../audio-plugins/arpestudio.html">ArpeStudio</a></li><li><a href="../audio-plugins/arperumble.html">ArpeRumble</a></li><li><a href="../audio-plugins/arpeacid.html">ArpeAcid</a></li><li><a href="../audio-plugins/arpewave.html">ArpeWave</a></li><li><a href="../audio-plugins/psyrevolution.html">PsyRevolution</a></li><li><a href="../audio-plugins/hybridsynth.html">HybridSynth</a></li></ul></div>
-      <div><p class="fh">Help</p><ul><li><a href="../latest.html">Latest</a></li><li><a href="../downloads.html">Downloads</a></li><li><a href="../install.html">Install guide</a></li><li><a href="../contact.html">Contact</a></li></ul></div>
-      <div><p class="fh">Arpe</p><ul><li><a href="../about.html">About</a></li><li><a href="../legal.html">Legal</a></li><li><a href="mailto:metaglsl@proton.me">metaglsl@proton.me</a></li></ul></div>
+    <div class="foot">
+      <div class="foot-audio"><h2><a href="../audio-plugins/index.html">Audio plugins</a></h2><ul><li><a href="../audio-plugins/arpevst-pro.html">ArpeVST</a></li><li><a href="../audio-plugins/arpesynth-pro.html">ArpeSynth</a></li><li><a href="../audio-plugins/arpeprothet-pro.html">ArpeProthet</a></li><li><a href="../audio-plugins/arpesid-pro.html">ArpeSID</a></li><li><a href="../audio-plugins/arpetechdrums-pro.html">ArpeTechDrums</a></li><li><a href="../audio-plugins/arpeseqlfo-pro.html">ArpeSeqLFO</a></li><li><a href="../audio-plugins/arpedubstep-pro.html">ArpeDubstep</a></li><li><a href="../audio-plugins/arpemaster-pro.html">ArpeMaster</a></li><li><a href="../audio-plugins/arpepads-pro.html">ArpePADS</a></li><li><a href="../audio-plugins/arpewobble.html">ArpeWobble</a></li><li><a href="../audio-plugins/arpefm.html">ArpeFM</a></li><li><a href="../audio-plugins/arpemodular.html">ArpeModular</a></li><li><a href="../audio-plugins/arpetrance.html">ArpeTrance</a></li><li><a href="../audio-plugins/arperumble.html">ArpeRumble</a></li><li><a href="../audio-plugins/arpeacid.html">ArpeAcid</a></li><li><a href="../audio-plugins/arpewave.html">ArpeWave</a></li><li><a href="../audio-plugins/psyrevolution.html">PsyRevolution</a></li><li><a href="../audio-plugins/hybridsynth.html">HybridSynth</a></li><li><a href="../audio-plugins/arperiser.html">ArpeRiser</a></li><li><a href="../audio-plugins/arpestudio.html">ArpeStudio</a></li></ul></div>
+      <div><h2><a href="../shader-tools/index.html">Shader tools</a></h2><ul><li><a href="../shader-tools/gladius.html">GLadius</a></li><li><a href="../shader-tools/sliders-gl.html">Sliders GL</a></li><li><a href="../shader-tools/petit-editeur-glsl.html">Le Petit Editeur GLSL</a></li><li><a href="../shader-tools/videotoy.html">Videotoy</a></li><li><a href="../shader-tools/video-converter.html">Video Converter for Shaders</a></li></ul></div>
+      <div><h2><a href="../windows-utilities/index.html">Windows utilities</a></h2><ul><li><a href="../windows-utilities/numiseuro.html">NumisEuro</a></li><li><a href="../windows-utilities/sophia-win11.html">Sophia for Windows 11</a></li><li><a href="../windows-utilities/markdown-editor.html">MarkDown Editor</a></li><li><a href="../windows-utilities/nothingearpc.html">NothingEarPC</a></li></ul><h2><a href="../games/index.html">Games</a></h2><ul><li><a href="../games/abuse.html">Abuse</a></li></ul></div>
+      <div><h2>Arpe</h2><ul><li><a href="../downloads.html">Downloads</a></li><li><a href="../latest.html">Latest</a></li><li><a href="../install.html">Install guide</a></li><li><a href="../about.html">About</a></li><li><a href="../contact.html">Contact</a></li><li><a href="../legal.html">Legal</a></li></ul></div>
     </div>
-    <div class="footer-bottom"><span>© 2026 Patrick JAILLET - MetaGLSL. All rights reserved.</span><span>VST is a trademark of Steinberg Media Technologies GmbH.</span></div>
+    <div class="foot-end"><span>© 2026 Patrick JAILLET - MetaGLSL. All rights reserved.</span><a href="mailto:metaglsl@proton.me">metaglsl@proton.me</a><span>VST is a trademark of Steinberg Media Technologies GmbH.</span></div>
   </div>
 </footer>
 
