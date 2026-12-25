@@ -838,6 +838,36 @@
       }
     },
     {
+      "slug": "shapeshader",
+      "name": "ShapeShader",
+      "category": "shader-tools",
+      "type": "shader tool",
+      "version": "1.0.0",
+      "color": "#3B82F6",
+      "tagline": "Draw shapes, combine them, and get a compact GLSL shader ready for Shadertoy.",
+      "highlights": [
+        "GLSL",
+        "Smooth union",
+        "PNG · SVG"
+      ],
+      "page": "shader-tools/shapeshader.html",
+      "icon": "assets/img/plugins/shapeshader/icon.png",
+      "poster": "assets/img/plugins/shapeshader/poster.jpg",
+      "video": [],
+      "download": {
+        "file": "ShapeShader-1.0.0-setup.exe",
+        "url": "https://github.com/MetaGLSL3/Arpe/releases/download/shapeshader-v1.0.0/ShapeShader-1.0.0-setup.exe",
+        "size_bytes": 21342284,
+        "size_mb": "20.4",
+        "sha256": "14cf73b19928a3cb8bee868f7e4f9d3456dfb0bfc8c4b11d3e8a2396b7013d8a",
+        "platform": "Windows 64-bit",
+        "formats": [
+          "Installer"
+        ],
+        "extra": []
+      }
+    },
+    {
       "slug": "video-converter",
       "name": "Video Converter for Shaders",
       "category": "shader-tools",
