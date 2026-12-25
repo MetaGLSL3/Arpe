@@ -842,24 +842,24 @@
       "name": "ShapeShader",
       "category": "shader-tools",
       "type": "shader tool",
-      "version": "1.0.0",
+      "version": "2.0.0",
       "color": "#3B82F6",
-      "tagline": "Draw shapes, combine them, and get a compact GLSL shader ready for Shadertoy.",
+      "tagline": "Draw shapes, animate them, and get a compact GLSL shader ready for Shadertoy.",
       "highlights": [
         "GLSL",
-        "Smooth union",
-        "PNG · SVG"
+        "Animation · 3D",
+        "PNG · SVG · MP4"
       ],
       "page": "shader-tools/shapeshader.html",
       "icon": "assets/img/plugins/shapeshader/icon.png",
       "poster": "assets/img/plugins/shapeshader/poster.jpg",
       "video": [],
       "download": {
-        "file": "ShapeShader-1.0.0-setup.exe",
-        "url": "https://github.com/MetaGLSL3/Arpe/releases/download/shapeshader-v1.0.0/ShapeShader-1.0.0-setup.exe",
-        "size_bytes": 21342284,
-        "size_mb": "20.4",
-        "sha256": "14cf73b19928a3cb8bee868f7e4f9d3456dfb0bfc8c4b11d3e8a2396b7013d8a",
+        "file": "ShapeShader-2.0.0-setup.exe",
+        "url": "https://github.com/MetaGLSL3/Arpe/releases/download/shapeshader-v2.0.0/ShapeShader-2.0.0-setup.exe",
+        "size_bytes": 22766773,
+        "size_mb": "21.7",
+        "sha256": "97001ad72fe8d3605303b514d57d935279f7bdd12773646a47e310084bbcbb8f",
         "platform": "Windows 64-bit",
         "formats": [
           "Installer"
