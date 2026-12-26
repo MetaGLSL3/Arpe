@@ -838,6 +838,36 @@
       }
     },
     {
+      "slug": "hadrianus",
+      "name": "Hadrianus",
+      "category": "shader-tools",
+      "type": "shader tool",
+      "version": "0.1.0",
+      "color": "#F0B04A",
+      "tagline": "Build 3D shaders with nodes, and export them to the web and to game engines.",
+      "highlights": [
+        "Nodes · 3D",
+        "Web · Godot · Unity · Unreal",
+        "PNG · MP4"
+      ],
+      "page": "shader-tools/hadrianus.html",
+      "icon": "assets/img/plugins/hadrianus/icon.png",
+      "poster": "assets/img/plugins/hadrianus/poster.jpg",
+      "video": [],
+      "download": {
+        "file": "Hadrianus-0.1.0-setup.exe",
+        "url": "https://github.com/MetaGLSL3/Arpe/releases/download/hadrianus-v0.1.0/Hadrianus-0.1.0-setup.exe",
+        "size_bytes": 32795344,
+        "size_mb": "31.3",
+        "sha256": "c3d9a4611f3d3d03a83179faed45ff15daa6d9fee4bf9eea69da8aadfb862764",
+        "platform": "Windows 64-bit",
+        "formats": [
+          "Installer"
+        ],
+        "extra": []
+      }
+    },
+    {
       "slug": "shapeshader",
       "name": "ShapeShader",
       "category": "shader-tools",
