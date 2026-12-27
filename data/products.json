@@ -872,8 +872,8 @@
       "name": "ShapeShader",
       "category": "shader-tools",
       "type": "shader tool",
-      "version": "2.0.0",
-      "color": "#3B82F6",
+      "version": "2.1.0",
+      "color": "#F0834A",
       "tagline": "Draw shapes, animate them, and get a compact GLSL shader ready for Shadertoy.",
       "highlights": [
         "GLSL",
@@ -885,11 +885,11 @@
       "poster": "assets/img/plugins/shapeshader/poster.jpg",
       "video": [],
       "download": {
-        "file": "ShapeShader-2.0.0-setup.exe",
-        "url": "https://github.com/MetaGLSL3/Arpe/releases/download/shapeshader-v2.0.0/ShapeShader-2.0.0-setup.exe",
-        "size_bytes": 22766773,
-        "size_mb": "21.7",
-        "sha256": "97001ad72fe8d3605303b514d57d935279f7bdd12773646a47e310084bbcbb8f",
+        "file": "ShapeShader-2.1.0-setup.exe",
+        "url": "https://github.com/MetaGLSL3/Arpe/releases/download/shapeshader-v2.1.0/ShapeShader-2.1.0-setup.exe",
+        "size_bytes": 24711797,
+        "size_mb": "23.6",
+        "sha256": "95ca815a9ac3cc49c8b3c7b1cd9084b4e15251646ce663ccdafe86b2f6dde9fb",
         "platform": "Windows 64-bit",
         "formats": [
           "Installer"
