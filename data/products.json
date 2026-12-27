@@ -842,7 +842,7 @@
       "name": "Hadrianus",
       "category": "shader-tools",
       "type": "shader tool",
-      "version": "0.4.0",
+      "version": "1.0.0",
       "color": "#F0B04A",
       "tagline": "Build 3D shaders with nodes, and export them to the web and to game engines.",
       "highlights": [
@@ -855,11 +855,11 @@
       "poster": "assets/img/plugins/hadrianus/poster.jpg",
       "video": [],
       "download": {
-        "file": "Hadrianus-0.4.0-setup.exe",
-        "url": "https://github.com/MetaGLSL3/Arpe/releases/download/hadrianus-v0.4.0/Hadrianus-0.4.0-setup.exe",
-        "size_bytes": 34747105,
-        "size_mb": "33.1",
-        "sha256": "4f267aff2af4d22c697d32fd1de9be30458cc651120029de1004fb6366c1b00c",
+        "file": "Hadrianus-1.0.0-setup.exe",
+        "url": "https://github.com/MetaGLSL3/Arpe/releases/download/hadrianus-v1.0.0/Hadrianus-1.0.0-setup.exe",
+        "size_bytes": 78312888,
+        "size_mb": "74.7",
+        "sha256": "aec0ab700be37194c43220168a12be8c5e4770f9f90092cbbd6cd776d8b20622",
         "platform": "Windows 64-bit",
         "formats": [
           "Installer"
