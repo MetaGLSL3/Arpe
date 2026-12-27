@@ -1,0 +1,1536 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>gold_ring</title>
+<style>
+html, body { margin: 0; height: 100%; overflow: hidden; background: #161719; color: #e8e8ea; font: 13px system-ui, sans-serif; }
+canvas { display: block; width: 100vw; height: 100vh; cursor: grab; touch-action: none; }
+canvas:active { cursor: grabbing; }
+#note { position: fixed; left: 50%; bottom: 24px; transform: translateX(-50%); max-width: 80vw; padding: 10px 16px; border-radius: 8px; background: #26282bee; }
+#settings { position: fixed; top: 16px; right: 16px; width: 230px; max-height: calc(100vh - 60px); overflow: auto; padding: 14px 16px; border-radius: 10px; background: #1f2124dd; }
+#settings label { display: block; margin-bottom: 12px; }
+#settings label:last-child { margin-bottom: 0; }
+#settings span { display: block; margin-bottom: 4px; color: #a9abb0; }
+#settings input { width: 100%; margin: 0; accent-color: #e0a24a; }
+#settings input[type=color] { height: 26px; padding: 0; border: 0; border-radius: 5px; background: none; }
+#settings button { margin: 0 6px 12px 0; padding: 6px 12px; border: 0; border-radius: 6px; background: #33363a; color: inherit; font: inherit; cursor: pointer; }
+[hidden] { display: none !important; }
+</style>
+</head>
+<body>
+<canvas id="view"></canvas>
+<div id="settings"></div>
+<div id="note">Preparing the shader…</div>
+<script>
+// GoldRing, made with Hadrianus Visual Shader Architect, for WebGL 2 without any library.
+//
+//   const shader = await GoldRing.create(canvas.getContext("webgl2"));
+//   shader.draw(width, height, seconds, [azimuth, elevation, distance]);
+//   shader.set("uName", value); // one of the settings below. Colors are linear.
+//
+// The same shader is in the .frag file, to use it anywhere else.
+//
+// Some shaders have inputs of four numbers among their settings, with the type "input":
+//   uMouse: place on the image from the bottom left, 1 when pressed, seconds since a click
+//   uSound: from 0 to 1, all of the sound, then its low, middle and high notes
+//   uState: number of a state, number of the next one, part of the way from 0 to 1, then 1. See the list "states".
+//           With 0 at the end, the states follow the time.
+// Credit: ACES curve fitted by Krzysztof Narkowicz (CC0)
+"use strict";
+
+var GoldRing = (() => {
+const hasEffects = false; // drawn in several passes
+const passes = []; // of the graph, between the scene and the effects
+const grids = []; // numbers that the shader computes 60 times per second, before the scene
+const loop = 0; // seconds of a perfect loop, or 0
+// These grids have no memory: only the moment on screen is computed, and only once when nothing moves.
+const isInstant = grids.length > 0 && grids.every(grid => grid.instant);
+// Those that settle go on from what they know while the scene moves: a few steps for each image, and never the first ones.
+const stepsOf = (grid, isStart) => isStart ? grid.repeat : grid.still ? 0 : grid.settles ? 4 : grid.repeat;
+const countOf = (grid, step, n, isStart) => {
+  if (!grid.settles) return (grid.still ? 0 : step * grid.repeat) + n;
+  if (isStart) grid.turns = 0;
+  return isStart ? n : grid.repeat + grid.turns++;
+};
+// The first step to compute and the one after the last. Before the last moment, everything starts again.
+const stepsUntil = (seconds, done) => {
+  const turn = Math.round(loop * 60);
+  let end = turn + Math.floor((turn ? Math.max(seconds, 0) % loop : Math.max(seconds, 0)) * 60 + 0.01) + 1;
+  if (end < done) {
+    const next = turn ? end + Math.ceil((done - end) / turn) * turn : 0;
+    if (turn && next - done <= turn / 2) end = next;
+    else done = 0;
+  }
+  const isEmpty = done === 0;
+  if (isInstant) done = Math.max(done, end - 1);
+  return [done, Math.min(end, done + 1200), isEmpty]; // later, it goes on at the next image
+};
+const hasHistory = grids.length > 0 || passes.some(pass => pass.history); // an image depends on the previous ones
+const hasJitter = false;
+// The passes that give the previous image to the others come last.
+const order = [...passes.keys()].filter(i => !passes[i].previous).concat([...passes.keys()].filter(i => passes[i].previous));
+const sizeOf = (pass, width, height) => [width, height].map(side => Math.max(1, Math.floor(side / pass.divider)));
+// The image of a pass that another one reads: the last one, its own one included, or the new one.
+const versionOf = (i, reader, parity) => !passes[i].history ? 0 : passes[i].previous || i === reader ? 1 - parity : parity;
+const spread = (index, base) => { // Halton sequence
+  let result = 0;
+  for (let part = 1; index > 0; index = Math.floor(index / base)) result += (part /= base) * (index % base);
+  return result;
+};
+const shiftOf = (count, width, height) =>
+  hasJitter ? [(spread(1 + count % 8, 2) - 0.5) / width, (spread(1 + count % 8, 3) - 0.5) / height] : [0, 0];
+const settings = [
+  {"id":"uTorusRadius","max":1.5,"min":0.1,"name":"Torus: Radius","type":"number","value":0.42},
+  {"id":"uTorusThickness","max":0.5,"min":0.01,"name":"Torus: Thickness","type":"number","value":0.09},
+  {"id":"uStudioLightDirection","max":1,"min":-1,"name":"Studio light: Direction","type":"vector","value":[-0.4,0.6,0.7]},
+  {"id":"uStudioLightIntensity","max":2,"min":0,"name":"Studio light: Intensity","type":"number","value":0.9},
+  {"id":"uMetalColor","max":1,"min":0,"name":"Metal: Color","type":"color","value":[1,0.71,0.29]},
+  {"id":"uMetalRoughness","max":1,"min":0.05,"name":"Metal: Roughness","type":"number","value":0.16},
+  {"id":"uMetalWearAmount","max":1,"min":0,"name":"Metal: Wear","type":"number","value":0.25}
+];
+const textures = [
+  {"height":1,"image":"data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAYAAAAfFcSJAAAACXBIWXMAAA7EAAAOxAGVKw4bAAAADUlEQVQImWNgYGD4DwABBAEAfbLI3wAAAABJRU5ErkJggg==","width":1}
+];
+const vertex = `
+out vec2 vUv;
+void main() {
+  vec2 position = vec2(gl_VertexID == 1 ? 3.0 : -1.0, gl_VertexID == 2 ? 3.0 : -1.0);
+  vUv = position * 0.5 + 0.5;
+  gl_Position = vec4(position, 0.0, 1.0);
+}`;
+const reduce = `
+precision highp float;
+uniform sampler2D uScene;
+in vec2 vUv;
+out vec4 fragColor;
+void main() { // a small copy of the light of the first pass, for the wide blurs
+  vec2 size = fwidth(vUv);
+  vec3 sum = vec3(0.0);
+  for (int i = 0; i < 16; i++) {
+    vec3 light = textureLod(uScene, vUv + size * ((vec2(i % 4, i / 4) + 0.5) / 4.0 - 0.5), 0.0).rgb;
+    sum += min(light / max(1.0 - max(light.r, max(light.g, light.b)), 0.004), 40.0);
+  }
+  fragColor = vec4(sum / 16.0, 1.0);
+}`;
+const fragment = `// gold_ring, made with Hadrianus Visual Shader Architect.
+// Credit: ACES curve fitted by Krzysztof Narkowicz (CC0)
+precision highp float;
+precision highp int;
+precision highp sampler2D;
+
+uniform vec2 uResolution; // in pixels
+uniform float uTime;      // in seconds
+uniform vec4 uCamera;     // azimuth and elevation in radians, distance
+uniform sampler2D uTexture0;
+
+// The settings of the nodes. Colors are linear.
+uniform float uTorusRadius; // Torus: Radius
+uniform float uTorusThickness; // Torus: Thickness
+uniform vec3 uStudioLightDirection; // Studio light: Direction
+uniform float uStudioLightIntensity; // Studio light: Intensity
+uniform vec3 uMetalColor; // Metal: Color
+uniform float uMetalRoughness; // Metal: Roughness
+uniform float uMetalWearAmount; // Metal: Wear
+const float noise_1_set_scale = 14.0; // Noise: Scale
+const float noise_1_set_speed = 0.0; // Noise: Speed
+const vec3 studio_light_1_set_color = vec3(1.0, 1.0, 1.0); // Studio light: Color
+const float scene_1_set_exposure = 1.12; // Scene: Exposure
+const vec3 scene_1_set_floor_color = vec3(0.12, 0.04, 0.05); // Scene: Floor color
+const float scene_1_set_floor_roughness = 0.55; // Scene: Floor roughness
+const float scene_1_set_focal = 1.9; // Scene: Zoom
+const float scene_1_set_distance = 1.0; // Scene: Distance
+const float scene_1_set_camera_turn = 0.0; // Scene: Camera turn
+const float scene_1_set_camera_tilt = 0.0; // Scene: Camera tilt
+const float scene_1_set_camera_height = 0.0; // Scene: Camera height
+const float scene_1_set_shadows = 1.0; // Scene: Shadows
+const float scene_1_set_occlusion = 1.0; // Scene: Occlusion
+const vec3 scene_1_set_background_color = vec3(0.02, 0.02, 0.025); // Scene: Background color
+const float scene_1_set_environment_strength = 1.0; // Scene: Environment strength
+const float scene_1_set_environment_rotation = 0.0; // Scene: Environment rotation
+const float scene_1_set_contrast = 1.0; // Scene: Contrast
+const float scene_1_set_saturation = 1.0; // Scene: Saturation
+const float scene_1_set_vignette = 0.0; // Scene: Vignette
+const vec3 scene_1_set_camera_position = vec3(0.0, 0.0, 0.0); // Scene: Camera position
+const vec3 scene_1_set_camera_target = vec3(0.0, 0.0, 1.0); // Scene: Camera target
+const float scene_1_set_fog = 0.0; // Scene: Fog
+const float scene_1_set_floor_size = 1.0; // Scene: Floor size
+#define torus_1_set_radius uTorusRadius
+#define torus_1_set_thickness uTorusThickness
+#define studio_light_1_set_direction uStudioLightDirection
+#define studio_light_1_set_intensity uStudioLightIntensity
+#define metal_1_set_color uMetalColor
+#define metal_1_set_roughness uMetalRoughness
+#define metal_1_set_wear_amount uMetalWearAmount
+
+// 0, but the compiler of the driver cannot know it
+#define ZERO min(0, int(uResolution.x))
+#define MODEL false
+
+struct Bounds { vec3 low; vec3 high; };
+struct Surface {
+    vec3 color; float roughness;
+    float translucency; float metallic;
+    float reflectivity;                 // of what is around, for a solid surface
+    float coat;                         // a clear and smooth layer: water, varnish
+    float transmission; float density;  // glass
+    float film; float filmThickness;    // rainbow colors, thickness in nanometers
+    vec3 emission;
+    vec3 scatter;                       // how far each color goes under the surface, for skin
+    vec3 sheen;                         // soft light on the sides, for fabric and fur
+    vec3 grain;                         // direction of the scratches or threads. Its length is their strength, up to 1
+    vec3 inside;                        // distance that the light of each color crosses: leaf, jade, wax
+    float refraction;                   // index of the glass
+    float dispersion;                   // how much the glass separates the colors
+};
+Surface matte(vec3 color, float roughness)
+{
+    return Surface(color, roughness, 0.0, 0.0, 0.05, 0.0, 0.0, 0.0, 0.0, 0.0, vec3(0.0),
+                   vec3(0.0), vec3(0.0), vec3(0.0), vec3(0.0), 1.45, 0.0);
+}
+Surface mixSurfaces(Surface a, Surface b, float t)
+{
+    return Surface(mix(a.color, b.color, t), mix(a.roughness, b.roughness, t), mix(a.translucency, b.translucency, t),
+                   mix(a.metallic, b.metallic, t), mix(a.reflectivity, b.reflectivity, t), mix(a.coat, b.coat, t),
+                   mix(a.transmission, b.transmission, t), mix(a.density, b.density, t), mix(a.film, b.film, t),
+                   mix(a.filmThickness, b.filmThickness, t), mix(a.emission, b.emission, t),
+                   mix(a.scatter, b.scatter, t), mix(a.sheen, b.sheen, t),
+                   mix(a.grain, b.grain, t), mix(a.inside, b.inside, t), mix(a.refraction, b.refraction, t),
+                   mix(a.dispersion, b.dispersion, t));
+}
+struct Light { vec3 direction; float intensity; vec3 color; };
+struct PointLight { vec3 position; vec3 color; };
+struct Eye { vec3 origin; vec3 right; vec3 up; vec3 forward; float focal; float pixels; vec3 floor; float far; };
+struct Corner { vec3 world; vec2 place; vec4 color; vec3 normal; float seed; };
+
+// Where a value is computed, for the ones that change with the place. The turn is the one of a repetition, or the number
+// of a point. The scale is how much smaller the space became since the start.
+struct Here {
+    vec3 p;
+    vec3 start;
+    float turn;
+    float scale;
+};
+Here hereAt(vec3 p) { return Here(p, p, 0.0, 1.0); }
+Here hereAt(vec2 uv) { return hereAt(vec3(uv, 0.0)); }
+Here hereAt(float place) { return hereAt(vec3(place, 0.0, 0.0)); }
+Here hereAt(int number) { return Here(vec3(0.0), vec3(0.0), float(number), 1.0); }
+Here hereAt() { return hereAt(vec3(0.0)); }
+float none_shape(vec3 p) { return 1e6; }
+Bounds none_shape_bounds() { return Bounds(vec3(-0.5, 0.0, -0.5), vec3(0.5, 1.0, 0.5)); }
+float none_pattern(vec3 p) { return 0.5; }
+float none_material(vec3 p) { return 1e6; }
+Surface none_material_surface(vec3 p) { return matte(vec3(0.5), 0.5); }
+Bounds none_material_bounds() { return none_shape_bounds(); }
+vec3 none_material_bend(vec3 p) { return vec3(0.0); }
+vec4 none_volume(vec3 p) { return vec4(0.0); }
+Bounds none_volume_bounds() { return Bounds(vec3(0.0), vec3(0.0)); }
+float none_volume_solid(vec3 p) { return 1e6; }
+PointLight none_volume_light() { return PointLight(vec3(0.0), vec3(0.0)); }
+vec4 none_volume_points(vec3 origin, vec3 ray, float far) { return vec4(0.0); }
+float none_volume_steps() { return 1.0; }
+bool none_volume_world() { return false; }
+float none_volume_shade(vec3 p, vec3 way) { return 1.0; }
+
+// The first pass keeps its light from 0 to 1 in a way that the average of several images stays smooth.
+vec3 packLight(vec3 color) { return color / (1.0 + max(color.r, max(color.g, color.b))); }
+vec3 unpackLight(vec3 color) { return color / max(1.0 - max(color.r, max(color.g, color.b)), 0.004); }
+#if PASS >= 2
+vec3 sceneColor(vec2 uv) { return unpackLight(textureLod(uScene, scenePlace(uv), 0.0).rgb); }
+// From the camera, 100 when there is nothing
+float sceneDistance(vec2 uv) { return textureLod(uScene, scenePlace(uv), 0.0).a; }
+// The size of the blur is a part of the height of the image.
+vec3 sceneBlurred(vec2 uv, float size)
+{
+    vec2 pixels = vec2(textureSize(uSmall, 0));
+    float level = log2(max(size * pixels.y, 1.0));
+    vec2 step = 0.5 * exp2(level) / pixels;
+    vec3 sum = vec3(0.0);
+    for (int i = 0; i < 4; i++)
+        sum += textureLod(uSmall, smallPlace(uv + step * vec2(i % 2 == 0 ? -1.0 : 1.0, i < 2 ? -1.0 : 1.0)), level).rgb;
+    return 0.25 * sum;
+}
+#else
+vec3 sceneColor(vec2 uv) { return vec3(0.0); }
+float sceneDistance(vec2 uv) { return 0.0; }
+vec3 sceneBlurred(vec2 uv, float size) { return vec3(0.0); }
+#endif
+vec3 none_effect(vec2 uv) { return sceneColor(uv); }
+Light none_light() { return Light(vec3(0.0, 1.0, 0.0), 0.0, vec3(1.0)); }
+vec4 none_light_sky(vec3 direction, float roughness) { return vec4(0.0); }
+vec4 none_light_backdrop(vec2 place) { return vec4(0.0); }
+// What the surfaces around send, and how much of the sky is open. -1: nothing is known
+vec4 none_light_indirect(vec3 p, vec3 normal) { return vec4(0.0, 0.0, 0.0, -1.0); }
+// What glass and water send there. The last number: 1 when it is known
+vec4 none_light_caustic(vec3 p) { return vec4(0.0); }
+
+// Several lamps in a scene. Without any angle, a lamp lights everywhere. With two sides, it is a rectangle.
+struct Lamp {
+    vec3 position; vec3 color;
+    float range;                        // no light further than this distance
+    vec3 way; float inner; float outer; // the cosines of the angles where a beam starts and stops to fade
+    vec3 side; vec3 up;                 // from the center to the edges
+    float size;                         // for the softness of the shadows
+    int group;                          // of the objects that it lights, 0 for all of them
+    float seen;                         // how much of it the image shows
+};
+int none_light_count() { return 0; }
+Lamp none_light_lamp(int number)
+{
+    return Lamp(vec3(0.0), vec3(0.0), 1.0, vec3(0.0, -1.0, 0.0), -2.0, -3.0, vec3(0.0), vec3(0.0), 0.0, 0, 0.0);
+}
+
+float none_object(vec3 p) { return 1e6; }
+Surface none_object_surface(vec3 p) { return none_material_surface(p); }
+Bounds none_object_bounds() { return none_shape_bounds(); }
+vec3 none_object_bend(vec3 p) { return vec3(0.0); }
+int none_object_group(vec3 p) { return 0; }
+
+// One of many places. up: the direction of its top. turn: around it, in radians. size: 0 for a place without anything.
+// seed: a random number from 0 to 1. color: multiplies the one of the copy.
+struct Spot { vec3 position; vec3 up; float turn; float size; float seed; vec3 color; };
+Spot none_points(int number) { return Spot(vec3(0.0), vec3(0.0, 1.0, 0.0), 0.0, 1.0, 0.0, vec3(1.0)); }
+int none_points_count() { return 0; }
+// From its start, 0, to its end, 1
+vec3 none_curve(float place) { return vec3(0.0, place, 0.0); }
+
+float times(float rate) { return rate; }
+float turns(float speed) { return speed; }
+int inLoop(int number, float rate) { return number; }
+
+// Torus
+float torus_1_shape(vec3 p)
+{
+    p.y -= 1 == 0 ? torus_1_set_thickness : torus_1_set_radius + torus_1_set_thickness;
+    if (1 == 1)
+        p = p.xzy;
+    return length(vec2(length(p.xz) - torus_1_set_radius, p.y)) - torus_1_set_thickness;
+}
+
+Bounds torus_1_shape_bounds()
+{
+    float side = torus_1_set_radius + torus_1_set_thickness;
+    if (1 == 0) // WebGL refuses ?: here
+        return Bounds(vec3(-side, 0.0, -side), vec3(side, 2.0 * torus_1_set_thickness, side));
+    return Bounds(vec3(-side, 0.0, -torus_1_set_thickness), vec3(side, 2.0 * side, torus_1_set_thickness));
+}
+// Random numbers from 0 to 1. Made with integers only: every graphics card gives the same ones.
+float randomFromBits(uint bits)
+{
+    bits = (bits ^ (bits >> 15u)) * 0x2C1B3C6Du;
+    bits = (bits ^ (bits >> 12u)) * 0x297A2D39u;
+    return float((bits ^ (bits >> 15u)) >> 8u) / 16777215.0;
+}
+
+float random1(int n)
+{
+    return randomFromBits(uint(n) * 0x9E3779B1u);
+}
+
+// The next cell in a direction only adds one of these numbers: faster than another multiplication.
+const uvec3 nextCell = uvec3(0x9E3779B1u, 0x85EBCA77u, 0xC2B2AE3Du);
+
+uint cellBits(ivec3 cell)
+{
+    return uint(cell.x) * nextCell.x + uint(cell.y) * nextCell.y + uint(cell.z) * nextCell.z;
+}
+
+float random3(ivec3 cell)
+{
+    return randomFromBits(cellBits(cell));
+}
+
+
+// Smooth noise from 0 to 1.
+float valueNoise(vec3 p)
+{
+    uint cell = cellBits(ivec3(floor(p)));
+    vec3 f = fract(p);
+    f = f * f * (3.0 - 2.0 * f);
+    vec4 near = vec4(randomFromBits(cell), randomFromBits(cell + nextCell.x), randomFromBits(cell + nextCell.y),
+                     randomFromBits(cell + nextCell.x + nextCell.y));
+    cell += nextCell.z;
+    vec4 far = vec4(randomFromBits(cell), randomFromBits(cell + nextCell.x), randomFromBits(cell + nextCell.y),
+                    randomFromBits(cell + nextCell.x + nextCell.y));
+    vec4 plane = mix(near, far, f.z);
+    vec2 line = mix(plane.xy, plane.zw, f.y);
+    return mix(line.x, line.y, f.x);
+}
+
+// Four layers of noise, each finer and weaker. From 0 to 0.94, 0.47 on average. The draft has only two, and the average
+// of the others.
+float fractalNoise(vec3 p)
+{
+    const int layers = DRAFT ? 2 : 4;
+    float sum = DRAFT ? 0.094 : 0.0;
+    float amplitude = 0.5;
+    for (int i = 0; i < layers; i++) {
+        sum += amplitude * valueNoise(p);
+        p = p * 2.03 + 7.1;
+        amplitude *= 0.5;
+    }
+    return sum;
+}
+
+// Noise
+
+
+float noise_1_pattern(vec3 p)
+{
+    return valueNoise(p * noise_1_set_scale + vec3(0.0, uTime * noise_1_set_speed, 0.0));
+}
+
+// Studio light
+Light studio_light_1_light()
+{
+    return Light(normalize(studio_light_1_set_direction + vec3(0.0, 1e-5, 0.0)), studio_light_1_set_intensity, studio_light_1_set_color);
+}
+
+// Metal
+float metal_1_material(vec3 p)
+{
+    return torus_1_shape(p);
+}
+
+Surface metal_1_material_surface(vec3 p)
+{
+    float wear = (noise_1_pattern(p) - 0.5) * 2.0 * metal_1_set_wear_amount;
+    Surface surface = matte(metal_1_set_color * (1.0 - 0.4 * max(wear, 0.0)), clamp(metal_1_set_roughness + 0.4 * wear, 0.05, 1.0));
+    surface.metallic = 1.0;
+    return surface;
+}
+
+Bounds metal_1_material_bounds()
+{
+    return torus_1_shape_bounds();
+}
+// Minimum and maximum of two distances, rounded over the given width.
+float smoothMin(float a, float b, float width)
+{
+    float h = max(width - abs(a - b), 0.0) / width;
+    return min(a, b) - h * h * width * 0.25;
+}
+
+float smoothMax(float a, float b, float width)
+{
+    return -smoothMin(-a, -b, width);
+}
+
+// Scene
+// What a ray can hit
+const int scene_1_H_floorId = 0;
+const int scene_1_H_objectId = 1;
+const int scene_1_H_wickId = 2;
+const int scene_1_H_dishId = 3;
+
+const float scene_1_H_dishHeight = 0.03;
+const float scene_1_H_volumeGap = 0.1; // between the object and the volume above it
+
+
+
+// A shape without an end, such as a tunnel, has a size of 100. From outside, the scene shows a piece of it.
+const float scene_1_H_endless = 90.0;
+const vec3 scene_1_H_pieceSize = vec3(1.5, 0.8, 1.5);
+
+bool scene_1_H_isEndless()
+{
+    return metal_1_material_bounds().high.x > scene_1_H_endless;
+}
+
+float scene_1_H_objectHeight()
+{
+    float height = metal_1_material_bounds().high.y;
+    return scene_1_H_isEndless() ? 2.0 * scene_1_H_pieceSize.y : height;
+}
+
+float scene_1_H_objectRadius()
+{
+    Bounds box = metal_1_material_bounds();
+    vec2 size = max(abs(box.low.xz), abs(box.high.xz));
+    float radius = max(size.x, size.y);
+    return scene_1_H_isEndless() ? scene_1_H_pieceSize.x : radius;
+}
+
+vec3 scene_1_H_volumeOrigin()
+{
+    return vec3(0.0, 0 == 0 && !none_volume_world() ? scene_1_H_objectHeight() + scene_1_H_volumeGap : 0.0, 0.0);
+}
+
+float scene_1_H_lift() // height of the object
+{
+    return 1 == 0 ? scene_1_H_dishHeight : 0.0;
+}
+
+float scene_1_H_dish(vec3 p)
+{
+    float r = length(p.xz);
+    float radius = scene_1_H_objectRadius() + 0.44;
+    vec2 q = abs(vec2(r, p.y - 0.015)) - vec2(radius, 0.015);
+    float plate = min(max(q.x, q.y), 0.0) + length(max(q, 0.0)) - 0.012;
+    return smoothMin(plate, length(vec2(r - radius - 0.02, p.y - 0.06)) - 0.032, 0.05);
+}
+
+// Distance to the nearest surface
+float scene_1_H_map(vec3 p, out int id)
+{
+    float nearest = 1 == 2 ? 1e6 : p.y + 0.012;
+    id = scene_1_H_floorId;
+    float d = metal_1_material(p - vec3(0.0, scene_1_H_lift(), 0.0));
+    if (0 == 0 && scene_1_H_isEndless()) {
+        vec3 side = abs(p - vec3(0.0, scene_1_H_lift() + scene_1_H_pieceSize.y, 0.0)) - scene_1_H_pieceSize;
+        d = max(d, max(side.x, max(side.y, side.z)));
+    }
+    if (d < nearest) {
+        nearest = d;
+        id = scene_1_H_objectId;
+    }
+    if (1 == 0) {
+        d = scene_1_H_dish(p);
+        if (d < nearest) {
+            nearest = d;
+            id = scene_1_H_dishId;
+        }
+    }
+    d = none_volume_solid(p - scene_1_H_volumeOrigin());
+    if (d < nearest) {
+        nearest = d;
+        id = scene_1_H_wickId;
+    }
+    return nearest;
+}
+
+// The loops below start at ZERO, which the driver cannot know to be 0. It would copy the whole scene for each turn
+// otherwise, and take several seconds to compile it.
+
+vec3 scene_1_H_normalAt(vec3 p)
+{
+    vec3 sum = vec3(0.0);
+    int id;
+    for (int i = ZERO; i < 4; i++) {
+        vec3 corner = i == 0 ? vec3(1, -1, -1) : i == 1 ? vec3(-1, -1, 1) : i == 2 ? vec3(-1, 1, -1) : vec3(1, 1, 1);
+        sum += corner * scene_1_H_map(p + corner * 0.0015, id);
+    }
+    return normalize(sum);
+}
+
+float scene_1_H_shadow(vec3 origin, vec3 direction, float farthest, float sharpness)
+{
+    const int steps = DRAFT || 1 == 0 ? 16 : 1 == 1 ? 26 : 52;
+    float light = 1.0;
+    float t = 0.03;
+    int id;
+    for (int i = ZERO; i < steps; i++) {
+        float d = scene_1_H_map(origin + direction * t, id);
+        light = min(light, sharpness * d / t);
+        t += clamp(d, DRAFT || 1 == 0 ? 0.04 : 1 == 1 ? 0.02 : 0.008, 1 == 2 ? 0.1 : 0.2);
+        if (light < 0.01 || t > farthest)
+            break;
+    }
+    light = clamp(light, 0.0, 1.0);
+    return light * light * (3.0 - 2.0 * light);
+}
+
+// The same for a lamp that has a size. What is close to the lamp itself, such as a ceiling, only hides a part of it.
+float scene_1_H_lampShadow(vec3 origin, vec3 direction, float away, float size)
+{
+    float result = 1.0;
+    float t = 0.015;
+    float last = 1e6;
+    int id;
+    for (int i = ZERO; i < (DRAFT || 1 == 0 ? 16 : 1 == 1 ? 28 : 60) && t < away; i++) {
+        float d = scene_1_H_map(origin + direction * t, id);
+        // Between two steps, the ray was closer to the surface than at each of them.
+        float side = clamp(d * d / (2.0 * last), 0.0, 0.98 * d);
+        float near = sqrt(max(d * d - side * side, 0.0)) * sign(d);
+        float at = max(t - side, 1e-3);
+        float wide = max(size * at / away, 0.03 * at) * smoothstep(1.0, 0.6, at / away) + 0.004;
+        result = min(result, near / wide);
+        if (result < 0.01)
+            break;
+        last = d;
+        t += clamp(d, 0.01, 0.25);
+    }
+    result = clamp(result, 0.0, 1.0);
+    return result * result * (3.0 - 2.0 * result);
+}
+
+float scene_1_H_occlusion(vec3 p, vec3 normal)
+{
+    float sum = 0.0;
+    float weight = 1.0;
+    int id;
+    for (int i = ZERO; i < 4; i++) {
+        float h = 0.05 * float(i + 1);
+        sum += (h - scene_1_H_map(p + normal * h, id)) * weight;
+        weight *= 0.7;
+    }
+    return clamp(1.0 - 1.7 * sum, 0.0, 1.0);
+}
+
+// The user or a sky gives what is around, instead of the dark studio.
+bool scene_1_H_isOutside()
+{
+    return textureSize(uTexture0, 0).x > 1 || none_light_sky(vec3(0.0, 1.0, 0.0), 1.0).a > 0.0;
+}
+
+// The light that comes from a direction: a dark studio with a large soft light, or the environment of the user.
+vec3 scene_1_H_around(vec3 direction, Light light, float roughness)
+{
+    int width = textureSize(uTexture0, 0).x;
+    if (width > 1) {
+        // Straight up, the angle has no value: without the small number, each graphics card would choose another one.
+        vec2 place = vec2(atan(direction.x, 1e-5 - direction.z) / 6.2831853 + 0.5 + scene_1_set_environment_rotation / 360.0,
+                          0.5 + asin(clamp(direction.y, -1.0, 1.0)) / 3.14159265);
+        float blur = roughness * (log2(float(width)) - 2.0);
+        return textureLod(uTexture0, vec2(place.x, clamp(place.y, 0.002, 0.998)), blur).rgb * scene_1_set_environment_strength;
+    }
+    vec4 sky = none_light_sky(direction, roughness);
+    if (sky.a > 0.0)
+        return sky.rgb;
+    float soft = max(roughness - 0.5, 0.0) * 0.6;
+    float spot = smoothstep(0.62 - soft, 0.98, dot(direction, light.direction));
+    return mix(vec3(0.012, 0.0125, 0.014), vec3(0.046, 0.048, 0.052), smoothstep(-0.3, 0.9, direction.y))
+           + vec3(1.0, 0.97, 0.92) * light.color * spot * light.intensity * 1.2;
+}
+
+// Two more lights that only shiny objects show: without them, a metal is black in a dark studio.
+float scene_1_H_softLights(vec3 direction)
+{
+    if (scene_1_H_isOutside())
+        return 0.0;
+    return 0.5 * smoothstep(0.55, 0.85, dot(direction, vec3(0.85, 0.3, 0.42))) + 0.22 * smoothstep(0.1, 0.9, direction.y)
+           + 0.12 * smoothstep(0.7, 0.9, dot(direction, vec3(-0.9, 0.1, 0.42)));
+}
+
+// Light that waves of each color give after two reflections on the sides of a thin layer.
+vec3 scene_1_H_filmColor(float cosine, float thickness)
+{
+    const float index = 1.45;
+    float inside = sqrt(1.0 - (1.0 - cosine * cosine) / (index * index));
+    vec3 phase = 12.5663706 * index * thickness * inside / vec3(650.0, 532.0, 450.0);
+    return (0.5 - 0.5 * cos(phase)) * exp(-thickness * vec3(0.0004, 0.0005, 0.0006));
+}
+
+float scene_1_H_highlight(vec3 normal, vec3 view, vec3 light, float roughness)
+{
+    vec3 halfway = normalize(view + light);
+    float a2 = pow(roughness, 4.0);
+    float nh = max(dot(normal, halfway), 0.0);
+    float d = nh * nh * (a2 - 1.0) + 1.0;
+    return a2 / (3.14159 * d * d) * 0.25 / max(0.1, max(dot(normal, light), dot(normal, view)));
+}
+
+// The light on small scratches spreads across them.
+float scene_1_H_brushedHighlight(vec3 normal, vec3 view, vec3 light, float roughness, vec3 along, float strength)
+{
+    vec3 halfway = normalize(view + light);
+    float alpha = roughness * roughness;
+    float narrow = max(alpha * (1.0 - 0.7 * strength), 0.004);
+    float wide = min(alpha * (1.0 + 4.0 * strength), 1.0);
+    vec3 place = vec3(dot(halfway, along) / narrow, dot(halfway, cross(normal, along)) / wide, dot(halfway, normal));
+    float d = dot(place, place);
+    return 1.0 / (3.14159 * narrow * wide * d * d) * 0.25 / max(0.1, max(dot(normal, light), dot(normal, view)));
+}
+
+float scene_1_H_fresnel(float cosine)
+{
+    return 0.04 + 0.96 * pow(1.0 - clamp(cosine, 0.0, 1.0), 5.0);
+}
+
+Surface scene_1_H_dishSurface()
+{
+    Surface surface = matte(vec3(0.16, 0.155, 0.15), 0.3);
+    surface.reflectivity = 0.5;
+    return surface;
+}
+
+Surface scene_1_H_surfaceAt(vec3 p, int id)
+{
+    if (id == scene_1_H_objectId)
+        return metal_1_material_surface(p - vec3(0.0, scene_1_H_lift(), 0.0));
+    if (id == scene_1_H_wickId)
+        return matte(vec3(0.02), 0.9);
+    if (id == scene_1_H_dishId)
+        return scene_1_H_dishSurface();
+    return matte(scene_1_set_floor_color, scene_1_set_floor_roughness);
+}
+
+// A ray that goes on after a surface, to see the other objects in it
+struct scene_1_H_Next { vec3 place; vec3 way; vec3 weight; float roughness; float shiny; bool isFirst; };
+
+// What is seen through a transparent object, with the color taken by its thickness.
+vec3 scene_1_H_through(vec3 p, vec3 ray, vec3 normal, Surface surface, Light key, float index, inout scene_1_H_Next next)
+{
+    vec3 inside = refract(ray, normal, 1.0 / index);
+    float thickness = 0.02;
+    int id;
+    float last = 0.0;
+    float most = 0.0;
+    Surface touched = surface; // what is against the glass, or a little in it: the bottom of a pool
+    for (int i = ZERO; i < (DRAFT ? 8 : 20); i++) {
+        float d = -scene_1_H_map(p + inside * thickness, id);
+        if (0 == 1 && (d < 0.012 || (d > last && most > last))) { // never in the old projects
+            touched = scene_1_H_surfaceAt(p + inside * (thickness + 0.012), id);
+            if (touched.transmission < 0.3)
+                break;
+        }
+        if (d < 0.002 || thickness > 2.0)
+            break;
+        last = d;
+        most = max(most, d);
+        thickness += max(d, 0.01);
+    }
+    bool isTouched = 0 == 1 && touched.transmission < 0.3;
+    vec3 out_direction = isTouched ? inside : normalize(mix(inside, ray, 0.5));
+    if (surface.dispersion > 0.0 && !isTouched) { // a gem: the other side bends the light again, or sends it back inside
+        vec3 side = -scene_1_H_normalAt(p + inside * thickness);
+        vec3 bent = refract(inside, side, index);
+        out_direction = dot(bent, bent) > 0.0 ? bent : reflect(inside, side);
+    }
+    vec3 exit = p + inside * thickness;
+    vec3 left = 1.6 * pow(max(surface.color, vec3(0.001)), vec3(thickness * surface.density * 4.0));
+    if (0 == 1 && surface.dispersion <= 0.0 && surface.transmission > 0.5) {
+        next = scene_1_H_Next(exit + out_direction * (isTouched ? 0.012 : 0.02), out_direction, left * surface.transmission, surface.roughness, 0.0, false);
+        return vec3(0.0);
+    }
+    vec3 behind = scene_1_H_around(out_direction, key, surface.roughness);
+    if (out_direction.y < -0.02 && 1 != 2) // the floor
+        behind = scene_1_set_floor_color * (0.25 + 0.7 * key.intensity) * exp(-0.6 * length(exit.xz));
+    if (isTouched)
+        behind = touched.color * (0.25 + 0.5 * key.intensity) + touched.emission;
+    return behind * left;
+}
+
+// How much light a lamp gives there, without what hides it. way: towards the lamp
+float scene_1_H_lampPower(Lamp lamp, vec3 p, out vec3 way, out float away)
+{
+    vec3 to = lamp.position - p;
+    if (lamp.size > 0.0) { // the closest part of a rectangle gives the most
+        vec2 sizes = max(vec2(dot(lamp.side, lamp.side), dot(lamp.up, lamp.up)), 1e-6);
+        vec2 place = clamp(-vec2(dot(to, lamp.side), dot(to, lamp.up)) / sizes, -1.0, 1.0);
+        to += 0.25 * (place.x * lamp.side + place.y * lamp.up);
+    }
+    away = max(length(to), 1e-4);
+    way = to / away;
+    float near = clamp(1.0 - pow(away / max(lamp.range, 1e-3), 4.0), 0.0, 1.0);
+    return near * near * smoothstep(lamp.outer, lamp.inner, dot(-way, lamp.way)) / (0.06 + 1.3 * lamp.size * lamp.size + away * away);
+}
+
+vec3 scene_1_H_lit(vec3 p, vec3 ray, int id, inout scene_1_H_Next next)
+{
+    vec3 normal = scene_1_H_normalAt(p);
+    Surface surface = scene_1_H_surfaceAt(p, id);
+    Light key = studio_light_1_light();
+    PointLight glow = none_volume_light();
+    vec3 toGlow = scene_1_H_volumeOrigin() + glow.position - p;
+    float glowDistance = length(toGlow);
+    toGlow /= glowDistance;
+    float glowStrength = max(glow.color.r, max(glow.color.g, glow.color.b));
+
+    // One loop for all the lights, so that the scene is not copied for each one.
+    float keyShadow = 1.0;
+    float glowShadow = 1.0;
+    vec3 lampSoft = vec3(0.0);
+    vec3 lampShine = vec3(0.0);
+    int group = none_light_count() > 0 && id == scene_1_H_objectId ? none_object_group(p - vec3(0.0, scene_1_H_lift(), 0.0)) : 0;
+    for (int i = ZERO; i < 2 + none_light_count(); i++) {
+        vec3 way = key.direction;
+        float away = 3.0;
+        float sharpness = 9.0;
+        vec3 power = vec3(0.0);
+        if (i == 1) {
+            if (glowStrength <= 0.0 || (id == scene_1_H_objectId && 0 != 1 && !none_volume_world())) // the object is under the flame, and lets its light through
+                continue;
+            way = toGlow;
+            away = glowDistance - 0.15;
+            sharpness = 5.0;
+        } else if (i > 1) {
+            Lamp lamp = none_light_lamp(i - 2);
+            if (lamp.group != 0 && id == scene_1_H_objectId && lamp.group != group)
+                continue;
+            float reach;
+            power = lamp.color * scene_1_H_lampPower(lamp, p, way, reach);
+            if (max(power.r, max(power.g, power.b)) * max(dot(normal, way), surface.translucency) < 0.002)
+                continue;
+            away = reach - 0.02;
+            sharpness = clamp(reach / max(lamp.size, 0.02), 2.0, 40.0);
+        }
+        // The weak lamps, and the ones that only a mirror shows, have no shadow in the fast versions.
+        float open = 1.0;
+        if (i < 2 || ((next.isFirst || 1 == 2) && (max(power.r, max(power.g, power.b)) > 0.06 || !(DRAFT || 1 == 0))))
+            open = i > 1 ? scene_1_H_lampShadow(p + normal * 0.01, way, away, none_light_lamp(i - 2).size)
+                         : scene_1_H_shadow(p + normal * (i == 1 ? 0.02 : 0.01), way, away, sharpness);
+        if (i == 0) {
+            keyShadow = open * none_volume_shade(p - scene_1_H_volumeOrigin(), way);
+        } else if (i == 1) {
+            glowShadow = open;
+        } else {
+            power *= mix(1.0, open, scene_1_set_shadows);
+            float facingLamp = dot(normal, way);
+            lampSoft += power * mix(max(facingLamp, 0.0), max((facingLamp + 0.5) / 1.5, 0.0), surface.translucency);
+            lampShine += power * max(facingLamp, 0.0) * scene_1_H_highlight(normal, -ray, way, max(surface.roughness, 0.08));
+        }
+    }
+    keyShadow = mix(1.0, keyShadow, scene_1_set_shadows);
+    float open = mix(1.0, DRAFT || 1 == 0 ? 0.85 : scene_1_H_occlusion(p, normal), scene_1_set_occlusion);
+
+    float solid = (1.0 - surface.metallic) * (1.0 - surface.transmission);
+    vec3 base = surface.color * solid;
+    float facing = dot(normal, key.direction);
+    float diffuse = mix(max(facing, 0.0), max((facing + 0.5) / 1.5, 0.0), surface.translucency)
+                    * mix(keyShadow, 1.0, surface.translucency * 0.35);
+    vec3 ambient = vec3(0.085 + 0.06 * normal.y);
+    if (scene_1_H_isOutside())
+        ambient = scene_1_H_around(normal, key, 1.0) * 0.8;
+    vec4 bounced = none_light_indirect(p, normal);
+    if (bounced.a >= 0.0) { // what stops the light of the sky is known better than by the occlusion
+        ambient = ambient * bounced.a + bounced.rgb;
+        open = mix(1.0, open, 0.5);
+    }
+    vec3 soft = vec3(diffuse);
+    if (surface.scatter.r + surface.scatter.g + surface.scatter.b > 0.0) {
+        // Each color turns around the shape as far as it goes inside.
+        soft = max((facing + surface.scatter) / (1.0 + surface.scatter), 0.0);
+        soft *= mix(vec3(keyShadow), sqrt(vec3(keyShadow)), surface.scatter);
+    }
+    vec3 color = base * (soft * key.color * key.intensity * 1.7 + open * ambient);
+    vec4 caustic = none_light_caustic(p);
+    if (caustic.a > 0.0)
+        color += base * caustic.rgb * max(facing, 0.0) * key.color * key.intensity * 1.7;
+    float side = pow(1.0 - max(dot(normal, -ray), 0.0), 3.0);
+    color += surface.sheen * side * (max(facing * 0.6 + 0.4, 0.0) * mix(0.4, 1.0, keyShadow) * key.color * key.intensity + open * 0.15);
+
+    // What the surface reflects: from the light, then from everything around.
+    float cosine = max(dot(normal, -ray), 0.0);
+    float roughness = max(surface.roughness, 0.08);
+    vec3 halfway = normalize(key.direction - ray);
+    vec3 mirror = mix(vec3(scene_1_H_fresnel(dot(-ray, halfway))), surface.color, surface.metallic);
+    vec3 film = scene_1_H_filmColor(cosine, surface.filmThickness);
+    mirror = mix(mirror, film, surface.film);
+    vec3 facingSide = normal; // what the reflections see
+    float strength = min(length(surface.grain), 1.0);
+    float polished = 0.0;
+    if (strength > 0.0) {
+        vec3 along = surface.grain - normal * dot(surface.grain, normal);
+        along = normalize(along + 1e-5 * vec3(0.3, 0.5, 0.8));
+        polished = scene_1_H_brushedHighlight(normal, -ray, key.direction, roughness, along, strength);
+        facingSide = normalize(mix(normal, normalize(-ray + along * dot(ray, along)), 0.5 * strength));
+    } else {
+        polished = scene_1_H_highlight(normal, -ray, key.direction, roughness);
+    }
+    float shine = polished
+                  + surface.coat * 0.5 * scene_1_H_highlight(normal, -ray, key.direction, 0.12);
+    color += mirror * shine * max(facing, 0.0) * keyShadow * key.color * key.intensity * 1.6;
+    vec3 reflected = mix(vec3(surface.reflectivity * (1.0 - surface.roughness)), surface.color, surface.metallic);
+    reflected = mix(reflected, film, surface.film) + surface.coat * scene_1_H_fresnel(cosine);
+    float shiny = max(surface.metallic, max(surface.film, surface.coat));
+    vec3 mirrored = reflect(ray, facingSide);
+    if (none_light_count() > 0)
+        color += base * lampSoft + mix(vec3(scene_1_H_fresnel(cosine)), surface.color, surface.metallic) * lampShine;
+    float mirrorRoughness = surface.roughness * (1.0 - 0.8 * surface.coat);
+    if (0 == 1 && surface.transmission <= 0.5 && mirrorRoughness < 0.5
+        && max(reflected.r, max(reflected.g, reflected.b)) > (DRAFT || 1 == 0 ? 0.1 : 0.04))
+        next = scene_1_H_Next(p + normal * 0.004, mirrored, reflected * open, mirrorRoughness, shiny, false);
+    else
+        color += (scene_1_H_around(mirrored, key, mirrorRoughness) * mix(1.0, 1.8, shiny) + scene_1_H_softLights(mirrored) * shiny) * reflected * open;
+    if (surface.transmission > 0.0)
+        for (int i = ZERO; i < (surface.dispersion > 0.0 && !DRAFT ? 3 : 1); i++) {
+            vec3 part = surface.dispersion > 0.0 && !DRAFT ? vec3(i == 0, i == 1, i == 2) : vec3(1.0);
+            float index = surface.refraction + surface.dispersion * 0.12 * float(i - 1) * (part.r + part.b);
+            color += part * surface.transmission * scene_1_H_through(p, ray, normal, surface, key, index, next);
+        }
+    if (surface.inside.r + surface.inside.g + surface.inside.b > 0.0) {
+        // The light that enters on the other side, weaker for each color with the distance that it crosses.
+        float depth = 0.012;
+        int inner;
+        for (int i = ZERO; i < (DRAFT ? 4 : 10); i++) {
+            float d = -scene_1_H_map(p - normal * 0.006 + key.direction * depth, inner);
+            if (d < 0.001)
+                break;
+            depth += max(d, 0.012);
+        }
+        color += surface.color * solid * exp(-depth / max(surface.inside, vec3(0.001)))
+                 * clamp(0.65 - 0.65 * facing, 0.0, 1.0) * key.color * key.intensity * 1.7;
+    }
+    color += surface.emission;
+
+    if (glowStrength > 0.0) {
+        color += (base + mirror * 0.3 * (surface.metallic + surface.coat)) * glow.color * glowShadow
+                 * max(dot(normal, toGlow), 0.0) * 0.62 / (0.12 + glowDistance * glowDistance);
+        // Light that enters from the top and comes out lower, redder with depth.
+        float depth = max(scene_1_H_objectHeight() + 0.05 - p.y, 0.0);
+        vec3 inside = mix(vec3(1.0, 0.30, 0.06) * glowStrength, glow.color, exp(-depth * 4.0));
+        if (surface.translucency > 0.0)
+            color += surface.color * inside * surface.translucency
+                     * (1.7 * exp(-depth * mix(9.0, 3.6, surface.translucency)) + 0.22 * exp(-depth * 1.1));
+    }
+    return color;
+}
+
+// Adds the volume in front of the color.
+vec3 scene_1_H_throughVolume(vec3 color, vec3 origin, vec3 ray, float hitDistance, vec2 pixel)
+{
+    Bounds box = none_volume_bounds();
+    // The part of the ray inside the box and in front of the surface.
+    vec3 slope = 1.0 / (ray + vec3(equal(ray, vec3(0.0))) * 1e-6);
+    vec3 low = (scene_1_H_volumeOrigin() + box.low - origin) * slope;
+    vec3 high = (scene_1_H_volumeOrigin() + box.high - origin) * slope;
+    vec3 near = min(low, high);
+    vec3 far = max(low, high);
+    float enter = max(max(near.x, near.y), max(near.z, 0.0));
+    float leave = min(min(far.x, far.y), min(far.z, hitDistance));
+    if (leave <= enter)
+        return color;
+    const int usual = DRAFT || 1 == 0 ? 12 : 1 == 1 ? 26 : 64;
+    int steps = max(int(float(usual) * none_volume_steps() + 0.5), 4);
+    if (none_volume_steps() != 1.0) // a ray that crosses a wide and flat volume, like the clouds of a sky, needs more steps
+        steps = int(float(steps) * clamp((leave - enter) / (2.0 * (box.high.y - box.low.y)), 1.0, 4.0));
+    float stride = (leave - enter) / float(steps);
+    float t = enter + 0.5 * stride;
+    if (none_volume_steps() != 1.0) // other steps for each pixel: a fine grain instead of layers
+        t = enter + stride * fract(52.9829189 * fract(dot(pixel, vec2(0.06711056, 0.00583715))));
+    vec3 light = vec3(0.0);
+    float clear = 1.0;
+    for (int i = ZERO; i < steps; i++) {
+        vec4 volume = none_volume(origin + ray * t - scene_1_H_volumeOrigin());
+        float alpha = 1.0 - exp(-volume.a * stride * 26.0);
+        light += clear * alpha * volume.rgb * 2.1;
+        clear *= 1.0 - alpha * 0.8;
+        t += stride;
+    }
+    return color * clear + light;
+}
+
+// The lamps themselves, and the light in the air around them
+vec3 scene_1_H_lampsSeen(vec3 origin, vec3 ray, float far)
+{
+    vec3 sum = vec3(0.0);
+    for (int i = ZERO; i < none_light_count(); i++) {
+        Lamp lamp = none_light_lamp(i);
+        if (lamp.seen <= 0.0)
+            continue;
+        vec3 to = lamp.position - origin;
+        float strength = max(lamp.color.r, max(lamp.color.g, lamp.color.b)) + 1e-4;
+        vec3 color = lamp.color / strength * lamp.seen;
+        if (lamp.size > 0.0) {
+            float slope = dot(ray, lamp.way);
+            float t = dot(to, lamp.way) / (abs(slope) < 1e-5 ? 1e-5 : slope);
+            if (t <= 0.0 || t > far)
+                continue;
+            vec3 from = ray * t - to;
+            vec2 place = abs(vec2(dot(from, lamp.side) / dot(lamp.side, lamp.side), dot(from, lamp.up) / dot(lamp.up, lamp.up)));
+            sum += color * (slope < 0.0 ? 2.2 : 0.05) * step(max(place.x, place.y), 1.0);
+            continue;
+        }
+        float along = clamp(dot(to, ray), 0.0, far);
+        float away = length(to - ray * along) / 0.035;
+        sum += color * (along > 0.0 && along < far ? 3.0 * smoothstep(1.0, 0.6, away) : 0.0) + color * 0.35 / (1.0 + away * away);
+    }
+    return sum;
+}
+
+// ACES curve fitted by Krzysztof Narkowicz (CC0)
+vec3 scene_1_H_toneMap(vec3 x)
+{
+    return clamp(x * (2.51 * x + 0.03) / (x * (2.43 * x + 0.59) + 0.14), 0.0, 1.0);
+}
+
+// The camera, also for the particles that are drawn over the image
+Eye scene_1_eye()
+{
+    Bounds volume = none_volume_bounds();
+    float volumeHeight = volume.high.y - volume.low.y;
+    float top = max(0 == 0 ? scene_1_H_objectHeight() + volumeHeight : max(scene_1_H_objectHeight(), volumeHeight), 0.05);
+    vec3 target = vec3(0.0, top * 0.47, 0.0);
+    // The distance follows the size of a large object.
+    float far = uCamera.z * scene_1_set_distance * max(1.0, max(1.2 * scene_1_H_objectRadius(), top / 1.5));
+    // The settings of the node turn around too, for the animations.
+    float side = uCamera.x + radians(scene_1_set_camera_turn);
+    float up = clamp(uCamera.y + radians(scene_1_set_camera_tilt), -1.5, 1.5);
+    vec3 origin = target + far * vec3(sin(side) * cos(up), sin(up), cos(side) * cos(up));
+    vec3 forward = normalize(target - origin);
+    if (0 == 1) { // the camera is a place of the scene. The mouse turns the head.
+        origin = scene_1_set_camera_position;
+        vec3 ahead = scene_1_set_camera_target - origin + vec3(0.0, 0.0, 1e-5);
+        side = atan(ahead.x, ahead.z) - (uCamera.x - 0.5) + radians(scene_1_set_camera_turn);
+        up = clamp(atan(ahead.y, length(ahead.xz)) - (uCamera.y - 0.2) + radians(scene_1_set_camera_tilt), -1.5, 1.5);
+        forward = vec3(sin(side) * cos(up), sin(up), cos(side) * cos(up));
+        far = uCamera.z * scene_1_set_distance;
+    }
+    vec3 right = normalize(cross(forward, vec3(0.0, 1.0, 0.0)));
+    return Eye(origin + vec3(0.0, scene_1_set_camera_height, 0.0), right, cross(right, forward), forward, scene_1_set_focal, min(uResolution.x * 1.1, uResolution.y),
+               vec3(0.0, scene_1_H_lift(), 0.0), far);
+}
+
+vec4 scene_1_image(vec2 uv)
+{
+    Bounds volume = none_volume_bounds();
+    float volumeHeight = volume.high.y - volume.low.y;
+    Eye eye = scene_1_eye();
+    vec3 origin = eye.origin;
+    float far = eye.far;
+    vec2 screen = (uv - 0.5) * uResolution / eye.pixels;
+    vec3 ray = normalize(screen.x * eye.right + screen.y * eye.up + eye.focal * eye.forward);
+
+    vec3 seen = ray;
+    float farthest = 14.0 + far;
+    float t = 0.0;
+    int id = scene_1_H_floorId;
+    bool hit = false;
+    const int steps = DRAFT || 1 == 0 ? 64 : 1 == 1 ? 110 : 260;
+
+    vec3 background = scene_1_set_background_color * 1.05;
+    if (0 == 0)
+        background = scene_1_H_around(vec3(0.0, 0.25 + screen.y * 0.6, 0.0), studio_light_1_light(), 0.0) * 1.05;
+    if (textureSize(uTexture0, 0).x > 1 && 0 == 0)
+        background = scene_1_H_around(ray, studio_light_1_light(), 0.25);
+    else if (scene_1_H_isOutside() && 0 == 0)
+        background = scene_1_H_around(ray, studio_light_1_light(), 0.0);
+    vec4 drop = none_light_backdrop(screen);
+    if (drop.a > 0.0)
+        background = drop.rgb;
+
+    // The ray of the camera, then what the mirrors and the glass show of the other objects.
+    const int bounces = 0 == 0 ? 0 : DRAFT || 1 < 2 ? 1 : 3;
+    vec3 color = vec3(0.0);
+    vec3 weight = vec3(1.0);
+    float firstDistance = farthest;
+    bool firstHit = false;
+    for (int bounce = ZERO; bounce <= bounces; bounce++) {
+        t = 0.0;
+        hit = false;
+        float last = 0.0;
+        for (int i = ZERO; i < (bounce == 0 ? steps : steps / 2); i++) {
+            float d = scene_1_H_map(origin + ray * t, id);
+            if (d < (DRAFT || 1 == 0 ? 0.0016 : 1 == 1 ? 0.0008 : 0.0004) * (bounce == 0 ? t : max(t, 0.5))) {
+                hit = true;
+                break;
+            }
+            vec3 bend = none_object_bend(origin + ray * t - vec3(0.0, scene_1_H_lift(), 0.0));
+            if (bend != vec3(0.0)) { // the light turns: a new straight ray starts at each step
+                d = min(d, 0.1 / length(bend));
+                vec3 further = origin + ray * (t + d);
+                ray = normalize(ray + bend * d);
+                origin = further - ray * (t + d);
+            }
+            last = d;
+            t += d;
+            if (t > farthest)
+                break;
+        }
+        // In a landscape, the rays that follow the ground need more steps: without this, far islands would fly.
+        if (!hit && t < farthest && last < 0.02 * t && none_light_sky(vec3(0.0, 1.0, 0.0), 1.0).a > 0.0)
+            hit = true;
+        if (bounce == 0) {
+            firstHit = hit;
+            firstDistance = hit ? t : farthest;
+        }
+        scene_1_H_Next next = scene_1_H_Next(vec3(0.0), ray, vec3(0.0), 0.0, 0.0, bounce == 0);
+        vec3 light = background;
+        if (hit) {
+            vec3 p = origin + ray * t;
+            light = scene_1_H_lit(p, ray, id, next);
+            if (scene_1_set_fog > 0.0) {
+                light = mix(background, light, exp(-scene_1_set_fog * scene_1_set_fog * t));
+                next.weight *= exp(-scene_1_set_fog * scene_1_set_fog * t);
+            }
+            if (id == scene_1_H_floorId) {
+                float gone = smoothstep(1.4, 5.5, length(p.xz) / scene_1_set_floor_size);
+                light = mix(light, background, gone);
+                next.weight *= 1.0 - gone;
+            }
+        }
+        color += weight * light;
+        weight *= next.weight;
+        if (max(weight.r, max(weight.g, weight.b)) < 0.05)
+            break;
+        origin = next.place;
+        ray = next.way;
+        background = scene_1_H_around(ray, studio_light_1_light(), next.roughness) * mix(1.0, 1.8, next.shiny) + scene_1_H_softLights(ray) * next.shiny;
+        if (none_light_count() > 0)
+            background += scene_1_H_lampsSeen(origin, ray, farthest);
+        if (bounce == bounces) // the last one only sees what is around
+            color += weight * background;
+    }
+    t = firstDistance;
+    hit = firstHit;
+    ray = seen; // the volumes do not follow the light that turns
+    origin = eye.origin;
+    if (volumeHeight > 0.0) {
+        color = scene_1_H_throughVolume(color, origin, ray, hit ? t : farthest, uv * uResolution);
+        float g = length(cross(ray, origin - scene_1_H_volumeOrigin() - vec3(0.0, 0.5 * volumeHeight, 0.0)));
+        if (0 == 1) // the light fills the place around the camera
+            g = 1e3;
+        color += none_volume_light().color * 0.42 * (0.015 / (0.05 + g * g * 5.0) + 0.05 / (0.3 + g * g));
+    }
+    if (none_light_count() > 0)
+        color += scene_1_H_lampsSeen(origin, ray, hit ? t : farthest);
+    // Snow, sparks: they fill the scene, and start at the place of the volume.
+    vec4 points = none_volume_points(origin - scene_1_H_volumeOrigin(), ray, hit ? t : farthest);
+    color = color * (1.0 - points.a) + points.rgb;
+    return vec4(color, hit ? t : 100.0);
+}
+
+// From the light to the colors of the screen, after the effects.
+vec3 scene_1_finish(vec3 color, vec2 uv)
+{
+    color = pow(scene_1_H_toneMap(color * scene_1_set_exposure), vec3(1.0 / 2.2));
+    // Simple corrections of the image. The default values change nothing.
+    color = mix(vec3(dot(color, vec3(0.299, 0.587, 0.114))), color, scene_1_set_saturation);
+    color = (color - 0.5) * scene_1_set_contrast + 0.5;
+    color *= 1.0 - scene_1_set_vignette * smoothstep(0.3, 1.0, length(uv - 0.5) * 1.35);
+    // A little noise hides the steps between dark colors.
+    float dither = fract(52.0 * fract(dot(uv * uResolution, vec2(0.7548777, 0.5698403))));
+    return color + (dither - 0.5) / 255.0;
+}
+
+vec4 shade(vec2 uv) { return vec4(scene_1_finish(scene_1_image(uv).rgb, uv), 1.0); }
+
+in vec2 vUv; // from (0, 0) at the bottom left to (1, 1)
+out vec4 fragColor;
+
+void main()
+{
+    vec4 color = shade(vUv);
+    fragColor = vec4(clamp(color.rgb, 0.0, 1.0), PASS == 1 ? color.a : 1.0);
+}
+`;
+
+async function makeTexture(gl, content) {
+  let image;
+  if (content.image) {
+    image = new Image();
+    image.src = content.image;
+    await image.decode();
+  }
+  const texture = gl.createTexture();
+  gl.bindTexture(gl.TEXTURE_2D, texture);
+  gl.pixelStorei(gl.UNPACK_COLORSPACE_CONVERSION_WEBGL, gl.NONE);
+  if (image) {
+    gl.texImage2D(gl.TEXTURE_2D, 0, gl.RGBA8, gl.RGBA, gl.UNSIGNED_BYTE, image);
+  } else {
+    const bytes = Uint8Array.from(atob(content.halfFloats), c => c.charCodeAt(0));
+    gl.texImage2D(gl.TEXTURE_2D, 0, gl.RGBA16F, content.width, content.height, 0, gl.RGBA, gl.HALF_FLOAT,
+      new Uint16Array(bytes.buffer));
+  }
+  gl.generateMipmap(gl.TEXTURE_2D);
+  gl.texParameteri(gl.TEXTURE_2D, gl.TEXTURE_MIN_FILTER, gl.LINEAR_MIPMAP_LINEAR);
+  return texture;
+}
+
+async function makeProgram(gl, start, source, vertexSource = vertex) {
+  const parallel = gl.getExtension("KHR_parallel_shader_compile"); // the page stays fluid
+  const program = gl.createProgram();
+  const parts = [[gl.VERTEX_SHADER, vertexSource], [gl.FRAGMENT_SHADER, source]].map(([type, text]) => {
+    const part = gl.createShader(type);
+    gl.shaderSource(part, start + text);
+    gl.compileShader(part);
+    gl.attachShader(program, part);
+    return part;
+  });
+  gl.linkProgram(program);
+  while (parallel && !gl.isContextLost() && !gl.getProgramParameter(program, parallel.COMPLETION_STATUS_KHR))
+    await new Promise(done => setTimeout(done, 15));
+  if (!gl.getProgramParameter(program, gl.LINK_STATUS))
+    throw new Error(parts.map(part => gl.getShaderInfoLog(part)).join("\n") + gl.getProgramInfoLog(program));
+  const places = {};
+  return { program, at: id => id in places ? places[id] : (places[id] = gl.getUniformLocation(program, id)) };
+}
+
+function makeTarget(gl, width, height, mipmaps, bits = 16, hasDepth = false) {
+  const texture = gl.createTexture();
+  const frame = gl.createFramebuffer();
+  gl.bindTexture(gl.TEXTURE_2D, texture);
+  gl.texStorage2D(gl.TEXTURE_2D, mipmaps ? Math.floor(Math.log2(Math.max(width, height))) + 1 : 1, bits === 8 ? gl.RGBA8 : bits === 32 ? gl.RGBA32F : gl.RGBA16F, width, height);
+  gl.texParameteri(gl.TEXTURE_2D, gl.TEXTURE_MIN_FILTER, mipmaps ? gl.LINEAR_MIPMAP_LINEAR : gl.LINEAR);
+  gl.texParameteri(gl.TEXTURE_2D, gl.TEXTURE_WRAP_S, gl.CLAMP_TO_EDGE);
+  gl.texParameteri(gl.TEXTURE_2D, gl.TEXTURE_WRAP_T, gl.CLAMP_TO_EDGE);
+  gl.bindFramebuffer(gl.FRAMEBUFFER, frame);
+  gl.framebufferTexture2D(gl.FRAMEBUFFER, gl.COLOR_ATTACHMENT0, gl.TEXTURE_2D, texture, 0);
+  const depth = hasDepth ? gl.createRenderbuffer() : null; // for the particles that hide each other
+  if (depth) {
+    gl.bindRenderbuffer(gl.RENDERBUFFER, depth);
+    gl.renderbufferStorage(gl.RENDERBUFFER, gl.DEPTH_COMPONENT24, width, height);
+    gl.framebufferRenderbuffer(gl.FRAMEBUFFER, gl.DEPTH_ATTACHMENT, gl.RENDERBUFFER, depth);
+  }
+  return { texture, frame, depth, width, height };
+}
+
+// The grid i of numbers, after the steps until this moment
+function makeGrids(gl, programs, bindImages) {
+  gl.getExtension("EXT_color_buffer_float");
+  const states = grids.map(grid => [0, 1].map(() => {
+    const target = makeTarget(gl, grid.width, grid.height, false, grid.bits);
+    gl.texParameteri(gl.TEXTURE_2D, gl.TEXTURE_MIN_FILTER, gl.NEAREST);
+    gl.texParameteri(gl.TEXTURE_2D, gl.TEXTURE_MAG_FILTER, gl.NEAREST);
+    return target;
+  }));
+  const last = grids.map(() => 0);
+  let done = 0;
+  const unit = 16; // after the images of the passes
+  const show = i => {
+    gl.activeTexture(gl.TEXTURE0 + unit + i);
+    gl.bindTexture(gl.TEXTURE_2D, states[i][last[i]].texture);
+  };
+  return {
+    restart: () => { done = 0; },
+    advance(seconds) {
+      const [from, end, isEmpty] = stepsUntil(seconds, done);
+      bindImages();
+      grids.forEach((_, i) => show(i));
+      for (let step = from; step < end; step++) {
+        grids.forEach((grid, i) => {
+          const { program, at } = programs[i];
+          gl.useProgram(program);
+          gl.uniform2f(at("uResolution"), grid.width, grid.height);
+          gl.uniform1f(at("uTime"), step / 60);
+          for (let n = 0; n < stepsOf(grid, isEmpty && step === from); n++) {
+            gl.uniform1f(at("uCount"), countOf(grid, step, n, isEmpty && step === from));
+            gl.bindFramebuffer(gl.FRAMEBUFFER, states[i][1 - last[i]].frame);
+            gl.viewport(0, 0, grid.width, grid.height);
+            gl.drawArrays(gl.TRIANGLES, 0, 3);
+            last[i] = 1 - last[i];
+            show(i);
+          }
+        });
+      }
+      done = end;
+    }
+  };
+}
+
+// With { draft: true }, it compiles and draws faster, with fewer details.
+async function create(gl, options = {}) {
+  const start = `#version 300 es\n#define DRAFT ${options.draft ? "true" : "false"}\n`;
+  gl.getExtension("EXT_color_buffer_float"); // for textures in half floats
+  const programs = await Promise.all((hasEffects ? [1, ...passes.map((_, i) => 3 + i), 2] : [0]).map(pass =>
+    makeProgram(gl, start + `#define PASS ${pass}\n`, fragment)));
+  const smaller = hasEffects ? await makeProgram(gl, start, reduce) : null;
+  const images = await Promise.all(textures.map(content => makeTexture(gl, content)));
+  const gridPrograms = await Promise.all(grids.map((_, i) => makeProgram(gl, start + `#define PASS ${-1 - i}\n`, fragment)));
+  // The particles: triangles that a pass draws over its image
+  const sprites = await Promise.all(passes.map((p, i) => p.sprites ? makeProgram(gl, start + `#define PASS ${3 + i}\n#define SPRITES\n`,
+    fragment, "#define SPRITE_VERTEX\n" + fragment) : null));
+  const all = () => [...programs, ...gridPrograms, ...sprites.filter(p => p)];
+  const drawSprites = i => {
+    gl.useProgram(sprites[i].program);
+    gl.enable(gl.BLEND);
+    gl.blendFuncSeparate(gl.ONE, gl.ONE_MINUS_SRC_ALPHA, gl.ZERO, gl.ONE);
+    if (passes[i].solid) {
+      gl.enable(gl.DEPTH_TEST);
+      gl.clear(gl.DEPTH_BUFFER_BIT);
+    }
+    gl.drawArrays(gl.TRIANGLES, 0, passes[i].sprites * passes[i].corners);
+    gl.disable(gl.BLEND);
+    gl.disable(gl.DEPTH_TEST);
+  };
+  const forget = targets => {
+    for (const old of targets) {
+      gl.deleteTexture(old.texture);
+      gl.deleteFramebuffer(old.frame);
+      gl.deleteRenderbuffer(old.depth);
+    }
+  };
+  const output = gl.getParameter(gl.FRAMEBUFFER_BINDING);
+  let first, small, kept = [], parity = 0, count = 0;
+  const bind = (unit, texture) => {
+    gl.activeTexture(gl.TEXTURE0 + unit);
+    gl.bindTexture(gl.TEXTURE_2D, texture);
+  };
+  const pass = ({ program }, target, width, height) => {
+    gl.useProgram(program);
+    gl.bindFramebuffer(gl.FRAMEBUFFER, target);
+    gl.viewport(0, 0, width, height);
+    gl.drawArrays(gl.TRIANGLES, 0, 3);
+  };
+  const simulation = grids.length ? makeGrids(gl, gridPrograms, () => images.forEach((texture, i) => bind(i, texture))) : null;
+  const shader = {
+    set(id, value) {
+      if (simulation && isInstant) simulation.restart();
+      for (const { program, at } of all()) {
+        gl.useProgram(program);
+        if (Array.isArray(value)) gl[`uniform${value.length}fv`](at(id), value);
+        else gl.uniform1f(at(id), value);
+      }
+    },
+    draw(width, height, seconds = 0, view = [0.5, 0.2, 3.5]) {
+      if (simulation) simulation.advance(seconds);
+      [...programs, ...sprites].forEach((drawn, n) => {
+        if (!drawn) return;
+        const { program, at } = drawn;
+        const i = n < programs.length ? n : n - programs.length + 1;
+        gl.useProgram(program);
+        gl.uniform2f(at("uResolution"), ...(passes[i - 1] ? sizeOf(passes[i - 1], width, height) : [width, height]));
+        gl.uniform2f(at("uJitter"), ...shiftOf(count, width, height));
+        gl.uniform1f(at("uTime"), seconds);
+        gl.uniform4f(at("uCamera"), ...view, 0);
+      });
+      if (hasEffects) {
+        if (!first || first.width !== width || first.height !== height) {
+          forget(first ? [first, small, ...kept.flat()] : []);
+          first = makeTarget(gl, width, height, false);
+          small = makeTarget(gl, Math.max(1, Math.round(width / height * 256)), 256, true);
+          kept = passes.map(p => (p.history ? [0, 1] : [0]).map(() => makeTarget(gl, ...sizeOf(p, width, height), false, p.bits, p.sprites > 0)));
+          parity = count = 0;
+        }
+        images.forEach((texture, i) => bind(i, texture));
+        pass(programs[0], first.frame, width, height);
+        bind(8, first.texture);
+        pass(smaller, small.frame, small.width, small.height);
+        bind(9, small.texture);
+        gl.generateMipmap(gl.TEXTURE_2D);
+      }
+      images.forEach((texture, i) => bind(i, texture));
+      const read = reader => passes.forEach((p, i) =>
+        bind(10 + i, i === reader && !p.history ? null : kept[i][versionOf(i, reader, parity)].texture));
+      for (const i of order) {
+        const target = kept[i][passes[i].history ? parity : 0];
+        read(i);
+        pass(programs[1 + i], target.frame, target.width, target.height);
+        if (sprites[i]) drawSprites(i);
+      }
+      read(-1);
+      parity = 1 - parity;
+      count++;
+      pass(programs[programs.length - 1], output, width, height);
+      bind(8, null);
+      bind(9, null);
+      passes.forEach((_, i) => bind(10 + i, null));
+    },
+    // Forgets the previous images.
+    restart() {
+      if (simulation) simulation.restart();
+      forget(first ? [first, small, ...kept.flat()] : []);
+      first = undefined;
+    }
+  };
+  for (const { program, at } of [...all(), ...(smaller ? [smaller] : [])]) {
+    gl.useProgram(program);
+    images.forEach((_, i) => gl.uniform1i(at("uTexture" + i), i));
+    gl.uniform1i(at("uScene"), 8);
+    gl.uniform1i(at("uSmall"), 9);
+    passes.forEach((_, i) => gl.uniform1i(at("uPass" + i), 10 + i));
+    grids.forEach((_, i) => gl.uniform1i(at("uGrid" + i), 16 + i));
+  }
+  for (const s of settings) shader.set(s.id, s.value);
+  return shader;
+}
+
+return { title: "gold_ring", animated: true, camera: [0.5, 0.2, 3.5], settings, states: [], hasHistory, create };
+})();
+if (typeof module === "object") module.exports = GoldRing;
+</script>
+<script>
+"use strict";
+const shader = GoldRing;
+// WebGL 2 without any library
+function openView(canvas) {
+  const gl = canvas.getContext("webgl2", { alpha: false, antialias: false, powerPreference: "high-performance" });
+  if (!gl) throw new Error("This browser has no WebGL 2.");
+  return {
+    make: draft => shader.create(gl, { draft }),
+    set: (material, id, value) => material.set(id, value),
+    draw(material, width, height, time, camera) {
+      if (canvas.width !== width) canvas.width = width;
+      if (canvas.height !== height) canvas.height = height;
+      material.draw(width, height, time, camera);
+    },
+    restart: material => material.restart(),
+    gl
+  };
+}
+
+// Shows the shader: drag to turn around, use the wheel to come closer.
+const canvas = document.getElementById("view");
+const note = document.getElementById("note");
+const state = { time: 0, camera: [...shader.camera], values: {}, scale: 1 };
+let view, shown, dirty = true, started = 0;
+// For Hadrianus, which compares this page with its own image
+window.hadrianus = { ready: false, error: "", renderer: "", milliseconds: 0, image: null };
+// The browser sometimes takes the graphics card back, for example after an update of the driver: starts again.
+canvas.addEventListener("webglcontextlost", () => {
+  const count = Number(sessionStorage.getItem("lost")) + 1;
+  sessionStorage.setItem("lost", count);
+  if (count <= 5) location.reload();
+  else fail("the graphics card stops responding.", true);
+});
+
+function fail(error, isFinal = false) {
+  const message = String(error && error.message || error).trim();
+  // A graphics card that the browser has just lost gives errors without a reason, and the page starts again soon.
+  if (!isFinal && !message) return setTimeout(() => fail("this browser gives no reason.", true), 3000);
+  hadrianus.error = message;
+  note.textContent = "This shader does not work here: " + hadrianus.error.slice(0, 400);
+  note.hidden = false;
+}
+window.onerror = message => fail(message);
+
+function use(material) {
+  for (const id in state.values) view.set(material, id, state.values[id]);
+  shown = material;
+  dirty = true;
+}
+function change(id, value) {
+  state.values[id] = value;
+  if (shown) view.set(shown, id, value);
+  dirty = true;
+}
+
+// Draws at a lower size when the graphics card is not fast enough.
+let frames = 0, since = 0;
+function measure(now) {
+  if (++frames < 12) return;
+  if ((now - since) / frames > 45 && state.scale > 0.3) { state.scale *= 0.8; dirty = true; }
+  frames = 0;
+  since = now;
+}
+// What the shader follows: the mouse, the sound and the states.
+const follows = id => shader.settings.some(s => s.id === id);
+const mouse = { place: [0.5, 0.5], pressed: 0, wanted: 0, click: -1000 };
+let sound = null;
+async function listen() {
+  const stream = await navigator.mediaDevices.getUserMedia({ audio: true });
+  const context = new AudioContext();
+  sound = context.createAnalyser();
+  sound.fftSize = 1024;
+  context.createMediaStreamSource(stream).connect(sound);
+}
+function hear() {
+  const parts = new Uint8Array(sound.frequencyBinCount);
+  sound.getByteFrequencyData(parts);
+  const size = sound.context.sampleRate / sound.fftSize;
+  const average = (from, to) => {
+    const some = parts.slice(Math.floor(from / size), Math.max(Math.floor(from / size) + 1, Math.floor(to / size)));
+    return some.reduce((sum, part) => sum + part, 0) / some.length / 255;
+  };
+  const notes = [average(30, 250), average(250, 2000), average(2000, 10000)];
+  return [Math.max(...notes), ...notes];
+}
+const eases = {
+  smooth: t => t * t * (3 - 2 * t), linear: t => t, hold: t => t < 1 ? 0 : 1, in: t => t ** 3, out: t => 1 - (1 - t) ** 3,
+  elastic: t => t <= 0 ? 0 : t >= 1 ? 1 : 2 ** (-10 * t) * Math.sin((t * 10 - 0.75) * 2 * Math.PI / 3) + 1,
+  bounce: t => {
+    const [a, b] = t < 1 / 2.75 ? [0, 0] : t < 2 / 2.75 ? [1.5, 0.75] : t < 2.5 / 2.75 ? [2.25, 0.9375] : [2.625, 0.984375];
+    return 7.5625 * (t - a / 2.75) ** 2 + b;
+  }
+};
+const step = { from: 0, to: 0, start: 0, next: -1, manual: false };
+// Goes to a state, once the current change is finished.
+function goTo(place) {
+  step.next = place;
+  step.manual = true;
+  dirty = true;
+}
+function follow(time) {
+  if (follows("uMouse")) {
+    mouse.pressed += (mouse.wanted - mouse.pressed) * 0.25;
+    change("uMouse", [...mouse.place, mouse.pressed, Math.min(time - mouse.click, 1000)]);
+  }
+  if (sound) change("uSound", hear());
+  if (step.manual) {
+    const current = shader.states[step.to];
+    const part = current.transition > 0 ? Math.min((time - step.start) / current.transition, 1) : 1;
+    if (part >= 1 && step.next >= 0) Object.assign(step, { from: step.to, to: step.next, start: time, next: -1 });
+    else change("uState", [step.from, step.to, (eases[current.easing] || eases.smooth)(part), 1]);
+  }
+}
+function loop(now) {
+  if (shown && !hadrianus.stopped) follow((now - started) / 1000);
+  if (shown && (dirty || shader.animated)) {
+    state.time = (now - started) / 1000;
+    dirty = false;
+    const ratio = Math.min(devicePixelRatio, 2) * state.scale;
+    view.draw(shown, Math.max(1, Math.round(innerWidth * ratio)), Math.max(1, Math.round(innerHeight * ratio)),
+      state.time, state.camera);
+    measure(now);
+  } else {
+    frames = 0;
+    since = now;
+  }
+  if (!hadrianus.stopped) requestAnimationFrame(loop);
+}
+
+let finger = null;
+canvas.onpointerdown = e => { mouse.wanted = 1; mouse.click = (performance.now() - started) / 1000; finger = [e.clientX, e.clientY]; canvas.setPointerCapture(e.pointerId); };
+canvas.onpointerup = () => { mouse.wanted = 0; finger = null; };
+canvas.onpointermove = e => {
+  mouse.place = [e.clientX / innerWidth, 1 - e.clientY / innerHeight];
+  if (!finger) return;
+  state.camera[0] -= (e.clientX - finger[0]) * 0.01;
+  state.camera[1] = Math.min(1.45, Math.max(-0.1, state.camera[1] + (e.clientY - finger[1]) * 0.01));
+  finger = [e.clientX, e.clientY];
+  dirty = true;
+};
+canvas.onwheel = e => {
+  e.preventDefault();
+  state.camera[2] = Math.min(8, Math.max(1.2, state.camera[2] * Math.exp(e.deltaY * 0.001)));
+  dirty = true;
+};
+window.onresize = () => { dirty = true; };
+
+// Screens use sRGB, the shader uses linear colors.
+const toScreen = c => Math.round(255 * Math.min(1, Math.max(0, c <= 0.0031308 ? c * 12.92 : 1.055 * c ** (1 / 2.4) - 0.055)));
+const toLinear = c => (c /= 255) <= 0.04045 ? c / 12.92 : ((c + 0.055) / 1.055) ** 2.4;
+const panel = document.getElementById("settings");
+const shownSettings = shader.settings.filter(s => s.type !== "input");
+const addButton = (text, done) => {
+  const button = Object.assign(document.createElement("button"), { textContent: text });
+  button.onclick = done;
+  panel.append(button);
+};
+for (const [place, { name }] of shader.states.entries()) addButton(name, () => goTo(place));
+if (follows("uSound")) addButton("Use the microphone", () => listen().catch(fail));
+for (const s of shownSettings) {
+  const row = document.createElement("label");
+  row.append(Object.assign(document.createElement("span"), { textContent: s.name }));
+  const add = (value, done) => {
+    const input = Object.assign(document.createElement("input"),
+      { type: "range", min: s.min ?? -2, max: s.max ?? 2, step: "any" });
+    input.value = value;
+    input.oninput = () => done(Number(input.value));
+    row.append(input);
+  };
+  const value = Array.isArray(s.value) ? [...s.value] : s.value;
+  if (s.type === "color") {
+    const input = Object.assign(document.createElement("input"), { type: "color" });
+    input.value = "#" + value.map(c => toScreen(c).toString(16).padStart(2, "0")).join("");
+    input.oninput = () => change(s.id, [1, 3, 5].map(i => toLinear(parseInt(input.value.slice(i, i + 2), 16))));
+    row.append(input);
+  } else if (s.type === "vector") {
+    value.forEach((v, i) => add(v, x => { value[i] = x; change(s.id, [...value]); }));
+  } else {
+    add(value, x => change(s.id, x));
+  }
+  panel.append(row);
+}
+panel.hidden = !panel.childElementCount || location.hash === "#test";
+
+hadrianus.image = (width, height, time, camera) => {
+  hadrianus.stopped = true;
+  if (shader.hasHistory) { // the same previous images as Hadrianus
+    view.restart(shown);
+    for (let i = 30; i > 0; i--) view.draw(shown, width, height, time - i / 60, camera);
+  }
+  view.draw(shown, width, height, time, camera);
+  return view.gl && view.gl.isContextLost() ? "" : canvas.toDataURL("image/png");
+};
+
+(async () => {
+  view = await openView(canvas);
+  const info = view.gl && view.gl.getExtension("WEBGL_debug_renderer_info");
+  hadrianus.renderer = info ? view.gl.getParameter(info.UNMASKED_RENDERER_WEBGL) : view.name || "";
+  const begin = performance.now();
+  if (location.hash !== "#test") { // a simple version first, while the complete one compiles
+    use(await view.make(true));
+    note.hidden = true;
+  }
+  requestAnimationFrame(now => { started = since = now; loop(now); });
+  use(await view.make(false));
+  note.hidden = true;
+  hadrianus.milliseconds = performance.now() - begin;
+  hadrianus.ready = true;
+})().catch(fail);
+</script>
+</body>
+</html>
