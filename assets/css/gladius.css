@@ -1,8 +1,14 @@
 /* GLadius product page — see DESIGN.md. Loaded after site.css, which gives the colours, fonts, buttons, header and footer. */
-.gl{
-  --accent-soft:#33291F;
+/* Between the site header and footer, the page wears the colours of the program. */
+.gl main{
+  --coal:#1E1F21; --coal-2:#2A2B2E; --coal-line:#17181A; --on-coal:#EEEBE3; --on-coal-2:#B0AEA7;
+  --paper:#1E1F21; --sand:#2A2B2E; --rule:#3D3F43; --rule-2:#45474C; --ink:#EEEBE3; --muted:#B0AEA7;
+  --raised:#36383C; --hovered:#45474C; --well:#17181A; --chalk:#ECE8DD;
+  --bronze:#ECE8DD; --bronze-text:#ECE8DD; --amber:#ECE8DD;
+  --accent:#ECE8DD; --accent-ink:#1E1F21; --accent-hi:#FFFFFF;
   background:var(--paper);color:var(--ink)
 }
+.gl main .btn{border-radius:8px}
 .gl h1,.gl h2,.gl h3{text-wrap:balance}
 .gl main h2{font-size:clamp(1.9rem,3.6vw,2.9rem);margin-bottom:.45em}
 .gl h3{font-size:1.2rem;margin:0}
@@ -22,22 +28,21 @@
 .gl-hero{background:var(--coal);color:var(--on-coal);min-height:min(760px,calc(100svh - 72px));display:flex;align-items:center;overflow:hidden;padding:var(--s5) 0 190px}
 .gl-hero{isolation:isolate}
 .gl-hero .sky{inset:0 -12% 0 22%;mix-blend-mode:normal}
-.gl-hero::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,var(--coal) 26%,rgba(23,18,14,.8) 50%,rgba(23,18,14,0) 74%),linear-gradient(0deg,var(--coal) 3%,rgba(23,18,14,.72) 18%,rgba(23,18,14,0) 48%)}
+.gl-hero::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,var(--coal) 26%,rgba(30,31,33,.8) 50%,rgba(30,31,33,0) 74%),linear-gradient(0deg,var(--coal) 3%,rgba(30,31,33,.72) 18%,rgba(30,31,33,0) 48%)}
 .gl-hero-text{position:relative;z-index:1;width:100%}
 .gl-name{display:flex;align-items:center;gap:14px;font:700 1.35rem/1 var(--font-h);margin:0 0 var(--s3)}
 .gl-name img{border-radius:12px}
 .gl-hero h1{font-size:clamp(2.7rem,6.6vw,5.4rem);line-height:1.02;letter-spacing:-.035em;max-width:9.5em;margin:0 0 var(--s3)}
-.gl-lead{font-size:clamp(1.1rem,1.5vw,1.3rem);line-height:1.55;max-width:31em;color:#E9DECD;margin:0 0 var(--s4)}
+.gl-lead{font-size:clamp(1.1rem,1.5vw,1.3rem);line-height:1.55;max-width:31em;color:var(--on-coal);margin:0 0 var(--s4)}
 .gl-actions{display:flex;flex-wrap:wrap;gap:12px}
-.gl .btn-primary:hover{background:var(--amber)}
-.gl-hero .btn-ghost{border-color:rgba(246,238,225,.5)}
+.gl main .btn-primary:hover{background:var(--accent-hi)}
+.gl-hero .btn-ghost{border-color:rgba(236,232,221,.45)}
 .gl-hero .btn-ghost:hover{border-color:var(--on-coal)}
 .gl-hero .gl-fine{color:var(--on-coal-2);margin-top:var(--s3)}
 
 /* App window over the edge of the hero */
 .gl-window{padding-bottom:var(--s6)}
-.gl-window::before{content:"";position:absolute;inset:0 0 auto;height:min(26vw,340px);background:var(--coal)}
-.gl-window .shot{position:relative;margin-top:-140px;z-index:3;box-shadow:0 0 0 1px rgba(255,255,255,.16),0 40px 90px rgba(16,12,9,.45)}
+.gl-window .shot{position:relative;margin-top:-140px;z-index:3;box-shadow:0 0 0 1px rgba(255,255,255,.16),0 40px 90px rgba(16,17,18,.45)}
 .gl-points{list-style:none;margin:var(--s5) 0 0;padding:0;display:grid;grid-template-columns:repeat(3,1fr);gap:var(--s4)}
 .gl-points li{color:var(--muted)}
 .gl-points b{display:block;color:var(--ink);font:600 1.08rem/1.35 var(--font-h);margin-bottom:6px}
@@ -49,29 +54,30 @@
 .bench-view{grid-row:1/3;position:relative;background:#000;min-height:420px}
 .bench-view canvas,.bench-still{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
 .bench.live .bench-still{display:none}
-.bench-note{position:absolute;left:12px;bottom:12px;margin:0;padding:8px 12px;border-radius:8px;background:rgba(16,12,9,.86);font-size:.88rem}
+.bench-note{position:absolute;left:12px;bottom:12px;margin:0;padding:8px 12px;border-radius:8px;background:rgba(16,17,18,.86);font-size:.88rem}
 .bench-code{border-bottom:1px solid var(--coal-line);overflow-x:auto}
 .gl pre{margin:0;font:400 .84rem/1.75 var(--mono);tab-size:4;font-variant-ligatures:none}
 .gl pre code{font:inherit}
-.bench-code pre{padding:18px 22px;font-size:.8rem;color:#E4D8C6}
+.bench-code pre{padding:18px 22px;font-size:.8rem;color:var(--ink)}
 .bench-code .ln{display:block}
-.bench-code .gap{color:#A39480}
-.bench-code b{font-weight:600;color:var(--amber);background:rgba(240,181,107,.13);border-radius:4px;padding:1px 4px;transition:background .3s}
-.bench-code b.hot{background:rgba(240,181,107,.42)}
+.bench-code .gap{color:#9C9A92}
+.bench-code b{font-weight:600;color:var(--well);background:var(--chalk);border-radius:4px;padding:1px 4px;transition:background .3s}
+.bench-code b.hot{background:#fff}
 .gl pre i{font-style:normal}
-.bench-code i.k{color:#8DB4F0}.bench-code i.f{color:#D7A3C4}.bench-code i.n{color:#C9BBA6}
+/* Code colours of the editor. */
+.gl i.k{color:#EC8F70}.gl i.t{color:#7FB0EE}.gl i.n{color:#E0BB5A}.gl i.c{color:#8D8B84}
 .bench-knobs{padding:18px 22px 22px;display:flex;flex-direction:column;justify-content:center;gap:2px}
 .knob{display:grid;grid-template-columns:5.2em 1fr 4em;align-items:center;gap:14px;min-height:46px;font-size:.95rem}
 .knob output{font:500 .9rem/1 var(--mono);text-align:right;color:var(--amber)}
 .knob input{-webkit-appearance:none;appearance:none;width:100%;height:32px;margin:0;background:none;cursor:pointer}
-.knob input::-webkit-slider-runnable-track{height:4px;border-radius:4px;background:linear-gradient(90deg,var(--bronze) var(--fill,50%),#4A3D30 var(--fill,50%))}
-.knob input::-moz-range-track{height:4px;border-radius:4px;background:#4A3D30}
-.knob input::-moz-range-progress{height:4px;border-radius:4px;background:var(--bronze)}
-.knob input::-webkit-slider-thumb{-webkit-appearance:none;width:20px;height:20px;margin-top:-8px;border-radius:50%;background:var(--bronze);border:4px solid #FBF5EA}
-.knob input::-moz-range-thumb{width:12px;height:12px;border-radius:50%;background:var(--bronze);border:4px solid #FBF5EA}
+.knob input::-webkit-slider-runnable-track{height:6px;border-radius:6px;background:linear-gradient(90deg,var(--chalk) var(--fill,50%),var(--well) var(--fill,50%))}
+.knob input::-moz-range-track{height:6px;border-radius:6px;background:#17181A}
+.knob input::-moz-range-progress{height:6px;border-radius:6px;background:var(--chalk)}
+.knob input::-webkit-slider-thumb{-webkit-appearance:none;width:18px;height:18px;margin-top:-6px;border-radius:50%;background:#fff;border:0}
+.knob input::-moz-range-thumb{width:18px;height:18px;border-radius:50%;background:#fff;border:0}
 .bench-tools{display:flex;flex-wrap:wrap;gap:8px;margin-top:14px}
-.bench-tools button{min-height:44px;padding:0 18px;border-radius:999px;border:1px solid #5A4B3B;background:none;color:var(--on-coal);font:500 .92rem/1 var(--font-b);cursor:pointer}
-.bench-tools button:hover{background:var(--accent-soft);border-color:var(--bronze)}
+.bench-tools button{min-height:44px;padding:0 18px;border-radius:8px;border:0;background:var(--raised);color:var(--on-coal);font:500 .92rem/1 var(--font-b);cursor:pointer}
+.bench-tools button:hover{background:var(--hovered)}
 .bench-tools button:disabled{opacity:.45;cursor:default}
 
 /* Six kinds of projects */
@@ -88,16 +94,14 @@
 .golf figure{margin:0}
 .golf figcaption{display:flex;justify-content:space-between;font:600 1rem/1 var(--font-h);margin-bottom:12px}
 .golf figcaption span{font:500 .92rem/1 var(--mono);color:var(--bronze-text)}
-.golf pre{background:#FFFCF6;border:1px solid var(--rule);border-radius:var(--r);padding:20px 22px;font-size:.74rem;line-height:1.6;overflow:auto;max-height:620px}
+.golf pre{background:var(--well);border:1px solid var(--rule);border-radius:var(--r);padding:20px 22px;font-size:.74rem;line-height:1.6;overflow:auto;max-height:620px}
 .golf pre.tight{white-space:pre-wrap;overflow-wrap:anywhere}
-.golf i.c{color:#5F7048}.golf i.k{color:#8A4B12}.golf i.f{color:#7A3E66}.golf i.n{color:#5A3FA0}
-.gl-golf .gl-list li{border-color:#CDBCA3}
 
 /* Export */
 .gl-export{padding:var(--s6) 0}
 .gl-split{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);gap:var(--s5);align-items:center}
 .gl-split p{color:var(--muted)}
-.gl-export .shot{box-shadow:0 0 0 1px var(--rule),0 24px 60px rgba(70,48,22,.2)}
+.gl-export .shot{box-shadow:0 0 0 1px rgba(255,255,255,.12),0 24px 60px rgba(0,0,0,.45)}
 
 /* Shadertoy */
 .gl-toy{padding:0 0 var(--s6)}
@@ -110,33 +114,33 @@
 .gl-know{background:var(--sand);padding:var(--s6) 0}
 .gl-know-grid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.15fr);gap:var(--s5);align-items:start}
 .gl-know table{width:100%;border-collapse:collapse}
-.gl-know th,.gl-know td{text-align:left;vertical-align:top;padding:14px 0;border-top:1px solid #CDBCA3}
+.gl-know th,.gl-know td{text-align:left;vertical-align:top;padding:14px 0;border-top:1px solid var(--rule-2)}
 .gl-know th{width:8em;font-weight:600}
-.gl-know details{border-top:1px solid #CDBCA3}
-.gl-know details:last-child{border-bottom:1px solid #CDBCA3}
+.gl-know details{border-top:1px solid var(--rule-2)}
+.gl-know details:last-child{border-bottom:1px solid var(--rule-2)}
 .gl-know summary,.sum summary{cursor:pointer;list-style:none;display:flex;justify-content:space-between;gap:16px;padding:14px 0;font-weight:600}
 .gl-know summary::-webkit-details-marker,.sum summary::-webkit-details-marker{display:none}
 .gl-know summary::after,.sum summary::after{content:"+";font:400 1.4rem/1.2 var(--font-b);color:var(--bronze-text)}
 .gl-know details[open] summary::after,.sum[open] summary::after{content:"–"}
-.gl-know details p{color:#54493B;max-width:62ch}
+.gl-know details p{color:var(--muted);max-width:62ch}
 
 /* End */
 .gl-end{background:var(--coal) url(../img/plugins/gladius/make-processing.webp) center/cover;color:var(--on-coal);padding:clamp(96px,13vw,170px) 0}
-.gl-end::before{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(18,14,10,.95),rgba(18,14,10,.8) 55%,rgba(18,14,10,.35))}
+.gl-end::before{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(16,17,18,.95),rgba(16,17,18,.8) 55%,rgba(16,17,18,.35))}
 .gl-end .wrap{position:relative}
 .gl main .gl-end h2{font-size:clamp(2.2rem,5vw,4rem);max-width:12em}
-.gl-end p{font-size:1.15rem;color:#E9DECD}
+.gl-end p{font-size:1.15rem;color:var(--on-coal)}
 .gl-end .gl-fine{font-size:.9rem;color:var(--on-coal-2);max-width:58ch;margin-top:var(--s3)}
 .sum{font-size:.9rem;color:var(--on-coal-2);max-width:60ch}
 .sum summary{justify-content:flex-start;font-weight:500}
 .sum summary::after{color:var(--amber)}
 .sum p{font-size:.85rem}.sum code{font-family:var(--mono);overflow-wrap:anywhere}
 
-.gl :focus-visible{outline:3px solid #2F6FD6;outline-offset:3px}
-.gl .site-header :focus-visible,.gl-hero :focus-visible,.gl-try :focus-visible,.gl-end :focus-visible,.gl .site-footer :focus-visible{outline-color:var(--amber)}
+.gl main :focus-visible{outline:2px solid var(--chalk);outline-offset:3px}
+.gl .site-header :focus-visible,.gl .site-footer :focus-visible{outline:3px solid var(--amber);outline-offset:3px}
 
 @media (max-width:980px){
-  .gl-hero::after{background:linear-gradient(90deg,var(--coal) 40%,rgba(23,18,14,.86) 70%,rgba(23,18,14,.2) 100%),linear-gradient(0deg,var(--coal) 3%,rgba(23,18,14,.72) 18%,rgba(23,18,14,0) 48%)}
+  .gl-hero::after{background:linear-gradient(90deg,var(--coal) 40%,rgba(30,31,33,.86) 70%,rgba(30,31,33,.2) 100%),linear-gradient(0deg,var(--coal) 3%,rgba(30,31,33,.72) 18%,rgba(30,31,33,0) 48%)}
   .gl-head{grid-template-columns:1fr}
   .bench{grid-template-columns:1fr;grid-template-rows:none}
   .bench-view{grid-row:auto;min-height:0;aspect-ratio:16/10}
@@ -151,7 +155,7 @@
 @media (max-width:560px){
   .gl-hero{align-items:flex-end;padding:300px 0 150px;min-height:0}
   .gl-hero .sky{inset:0 0 auto;height:360px}
-  .gl-hero::after{background:linear-gradient(0deg,var(--coal) calc(100% - 350px),rgba(23,18,14,.1) calc(100% - 210px))}
+  .gl-hero::after{background:linear-gradient(0deg,var(--coal) calc(100% - 350px),rgba(30,31,33,.1) calc(100% - 210px))}
   .gl-actions .btn{width:100%;justify-content:center}
   .gl-window .shot{margin-top:-84px}
   .mosaic{grid-template-columns:1fr}
