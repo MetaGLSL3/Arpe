@@ -868,6 +868,35 @@
       }
     },
     {
+      "slug": "sculpt-fx",
+      "name": "Sculpt FX",
+      "category": "shader-tools",
+      "type": "shader tool",
+      "version": "0.1.0",
+      "color": "#ECE8DD",
+      "tagline": "Sculpt GLSL shaders with the mouse.",
+      "highlights": [
+        "2D and 3D sculpting",
+        "Drawn shapes",
+        "Layers"
+      ],
+      "page": "shader-tools/sculpt-fx.html",
+      "icon": "assets/img/plugins/sculpt-fx/icon.png",
+      "poster": "assets/img/plugins/sculpt-fx/poster.jpg",
+      "video": [],
+      "download": {
+        "file": "SculptFX-0.1.0-setup.exe",
+        "url": "https://github.com/MetaGLSL3/Arpe/releases/download/sculpt-fx-v0.1.0/SculptFX-0.1.0-setup.exe",
+        "size_bytes": 3182050,
+        "size_mb": "3",
+        "sha256": "f7545bba0a9e3085ae7db5c7d1ea1a5c3501f91f388cae0081828bb0f0bebf3e",
+        "platform": "Windows 64-bit",
+        "formats": [
+          "Installer"
+        ]
+      }
+    },
+    {
       "slug": "twiglwin",
       "name": "Twiglwin",
       "category": "shader-tools",
