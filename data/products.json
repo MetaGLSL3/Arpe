@@ -868,6 +868,42 @@
       }
     },
     {
+      "slug": "traja-2d",
+      "name": "Traja 2D",
+      "category": "shader-tools",
+      "type": "shader tool",
+      "version": "1.0.0",
+      "color": "#FF9468",
+      "tagline": "Draw a cartoon with the mouse, give it relief and light, add bones, and export a film.",
+      "highlights": [
+        "2D animation",
+        "Relief · Bones · Voices",
+        "MP4 · GIF · Godot"
+      ],
+      "page": "shader-tools/traja-2d.html",
+      "icon": "assets/img/plugins/traja-2d/icon.png",
+      "poster": "assets/img/plugins/traja-2d/poster.jpg",
+      "video": [],
+      "download": {
+        "file": "Traja2D-1.0.0-setup.exe",
+        "url": "https://github.com/MetaGLSL3/Arpe/releases/download/traja-2d-v1.0.0/Traja2D-1.0.0-setup.exe",
+        "size_bytes": 51625079,
+        "size_mb": "49.2",
+        "sha256": "9bfe8ce022ab5bec27bc69de3316f6ebefe0c54e654c8679e516d50bbac090aa",
+        "platform": "Windows 64-bit",
+        "formats": [
+          "Installer"
+        ],
+        "extra": [
+          {
+            "file": "qt-6.12.1-recipe-and-patches.zip",
+            "label": "Recipe and patches of the LGPL libraries (zip)",
+            "url": "https://github.com/MetaGLSL3/Arpe/releases/download/traja-2d-v1.0.0/qt-6.12.1-recipe-and-patches.zip"
+          }
+        ]
+      }
+    },
+    {
       "slug": "shapeshader",
       "name": "ShapeShader",
       "category": "shader-tools",
