@@ -872,7 +872,7 @@
       "name": "Twiglwin",
       "category": "shader-tools",
       "type": "shader tool",
-      "version": "0.1.0",
+      "version": "0.1.1",
       "color": "#E0BB5A",
       "tagline": "A live-coding shader editor for Windows, compatible with the twelve modes of twigl.",
       "highlights": [
@@ -885,11 +885,11 @@
       "poster": "assets/img/plugins/twiglwin/poster.jpg",
       "video": [],
       "download": {
-        "file": "Twiglwin-0.1.0-Setup.exe",
-        "url": "https://github.com/MetaGLSL3/Arpe/releases/download/twiglwin-v0.1.0/Twiglwin-0.1.0-Setup.exe",
-        "size_bytes": 36363160,
-        "size_mb": "34.7",
-        "sha256": "ef34a57d59c5c91f4cdcfcbdaa052034019da99abe660fedf82fb69840faad0a",
+        "file": "Twiglwin-0.1.1-Setup.exe",
+        "url": "https://github.com/MetaGLSL3/Arpe/releases/download/twiglwin-v0.1.1/Twiglwin-0.1.1-Setup.exe",
+        "size_bytes": 36457704,
+        "size_mb": "34.8",
+        "sha256": "9d0a22f31ef5283db7bdf3adb9e12bdf007c0241ea5d2ce91412c8504900b87a",
         "platform": "Windows 64-bit",
         "formats": [
           "Installer"
