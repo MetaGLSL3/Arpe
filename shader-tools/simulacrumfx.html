@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>SimulacrumFX — Sculpt GLSL Shaders with the Mouse | Arpe</title>
+<meta name="description" content="A Windows program in development: drag shapes in the rendered image of a GLSL shader, and the numbers in the code follow.">
+<link rel="canonical" href="https://metaglsl3.github.io/Arpe/shader-tools/simulacrumfx.html">
+<meta property="og:url" content="https://metaglsl3.github.io/Arpe/shader-tools/simulacrumfx.html">
+<meta property="og:site_name" content="Arpe by MetaGLSL">
+<meta property="og:title" content="SimulacrumFX — Sculpt GLSL Shaders with the Mouse | Arpe">
+<meta property="og:description" content="A Windows program in development: drag shapes in the rendered image of a GLSL shader, and the numbers in the code follow.">
+<meta property="og:type" content="website">
+<meta property="og:image" content="https://metaglsl3.github.io/Arpe/assets/img/plugins/simulacrumfx/poster.jpg">
+<meta name="theme-color" content="#1E1F21">
+<script>document.documentElement.className+=" js"</script>
+<link rel="icon" href="../assets/img/favicon.svg" type="image/svg+xml">
+<link rel="preload" href="../assets/fonts/inter-var.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="../assets/fonts/poppins-700.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="../assets/css/site.css?v=4f4db661">
+<style>:root{--accent:#ECE8DD;--accent-ink:#1E1F21;--accent-hi:#FFFFFF;--bright:#ECE8DD;--deep:#2A2B2E;--deep-2:#36383C;--deep-line:#45474C;--accent-text:#5F5B4E}</style>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="site-header">
+  <div class="wrap nav">
+    <a class="brand" href="../index.html" aria-label="Arpe by MetaGLSL, home"><svg class="mark" viewBox="0 0 46 52" width="35" height="40" aria-hidden="true"><g fill="none" stroke-linecap="round" stroke-width="3.4" transform="translate(0 -2)"><path d="M2 8C14 8 24 28 36 28" stroke="#FF5C8A"/><path d="M2 20C14 20 24 8 36 8" stroke="#8F77FF"/><path d="M2 32C14 32 24 48 36 48" stroke="#2ED3C6"/><path d="M2 44C14 44 24 32 36 32" stroke="#FFB020"/><circle cx="40" cy="28" r="3.2" stroke="#FF5C8A"/><circle cx="40" cy="8" r="3.2" stroke="#8F77FF"/><circle cx="40" cy="48" r="3.2" stroke="#2ED3C6"/><circle cx="40" cy="32" r="3.2" stroke="#FFB020"/></g></svg><span><b>Arpe</b><small>by MetaGLSL</small></span></a>
+    <button class="burger" type="button" aria-label="Menu" aria-expanded="false" aria-controls="menu"><span></span></button>
+    <nav id="menu" class="menu" aria-label="Main"><ul>
+      <li><a href="../audio-plugins/index.html">Audio plugins</a></li><li><a href="../shader-tools/index.html" aria-current="page">Shader tools</a></li><li><a href="../windows-utilities/index.html">Utilities</a></li><li><a href="../games/index.html">Games</a></li>
+      <li><a href="../latest.html">Latest</a></li><li><a href="../install.html">Install</a></li>
+      <li><a class="btn btn-primary btn-sm" href="../downloads.html">Downloads</a></li>
+    </ul></nav>
+  </div>
+</header>
+
+<main id="main">
+<section class="ph lit" style="--n:16"><div class="wrap">
+  <nav class="crumbs" aria-label="Breadcrumb"><ol><li><a href="../index.html">Home</a></li><li><a href="index.html">Shader &amp; Graphics Tools</a></li><li><span aria-current="page">SimulacrumFX</span></li></ol></nav>
+  <h1>SimulacrumFX</h1>
+  <div class="ph-info">
+    <img src="../assets/img/plugins/simulacrumfx/icon.png" alt="" width="84" height="84">
+    <p class="lead">Sculpt GLSL shaders with the mouse: drag a shape in the rendered image, and the numbers in the code follow.</p>
+    <div class="ph-get"><p>In development · not available for download yet</p></div>
+  </div>
+</div></section>
+
+<div class="wrap pw"><div class="pw-frame" style="max-width:1280px"><button class="shot" type="button" data-full="../assets/img/plugins/simulacrumfx/main-window-1600.webp" data-alt="SimulacrumFX: the code, the image and its values"><img src="../assets/img/plugins/simulacrumfx/main-window-1600.webp" srcset="../assets/img/plugins/simulacrumfx/main-window-800.webp 800w, ../assets/img/plugins/simulacrumfx/main-window-1600.webp 1440w" sizes="(max-width:1180px) 92vw, 1132px" alt="SimulacrumFX: the code, the image and its values" width="1440" height="900" loading="eager"></button></div></div>
+
+<section class="section" id="features"><div class="wrap">
+  <div class="sh"><h2>Grab the picture, not the code</h2><p>Paste a shader written for Shadertoy, take a point of the image and drag it. SimulacrumFX finds the numbers that draw it and rewrites them.</p></div>
+  <ul class="chain"><li>Live compile</li><li>Handles</li><li>Sliders and colors</li><li>Snapping</li><li>Drawn shapes</li><li>Layers</li><li>3D scenes</li></ul>
+</div></section>
+
+<section class="section dark"><div class="wrap"><div class="split">
+  <div><h2>Start from a sample or draw</h2><p>Open a sample, or draw circles, boxes, stars and curves in the image: the GLSL is written for you, and stays yours to edit.</p></div>
+  <button class="shot" type="button" data-full="../assets/img/plugins/simulacrumfx/home-1600.webp" data-alt="The home screen of SimulacrumFX"><img src="../assets/img/plugins/simulacrumfx/home-1600.webp" srcset="../assets/img/plugins/simulacrumfx/home-800.webp 800w, ../assets/img/plugins/simulacrumfx/home-1600.webp 1440w" sizes="(max-width:900px) 92vw, 640px" alt="The home screen of SimulacrumFX" width="1440" height="900" loading="lazy"></button>
+</div><div class="split flip">
+  <div><h2>The code stays readable</h2><p>A gesture changes only the numbers it needs. One gesture is one undo step.</p></div>
+  <button class="shot" type="button" data-full="../assets/img/plugins/simulacrumfx/code-1600.webp" data-alt="The code view of SimulacrumFX"><img src="../assets/img/plugins/simulacrumfx/code-1600.webp" srcset="../assets/img/plugins/simulacrumfx/code-800.webp 800w, ../assets/img/plugins/simulacrumfx/code-1600.webp 1440w" sizes="(max-width:900px) 92vw, 640px" alt="The code view of SimulacrumFX" width="1440" height="900" loading="lazy"></button>
+</div></div></section>
+
+<section class="section sand"><div class="wrap"><div class="plain"><div><h2>Where it stands</h2><p>Sculpting in 2D and 3D and the creation of shapes work. Project files, export, animation and the installer are still to be made.</p></div><div><ul class="rows"><li>Windows 10 and 11, 64-bit</li><li>Free, no account, no ads</li><li>Works offline</li></ul></div></div></div></section>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="foot">
+      <div class="foot-audio"><h2><a href="../audio-plugins/index.html">Audio plugins</a></h2><ul><li><a href="../audio-plugins/arpevst-pro.html">ArpeVST</a></li><li><a href="../audio-plugins/arpesynth-pro.html">ArpeSynth</a></li><li><a href="../audio-plugins/arpeprothet-pro.html">ArpeProthet</a></li><li><a href="../audio-plugins/arpesid-pro.html">ArpeSID</a></li><li><a href="../audio-plugins/arpetechdrums-pro.html">ArpeTechDrums</a></li><li><a href="../audio-plugins/arpeseqlfo-pro.html">ArpeSeqLFO</a></li><li><a href="../audio-plugins/arpedubstep-pro.html">ArpeDubstep</a></li><li><a href="../audio-plugins/arpemaster-pro.html">ArpeMaster</a></li><li><a href="../audio-plugins/arpepads-pro.html">ArpePADS</a></li><li><a href="../audio-plugins/arpewobble.html">ArpeWobble</a></li><li><a href="../audio-plugins/arpefm.html">ArpeFM</a></li><li><a href="../audio-plugins/arpemodular.html">ArpeModular</a></li><li><a href="../audio-plugins/arpetrance.html">ArpeTrance</a></li><li><a href="../audio-plugins/arperumble.html">ArpeRumble</a></li><li><a href="../audio-plugins/arpeacid.html">ArpeAcid</a></li><li><a href="../audio-plugins/arpewave.html">ArpeWave</a></li><li><a href="../audio-plugins/psyrevolution.html">PsyRevolution</a></li><li><a href="../audio-plugins/hybridsynth.html">HybridSynth</a></li><li><a href="../audio-plugins/arperiser.html">ArpeRiser</a></li><li><a href="../audio-plugins/arpestudio.html">ArpeStudio</a></li></ul></div>
+      <div><h2><a href="../shader-tools/index.html">Shader tools</a></h2><ul><li><a href="../shader-tools/gladius.html">GLadius</a></li><li><a href="../shader-tools/hadrianus.html">Hadrianus</a></li><li><a href="../shader-tools/twiglwin.html">Twiglwin</a></li><li><a href="../shader-tools/shapeshader.html">ShapeShader</a></li><li><a href="../shader-tools/traja-2d.html">Traja 2D</a></li><li><a href="../shader-tools/video-converter.html">Video Converter for Shaders</a></li></ul></div>
+      <div><h2><a href="../windows-utilities/index.html">Windows utilities</a></h2><ul><li><a href="../windows-utilities/numiseuro.html">NumisEuro</a></li><li><a href="../windows-utilities/sophia-win11.html">Sophia for Windows 11</a></li><li><a href="../windows-utilities/markdown-editor.html">MarkDown Editor</a></li><li><a href="../windows-utilities/nothingearpc.html">NothingEarPC</a></li></ul><h2><a href="../games/index.html">Games</a></h2><ul><li><a href="../games/abuse.html">Abuse</a></li></ul></div>
+      <div><h2>Arpe</h2><ul><li><a href="../downloads.html">Downloads</a></li><li><a href="../latest.html">Latest</a></li><li><a href="../install.html">Install guide</a></li><li><a href="../shadertoy-to-mp4.html">Shadertoy to MP4</a></li><li><a href="../about.html">About</a></li><li><a href="../contact.html">Contact</a></li><li><a href="../legal.html">Legal</a></li></ul></div>
+    </div>
+    <div class="foot-end"><span>© 2026 Patrick JAILLET - MetaGLSL. All rights reserved.</span><a href="mailto:metaglsl@proton.me">metaglsl@proton.me</a><span>VST is a trademark of Steinberg Media Technologies GmbH.</span></div>
+  </div>
+</footer>
+
+<script src="../assets/js/main.js?v=368ca483" defer></script>
+<script src="../assets/js/shaders.js?v=9e31f101" defer></script>
+</body>
+</html>
