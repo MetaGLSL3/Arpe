@@ -868,6 +868,36 @@
       }
     },
     {
+      "slug": "twiglwin",
+      "name": "Twiglwin",
+      "category": "shader-tools",
+      "type": "shader tool",
+      "version": "0.1.0",
+      "color": "#E0BB5A",
+      "tagline": "A live-coding shader editor for Windows, compatible with the twelve modes of twigl.",
+      "highlights": [
+        "GLSL code golfing",
+        "12 twigl modes",
+        "Sound shaders"
+      ],
+      "page": "shader-tools/twiglwin.html",
+      "icon": "assets/img/plugins/twiglwin/icon.png",
+      "poster": "assets/img/plugins/twiglwin/poster.jpg",
+      "video": [],
+      "download": {
+        "file": "Twiglwin-0.1.0-Setup.exe",
+        "url": "https://github.com/MetaGLSL3/Arpe/releases/download/twiglwin-v0.1.0/Twiglwin-0.1.0-Setup.exe",
+        "size_bytes": 36363160,
+        "size_mb": "34.7",
+        "sha256": "ef34a57d59c5c91f4cdcfcbdaa052034019da99abe660fedf82fb69840faad0a",
+        "platform": "Windows 64-bit",
+        "formats": [
+          "Installer"
+        ],
+        "extra": []
+      }
+    },
+    {
       "slug": "traja-2d",
       "name": "Traja 2D",
       "category": "shader-tools",

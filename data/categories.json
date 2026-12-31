@@ -55,7 +55,7 @@
       "lead": "Write shaders in GLadius, draw them in ShapeShader, turn them into videos with Video Converter. Three native Windows applications, all free.",
       "seo": "Free Windows tools for GLSL and Shadertoy shaders: GLadius, a live editor, ShapeShader, which turns drawings into GLSL, and Video Converter, which makes MP4s.",
       "short": "Shader & Graphics Tools",
-      "count": 3,
+      "count": 4,
       "order": 2
     },
     {
