@@ -1064,6 +1064,36 @@
           }
         ]
       }
+    },
+    {
+      "slug": "plankwise",
+      "name": "Plankwise",
+      "category": "windows-utilities",
+      "type": "utility",
+      "version": "1.0.0",
+      "color": "#ECE8DD",
+      "tagline": "Enter the boards you own and see the furniture you can build, with cutting plan and assembly steps.",
+      "highlights": [
+        "20 pieces",
+        "3D",
+        "PDF booklet"
+      ],
+      "page": "windows-utilities/plankwise.html",
+      "icon": "assets/img/plugins/plankwise/icon.svg",
+      "poster": "assets/img/plugins/plankwise/ideas.png",
+      "video": [],
+      "download": {
+        "file": "Plankwise-1.0.0-setup.exe",
+        "url": "https://github.com/MetaGLSL3/Arpe/releases/download/plankwise-v1.0.0/Plankwise-1.0.0-setup.exe",
+        "size_bytes": 25809512,
+        "size_mb": "24.6",
+        "sha256": "b705e9ad856a8dff85783b5935106ed51e1b93f993b290917d9d456ae0c7dc38",
+        "platform": "Windows 64-bit",
+        "formats": [
+          "Installer"
+        ],
+        "extra": []
+      }
     }
   ]
 }
