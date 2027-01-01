@@ -43,7 +43,7 @@
       "name": "ArpeSynth",
       "category": "audio-plugins",
       "type": "instrument",
-      "version": "1.0.1",
+      "version": "2.0.0",
       "color": "#2ED3C6",
       "tagline": "A wavetable synth with an arpeggiator and 5,000 factory sounds, ready to play.",
       "highlights": [
@@ -77,7 +77,7 @@
       "name": "ArpeProthet",
       "category": "audio-plugins",
       "type": "instrument",
-      "version": "1.0.1",
+      "version": "2.0.0",
       "color": "#FFB020",
       "tagline": "An 8-voice vector synthesizer with a joystick that can move on its own.",
       "highlights": [
@@ -145,7 +145,7 @@
       "name": "ArpeTechDrums",
       "category": "audio-plugins",
       "type": "instrument",
-      "version": "1.0.1",
+      "version": "2.0.0",
       "color": "#EF5A1F",
       "tagline": "A 16-pad drum machine for techno and trance with 1,200 sounds, a sequencer and song mode.",
       "highlights": [
@@ -213,7 +213,7 @@
       "name": "ArpeDubstep",
       "category": "audio-plugins",
       "type": "instrument",
-      "version": "1.0.1",
+      "version": "2.0.0",
       "color": "#B6F000",
       "tagline": "A neurofunk and dubstep bass synth with a pure mono sub, a wavetable body and one AGGRO knob.",
       "highlights": [
@@ -414,7 +414,7 @@
       "name": "ArpeTrance",
       "category": "audio-plugins",
       "type": "instrument",
-      "version": "1.0.1",
+      "version": "2.0.0",
       "color": "#6FA8FF",
       "tagline": "A trance synth with three supersaw layers, a 32-step gate, an arpeggiator and 512 presets.",
       "highlights": [
@@ -613,7 +613,7 @@
       "name": "ArpeRiser",
       "category": "audio-plugins",
       "type": "instrument",
-      "version": "1.0.1",
+      "version": "2.0.0",
       "color": "#E0562E",
       "tagline": "A transition instrument that builds risers, downlifters, impacts and sweeps from pure synthesis.",
       "highlights": [
@@ -1070,11 +1070,11 @@
       "name": "Plankwise",
       "category": "windows-utilities",
       "type": "utility",
-      "version": "1.0.1",
+      "version": "2.0.0",
       "color": "#ECE8DD",
       "tagline": "Enter the boards you own and see the furniture you can build, with cutting plan and assembly steps.",
       "highlights": [
-        "20 pieces",
+        "32 pieces",
         "3D",
         "PDF booklet"
       ],
@@ -1083,11 +1083,11 @@
       "poster": "assets/img/plugins/plankwise/ideas.png",
       "video": [],
       "download": {
-        "file": "Plankwise-1.0.1-setup.exe",
-        "url": "https://github.com/MetaGLSL3/Arpe/releases/download/plankwise-v1.0.1/Plankwise-1.0.1-setup.exe",
-        "size_bytes": 25809081,
-        "size_mb": "24.6",
-        "sha256": "7cd685c38bd1b8b1a601364ba8c513554885754ee666d952c20a46d6869d8a97",
+        "file": "Plankwise-2.0.0-setup.exe",
+        "url": "https://github.com/MetaGLSL3/Arpe/releases/download/plankwise-v2.0.0/Plankwise-2.0.0-setup.exe",
+        "size_bytes": 25867038,
+        "size_mb": "24.7",
+        "sha256": "b7aaf2ea476e48d8db9cbbe5bcfb811251311bb5da8f968578455d57be816e0c",
         "platform": "Windows 64-bit",
         "formats": [
           "Installer"
