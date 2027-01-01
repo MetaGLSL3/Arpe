@@ -114,7 +114,21 @@
       "published": true,
       "short": "Windows Utilities",
       "count": 4,
-      "order": 6
+      "order": 6,
+      "filters": [
+        [
+          "system",
+          "System and devices"
+        ],
+        [
+          "documents",
+          "Documents"
+        ],
+        [
+          "hobbies",
+          "Hobbies and DIY"
+        ]
+      ]
     }
   ]
 }
